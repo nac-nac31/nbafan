@@ -76,3 +76,16 @@ ESPN'in hazır logoları kendiliğinden gelir. Takımların kendi yüklediği re
 
 - **Waiver radarı:** serbest oyuncular (en çok sahiplenilen 200 + ESPN'de sahipliği en hızlı artan 100) için son 7/15/30 gün ve sezon değerleri. Radar puanı = son değer + sezon ortalamasına göre sıçrama + sahiplik ivmesi. Her oyuncu için, bırakma adayından daha faydalı olduğu takımlar arasında kategori ihtiyacına en çok uyanlar gösterilir; bir takım seçilince o takıma göre kazanç hesaplanır. "Alırsam ne değişir?" seçilen oyuncuyu alıp bir oyuncuyu bırakınca bu haftanın maçında (günlük kadro modeli, `data["weekSim"]`) ve sezonda (playoff/şampiyonluk simülasyonu) ihtimallerin nasıl değiştiğini gösterir.
 - **Takas analizcisi:** `simulate_season` ile aynı model tarayıcıda çalışır. Takas edilen oyuncularla kadro projeksiyonu yeniden hesaplanır, sezon önce/sonra 3.000'er kez aynı rastgele sayılarla oynanır; playoff/şampiyonluk ihtimali ve haftalık kategori sıraları karşılaştırılır. Eşit olmayan takaslarda fazla oyuncu alan takım en düşük değerlisini bırakır, eksik kalan en iyi serbest oyuncuyu alır.
+
+## Tahmin oyunu (#tahmin)
+
+Lig üyeleri sıradaki haftanın maçlarında kimin kazanacağını tahmin eder. Doğru tahmin 1 puan, kilitte modelin %40'ın altında gördüğü takımı doğru bilmek 2 puan, berabere biten maç 0. Tahminler haftanın ilk NBA maçında kilitlenir (ESPN takviminden), kilitten sonra herkesin tahmini görünür. Puan durumunda kıyas için "Model" (hep favoriyi seçer) de var.
+
+Site statik olduğu için kayıt şöyle tutulur (`scripts/predict.py`, arayüz `templates/predict.js`):
+
+- Tarayıcı tahmini ntfy.sh'ta ligin tahmin kanalına (`<bildirim öneki>-tahmin`) gönderir. ntfy mesajları 12 saat saklar, Actions en geç ~8 saatte bir çalışır.
+- `extras.py` her çalışmada kanalı okur, kilitten sonra gelenleri atar ve `data/predictions.json` dosyasına yazar. Kalıcı kayıt bu dosyadır (repoya commit edilir). Biten haftalar ESPN sonucuyla puanlanır.
+- Giriş yok: ilk tahminde tarayıcı bir RSA anahtarı üretir ve takma ad bu anahtara bağlanır. Mesajlar imzalıdır; aynı adla başka anahtardan gelen ya da değiştirilmiş mesaj kabul edilmez. Başka cihaza geçmek için "Başka cihazda kullan" kodu kopyalanır.
+- Bir oyuncuyu ya da tahmini silmek için `data/predictions.json` elle düzenlenebilir.
+
+Gelecek sezon için: yarışmalar tür (`type`) ile tutulur. Sezon başı sıralama / playoff tahmini, aynı mesaj biçimiyle yeni bir yarışma (ör. `standings:2028`, kilit = sezonun ilk maçı) ve `SCORERS` içine bir puanlama fonksiyonu eklenerek gelir. Hesaplara (Supabase) geçildiğinde sadece gönderme ve okuma adımı değişir.

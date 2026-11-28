@@ -12,6 +12,7 @@
     <a href="#siralama" data-v="lig"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Lig</a>
     <a href="#takas" data-v="pazar"><svg viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Pazar</a>
     <a href="#eglence" data-v="eglence"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg>Eğlence</a>
+    <a href="#tahmin" data-v="tahmin"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2"/></svg>Tahmin</a>
   </div>
 </nav>
 
@@ -330,6 +331,7 @@ ${PTSL?'':`  <section class="sec"><h2>Kategori profili</h2>
 
 /*__FUN__*/
 /*__MARKET__*/
+/*__PREDICT__*/
 const app=document.getElementById('app');
 const MXN=typeof MX!=='undefined'?MX:{tab1:'Takas analizcisi',tab2:'Waiver radarı'};
 const GROUPS=[{k:'lig',lab:'Lig',v:['siralama','agac','haftalar','takimlar'],n:['Sıralama','Playoff','Haftalar','Takımlar']},
@@ -359,6 +361,7 @@ function render(){const h=(location.hash||'#bu-hafta').slice(1);
   app.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{memMy=+b.dataset.pick;setMy(memMy);render();window.scrollTo(0,0)});
   app.querySelectorAll('[data-unpick]').forEach(b=>b.onclick=()=>{memMy=null;setMy(null);render()});
   if(typeof marketBind==='function')marketBind(h);
+  if(typeof predictBind==='function')predictBind(h);
 }
 let lastHash=location.hash;
 window.addEventListener('hashchange',()=>{render();if(!location.hash.startsWith('#takim-')||lastHash!==location.hash)window.scrollTo(0,0);lastHash=location.hash});

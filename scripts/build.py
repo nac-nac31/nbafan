@@ -667,6 +667,7 @@ def render_page(data, lang):
         body = body.replace('href="en.html" hreflang="en"', 'href="./" hreflang="tr"').replace('location.hash">EN<', 'location.hash">TR<')
     body = body.replace("/*__FUN__*/", (tpl / "fun.js").read_text())
     body = body.replace("/*__MARKET__*/", (tpl / "market.js").read_text())
+    body = body.replace("/*__PREDICT__*/", (tpl / "predict.js").read_text())
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     page = (
         f'<!doctype html>\n<html lang="{lang}"><head><meta charset="utf-8">'
