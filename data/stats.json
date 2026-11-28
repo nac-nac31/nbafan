@@ -77,25 +77,25 @@
     ],
     "closeCount": 4,
     "proj": {
-     "win": 0.789,
+     "win": 0.676,
      "pc": {
-      "PTS": 0.615,
-      "REB": 0.428,
-      "AST": 0.063,
-      "STL": 0.677,
-      "BLK": 0.973,
-      "3PM": 0.705,
-      "FG%": 0.7,
-      "FT%": 0.299,
-      "TO": 0.984
+      "PTS": 0.507,
+      "REB": 0.44,
+      "AST": 0.032,
+      "STL": 0.61,
+      "BLK": 0.984,
+      "3PM": 0.456,
+      "FG%": 0.732,
+      "FT%": 0.3,
+      "TO": 0.987
      },
      "score": [
-      6,
-      3
+      5,
+      4
      ],
      "games": [
       13,
-      12
+      13
      ],
      "mu": [
       {
@@ -110,15 +110,15 @@
        "TO": 71.501
       },
       {
-       "PTS": 665.345,
-       "REB": 244.733,
-       "AST": 177.591,
-       "STL": 45.237,
-       "BLK": 29.562,
-       "3PM": 72.68,
-       "FG%": 0.463,
+       "PTS": 680.365,
+       "REB": 244.054,
+       "AST": 183.12,
+       "STL": 46.274,
+       "BLK": 28.826,
+       "3PM": 77.824,
+       "FG%": 0.459,
        "FT%": 0.807,
-       "TO": 90.384
+       "TO": 91.556
       }
      ]
     }
@@ -198,25 +198,25 @@
     ],
     "closeCount": 3,
     "proj": {
-     "win": 0.417,
+     "win": 0.305,
      "pc": {
-      "PTS": 0.408,
-      "REB": 1.0,
+      "PTS": 0.306,
+      "REB": 0.999,
       "AST": 0.003,
-      "STL": 0.514,
-      "BLK": 0.732,
-      "3PM": 0.163,
-      "FG%": 0.84,
-      "FT%": 0.069,
-      "TO": 0.536
+      "STL": 0.474,
+      "BLK": 0.613,
+      "3PM": 0.124,
+      "FG%": 0.828,
+      "FT%": 0.062,
+      "TO": 0.527
      },
      "score": [
-      5,
-      4
+      4,
+      5
      ],
      "games": [
       13,
-      13
+      14
      ],
      "mu": [
       {
@@ -231,15 +231,15 @@
        "TO": 80.673
       },
       {
-       "PTS": 635.359,
-       "REB": 212.791,
-       "AST": 162.72,
-       "STL": 45.932,
-       "BLK": 26.527,
-       "3PM": 68.539,
-       "FG%": 0.476,
-       "FT%": 0.798,
-       "TO": 81.461
+       "PTS": 652.124,
+       "REB": 217.129,
+       "AST": 161.05,
+       "STL": 46.583,
+       "BLK": 27.88,
+       "3PM": 70.238,
+       "FG%": 0.477,
+       "FT%": 0.805,
+       "TO": 81.265
       }
      ]
     }
@@ -319,37 +319,37 @@
     ],
     "closeCount": 2,
     "proj": {
-     "win": 0.024,
+     "win": 0.031,
      "pc": {
-      "PTS": 0.003,
-      "REB": 0.003,
-      "AST": 0.011,
-      "STL": 0.432,
-      "BLK": 0.546,
-      "3PM": 0.001,
-      "FG%": 0.287,
+      "PTS": 0.007,
+      "REB": 0.006,
+      "AST": 0.019,
+      "STL": 0.512,
+      "BLK": 0.564,
+      "3PM": 0.003,
+      "FG%": 0.28,
       "FT%": 0.336,
-      "TO": 0.954
+      "TO": 0.941
      },
      "score": [
-      2,
-      7
+      3,
+      6
      ],
      "games": [
-      11,
+      12,
       13
      ],
      "mu": [
       {
-       "PTS": 464.721,
-       "REB": 175.852,
-       "AST": 112.217,
-       "STL": 28.954,
-       "BLK": 21.345,
-       "3PM": 46.664,
-       "FG%": 0.428,
+       "PTS": 476.143,
+       "REB": 179.445,
+       "AST": 114.561,
+       "STL": 30.004,
+       "BLK": 21.552,
+       "3PM": 48.927,
+       "FG%": 0.427,
        "FT%": 0.816,
-       "TO": 61.568
+       "TO": 62.47
       },
       {
        "PTS": 602.89,
@@ -440,17 +440,17 @@
     ],
     "closeCount": 1,
     "proj": {
-     "win": 0.985,
+     "win": 0.918,
      "pc": {
-      "PTS": 0.884,
-      "REB": 0.965,
-      "AST": 0.986,
-      "STL": 0.727,
+      "PTS": 0.584,
+      "REB": 0.902,
+      "AST": 0.852,
+      "STL": 0.601,
       "BLK": 1.0,
-      "3PM": 1.0,
-      "FG%": 0.582,
-      "FT%": 0.206,
-      "TO": 0.134
+      "3PM": 0.993,
+      "FG%": 0.609,
+      "FT%": 0.203,
+      "TO": 0.341
      },
      "score": [
       7,
@@ -458,7 +458,7 @@
      ],
      "games": [
       11,
-      10
+      12
      ],
      "mu": [
       {
@@ -473,15 +473,15 @@
        "TO": 76.405
       },
       {
-       "PTS": 498.81,
-       "REB": 184.15,
-       "AST": 118.164,
-       "STL": 30.866,
-       "BLK": 12.059,
-       "3PM": 40.013,
-       "FG%": 0.455,
-       "FT%": 0.821,
-       "TO": 66.948
+       "PTS": 543.88,
+       "REB": 192.485,
+       "AST": 132.023,
+       "STL": 32.624,
+       "BLK": 13.086,
+       "3PM": 45.162,
+       "FG%": 0.451,
+       "FT%": 0.826,
+       "TO": 72.622
       }
      ]
     }
@@ -749,7 +749,7 @@
   ]
  },
  "league": "Fantasy 26-27",
- "updated": "28 Kasım 2026, 15:51",
+ "updated": "28 Kasım 2026, 21:40",
  "weeks": [
   1,
   2,
@@ -858,8 +858,8 @@
     "FT%": 0.8229671980000001,
     "TO": 88.4
    },
-   "adds": 9,
-   "moves": 105,
+   "adds": 10,
+   "moves": 106,
    "trades": 0,
    "recent": 0.6818181818181818,
    "luck": -0.1262626262626263,
@@ -1363,8 +1363,8 @@
     "FT%": 0.818202672,
     "TO": 82.4
    },
-   "adds": 20,
-   "moves": 127,
+   "adds": 22,
+   "moves": 129,
    "trades": 0,
    "recent": 0.7727272727272727,
    "luck": -0.03232323232323231,
@@ -2275,7 +2275,7 @@
    "pos": "PG",
    "inj": "Sakat",
    "team": 13,
-   "owned": 97.5,
+   "owned": 97.4,
    "gp": 4,
    "seasonGp": 4,
    "min": 33.0,
@@ -2911,7 +2911,7 @@
    "pos": "SG",
    "inj": "",
    "team": 6,
-   "owned": 92.3,
+   "owned": 92.5,
    "gp": 6,
    "seasonGp": 16,
    "min": 35.0,
@@ -2964,7 +2964,7 @@
    "pos": "SF",
    "inj": "",
    "team": 10,
-   "owned": 79.8,
+   "owned": 79.9,
    "gp": 3,
    "seasonGp": 12,
    "min": 32.7,
@@ -3282,7 +3282,7 @@
    "pos": "PG",
    "inj": "",
    "team": 10,
-   "owned": 99.6,
+   "owned": 99.5,
    "gp": 6,
    "seasonGp": 18,
    "min": 36.3,
@@ -3388,7 +3388,7 @@
    "pos": "PG",
    "inj": "Sakat",
    "team": 5,
-   "owned": 96.4,
+   "owned": 96.3,
    "gp": 5,
    "seasonGp": 15,
    "min": 32.4,
@@ -3441,7 +3441,7 @@
    "pos": "PF",
    "inj": "Sakat",
    "team": 6,
-   "owned": 87.3,
+   "owned": 87.2,
    "gp": 5,
    "seasonGp": 16,
    "min": 27.6,
@@ -3758,7 +3758,7 @@
    "pos": "PF",
    "inj": "Belirsiz",
    "team": 10,
-   "owned": 52.1,
+   "owned": 52.2,
    "gp": 5,
    "seasonGp": 15,
    "min": 28.0,
@@ -3970,7 +3970,7 @@
    "pos": "SG",
    "inj": "",
    "team": 2,
-   "owned": 96.8,
+   "owned": 96.7,
    "gp": 6,
    "seasonGp": 18,
    "min": 35.2,
@@ -4076,7 +4076,7 @@
    "pos": "C",
    "inj": "",
    "team": 10,
-   "owned": 87.3,
+   "owned": 87.2,
    "gp": 8,
    "seasonGp": 19,
    "min": 27.4,
@@ -4129,7 +4129,7 @@
    "pos": "SG",
    "inj": "",
    "team": 13,
-   "owned": 94.7,
+   "owned": 94.6,
    "gp": 5,
    "seasonGp": 15,
    "min": 27.4,
@@ -4233,7 +4233,7 @@
    "id": 4432166,
    "name": "Cade Cunningham",
    "pos": "PG",
-   "inj": "Sakat",
+   "inj": "Belirsiz",
    "team": 3,
    "owned": 99.8,
    "gp": 4,
@@ -4280,7 +4280,7 @@
     "FT%": 0.817,
     "TO": 3.4
    },
-   "left": 0
+   "left": 1
   },
   {
    "id": 4433083,
@@ -4288,7 +4288,7 @@
    "pos": "SG",
    "inj": "",
    "team": 12,
-   "owned": 46.0,
+   "owned": 46.1,
    "gp": 9,
    "seasonGp": 20,
    "min": 27.7,
@@ -4394,7 +4394,7 @@
    "pos": "SF",
    "inj": "",
    "team": 13,
-   "owned": 96.4,
+   "owned": 96.3,
    "gp": 6,
    "seasonGp": 16,
    "min": 30.5,
@@ -4447,7 +4447,7 @@
    "pos": "SG",
    "inj": "",
    "team": 6,
-   "owned": 91.2,
+   "owned": 91.3,
    "gp": 7,
    "seasonGp": 19,
    "min": 35.4,
@@ -4500,7 +4500,7 @@
    "pos": "SG",
    "inj": "",
    "team": 12,
-   "owned": 94.1,
+   "owned": 94.2,
    "gp": 8,
    "seasonGp": 19,
    "min": 32.2,
@@ -4765,7 +4765,7 @@
    "pos": "PF",
    "inj": "Sakat",
    "team": 3,
-   "owned": 72.6,
+   "owned": 72.5,
    "gp": 8,
    "seasonGp": 8,
    "min": 30.9,
@@ -4977,7 +4977,7 @@
    "pos": "SF",
    "inj": "",
    "team": 6,
-   "owned": 9.6,
+   "owned": 9.4,
    "gp": 6,
    "seasonGp": 19,
    "min": 25.5,
@@ -5028,9 +5028,9 @@
    "id": 6606,
    "name": "Damian Lillard",
    "pos": "PG",
-   "inj": "Sakat",
+   "inj": "Belirsiz",
    "team": 3,
-   "owned": 91.9,
+   "owned": 91.8,
    "gp": 7,
    "seasonGp": 18,
    "min": 31.3,
@@ -5075,7 +5075,7 @@
     "FT%": 0.941,
     "TO": 2.1
    },
-   "left": 0
+   "left": 1
   },
   {
    "id": 4397002,
@@ -5102,7 +5102,7 @@
     "15": 1.606,
     "16": 1.862
    },
-   "slot": "",
+   "slot": "Yedek",
    "z": {
     "PTS": 0.56,
     "REB": -0.5,
@@ -5242,7 +5242,7 @@
    "pos": "PF",
    "inj": "",
    "team": 3,
-   "owned": 93.3,
+   "owned": 93.4,
    "gp": 7,
    "seasonGp": 18,
    "min": 33.7,
@@ -5295,7 +5295,7 @@
    "pos": "SG",
    "inj": "",
    "team": 12,
-   "owned": 81.9,
+   "owned": 82.1,
    "gp": 6,
    "seasonGp": 19,
    "min": 36.2,
@@ -5348,7 +5348,7 @@
    "pos": "C",
    "inj": "",
    "team": 9,
-   "owned": 49.2,
+   "owned": 49.7,
    "gp": 7,
    "seasonGp": 18,
    "min": 26.3,
@@ -5401,7 +5401,7 @@
    "pos": "PF",
    "inj": "",
    "team": 13,
-   "owned": 54.0,
+   "owned": 54.7,
    "gp": 5,
    "seasonGp": 15,
    "min": 33.4,
@@ -5454,7 +5454,7 @@
    "pos": "PF",
    "inj": "Sakat",
    "team": 7,
-   "owned": 93.1,
+   "owned": 93.2,
    "gp": 2,
    "seasonGp": 2,
    "min": 33.5,
@@ -5560,7 +5560,7 @@
    "pos": "SF",
    "inj": "",
    "team": 10,
-   "owned": 68.7,
+   "owned": 69.1,
    "gp": 8,
    "seasonGp": 18,
    "min": 30.5,
@@ -5613,7 +5613,7 @@
    "pos": "SF",
    "inj": "Sakat",
    "team": 14,
-   "owned": 82.3,
+   "owned": 82.1,
    "gp": 4,
    "seasonGp": 15,
    "min": 37.2,
@@ -5666,7 +5666,7 @@
    "pos": "SG",
    "inj": "Sakat",
    "team": 2,
-   "owned": 38.9,
+   "owned": 38.8,
    "gp": 0,
    "seasonGp": 0,
    "min": 26.8,
@@ -5877,7 +5877,7 @@
    "pos": "C",
    "inj": "",
    "team": 1,
-   "owned": 38.5,
+   "owned": 39.3,
    "gp": 7,
    "seasonGp": 18,
    "min": 25.4,
@@ -5930,7 +5930,7 @@
    "pos": "SG",
    "inj": "Sakat",
    "team": 12,
-   "owned": 71.7,
+   "owned": 71.6,
    "gp": 9,
    "seasonGp": 9,
    "min": 31.4,
@@ -5983,7 +5983,7 @@
    "pos": "SF",
    "inj": "",
    "team": 6,
-   "owned": 84.8,
+   "owned": 84.7,
    "gp": 7,
    "seasonGp": 18,
    "min": 28.1,
@@ -6089,7 +6089,7 @@
    "pos": "PG",
    "inj": "",
    "team": 1,
-   "owned": 92.4,
+   "owned": 92.3,
    "gp": 8,
    "seasonGp": 18,
    "min": 33.0,
@@ -6195,7 +6195,7 @@
    "pos": "SF",
    "inj": "",
    "team": 14,
-   "owned": 86.8,
+   "owned": 87.0,
    "gp": 5,
    "seasonGp": 15,
    "min": 31.6,
@@ -6407,7 +6407,7 @@
    "pos": "SG",
    "inj": "Belirsiz",
    "team": 4,
-   "owned": 80.1,
+   "owned": 79.9,
    "gp": 5,
    "seasonGp": 16,
    "min": 33.4,
@@ -6460,7 +6460,7 @@
    "pos": "SG",
    "inj": "",
    "team": 3,
-   "owned": 41.2,
+   "owned": 40.6,
    "gp": 6,
    "seasonGp": 17,
    "min": 34.2,
@@ -6513,7 +6513,7 @@
    "pos": "PG",
    "inj": "",
    "team": 10,
-   "owned": 89.6,
+   "owned": 89.5,
    "gp": 8,
    "seasonGp": 19,
    "min": 34.9,
@@ -6566,7 +6566,7 @@
    "pos": "PG",
    "inj": "",
    "team": 4,
-   "owned": 75.0,
+   "owned": 75.2,
    "gp": 6,
    "seasonGp": 16,
    "min": 30.8,
@@ -6619,7 +6619,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 20.3,
+   "owned": 20.2,
    "gp": 6,
    "seasonGp": 16,
    "min": 38.7,
@@ -6671,7 +6671,7 @@
    "pos": "C",
    "inj": "",
    "team": 14,
-   "owned": 64.4,
+   "owned": 64.9,
    "gp": 7,
    "seasonGp": 19,
    "min": 26.7,
@@ -6724,7 +6724,7 @@
    "pos": "SF",
    "inj": "Sakat",
    "team": 3,
-   "owned": 35.2,
+   "owned": 35.0,
    "gp": 12,
    "seasonGp": 12,
    "min": 30.6,
@@ -6777,7 +6777,7 @@
    "pos": "C",
    "inj": "",
    "team": 12,
-   "owned": 88.5,
+   "owned": 88.4,
    "gp": 6,
    "seasonGp": 16,
    "min": 30.7,
@@ -6830,7 +6830,7 @@
    "pos": "C",
    "inj": "",
    "team": 6,
-   "owned": 38.8,
+   "owned": 38.5,
    "gp": 7,
    "seasonGp": 18,
    "min": 23.9,
@@ -6849,7 +6849,7 @@
     "15": 1.98,
     "16": 2.675
    },
-   "slot": "",
+   "slot": "Yedek",
    "z": {
     "PTS": -0.75,
     "REB": 0.57,
@@ -6881,9 +6881,9 @@
    "id": 4432816,
    "name": "LaMelo Ball",
    "pos": "PG",
-   "inj": "Sakat",
+   "inj": "Belirsiz",
    "team": 10,
-   "owned": 99.3,
+   "owned": 99.2,
    "gp": 7,
    "seasonGp": 19,
    "min": 30.1,
@@ -6936,7 +6936,7 @@
    "pos": "C",
    "inj": "",
    "team": 14,
-   "owned": 76.9,
+   "owned": 77.1,
    "gp": 6,
    "seasonGp": 18,
    "min": 25.0,
@@ -6989,7 +6989,7 @@
    "pos": "PG",
    "inj": "",
    "team": 6,
-   "owned": 58.4,
+   "owned": 58.2,
    "gp": 8,
    "seasonGp": 19,
    "min": 29.9,
@@ -7041,8 +7041,8 @@
    "name": "Dominick Barlow",
    "pos": "PF",
    "inj": "",
-   "team": 0,
-   "owned": 3.2,
+   "team": 6,
+   "owned": 5.0,
    "gp": 4,
    "seasonGp": 4,
    "min": 15.2,
@@ -7061,7 +7061,7 @@
     "15": 0.5,
     "16": 0.75
    },
-   "fa": "FREEAGENT",
+   "slot": "",
    "z": {
     "PTS": -0.96,
     "REB": 0.19,
@@ -7086,7 +7086,8 @@
     "FG%": 0.667,
     "FT%": 0.667,
     "TO": 0.2
-   }
+   },
+   "left": 1
   },
   {
    "id": 3138160,
@@ -7094,7 +7095,7 @@
    "pos": "SG",
    "inj": "Belirsiz",
    "team": 0,
-   "owned": 5.0,
+   "owned": 4.5,
    "gp": 7,
    "seasonGp": 15,
    "min": 25.7,
@@ -7146,7 +7147,7 @@
    "pos": "C",
    "inj": "",
    "team": 6,
-   "owned": 35.1,
+   "owned": 34.6,
    "gp": 8,
    "seasonGp": 18,
    "min": 25.2,
@@ -7165,7 +7166,7 @@
     "15": 1.933,
     "16": 2.376
    },
-   "slot": "",
+   "slot": "Yedek",
    "z": {
     "PTS": -0.12,
     "REB": -0.06,
@@ -7199,7 +7200,7 @@
    "pos": "C",
    "inj": "",
    "team": 14,
-   "owned": 56.3,
+   "owned": 56.7,
    "gp": 6,
    "seasonGp": 17,
    "min": 31.5,
@@ -7252,7 +7253,7 @@
    "pos": "PF",
    "inj": "Sakat",
    "team": 0,
-   "owned": 37.9,
+   "owned": 37.8,
    "gp": 3,
    "seasonGp": 3,
    "min": 31.7,
@@ -7357,7 +7358,7 @@
    "pos": "SG",
    "inj": "Sakat",
    "team": 2,
-   "owned": 75.1,
+   "owned": 74.9,
    "gp": 5,
    "seasonGp": 13,
    "min": 30.6,
@@ -7410,7 +7411,7 @@
    "pos": "C",
    "inj": "Sakat",
    "team": 13,
-   "owned": 27.9,
+   "owned": 27.5,
    "gp": 4,
    "seasonGp": 16,
    "min": 25.8,
@@ -7463,7 +7464,7 @@
    "pos": "SG",
    "inj": "",
    "team": 5,
-   "owned": 14.7,
+   "owned": 15.7,
    "gp": 4,
    "seasonGp": 13,
    "min": 20.0,
@@ -7516,7 +7517,7 @@
    "pos": "SG",
    "inj": "",
    "team": 5,
-   "owned": 37.9,
+   "owned": 37.5,
    "gp": 6,
    "seasonGp": 17,
    "min": 23.3,
@@ -7727,7 +7728,7 @@
    "pos": "C",
    "inj": "",
    "team": 1,
-   "owned": 85.9,
+   "owned": 85.8,
    "gp": 6,
    "seasonGp": 18,
    "min": 33.8,
@@ -7780,7 +7781,7 @@
    "pos": "C",
    "inj": "",
    "team": 13,
-   "owned": 52.3,
+   "owned": 52.7,
    "gp": 8,
    "seasonGp": 20,
    "min": 21.5,
@@ -7833,7 +7834,7 @@
    "pos": "SG",
    "inj": "Sakat",
    "team": 5,
-   "owned": 60.5,
+   "owned": 60.4,
    "gp": 14,
    "seasonGp": 14,
    "min": 26.4,
@@ -7886,7 +7887,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 7.0,
+   "owned": 8.9,
    "gp": 7,
    "seasonGp": 19,
    "min": 26.0,
@@ -7933,65 +7934,12 @@
    }
   },
   {
-   "id": 4600663,
-   "name": "Zach Edey",
-   "pos": "C",
-   "inj": "",
-   "team": 1,
-   "owned": 40.3,
-   "gp": 6,
-   "seasonGp": 16,
-   "min": 18.2,
-   "src": "son 15 gün + sezon + projeksiyon",
-   "pro": 29,
-   "g": {
-    "0": 10.299,
-    "6": 7.178,
-    "3": 0.918,
-    "2": 0.566,
-    "1": 1.013,
-    "17": 0.061,
-    "11": 1.396,
-    "13": 4.311,
-    "14": 6.369,
-    "15": 1.617,
-    "16": 1.805
-   },
-   "slot": "Yedek",
-   "z": {
-    "PTS": -0.86,
-    "REB": 0.87,
-    "AST": -1.29,
-    "STL": -0.96,
-    "BLK": 0.93,
-    "3PM": -1.81,
-    "FG%": 1.79,
-    "FT%": 0.76,
-    "TO": 0.52
-   },
-   "val": -0.05,
-   "valNow": -0.78,
-   "valProj": 2.05,
-   "s": {
-    "PTS": 9.7,
-    "REB": 6.3,
-    "AST": 0.8,
-    "STL": 0.5,
-    "BLK": 0.8,
-    "3PM": 0.0,
-    "FG%": 0.699,
-    "FT%": 0.965,
-    "TO": 1.2
-   },
-   "left": 1
-  },
-  {
    "id": 4397136,
    "name": "Saddiq Bey",
    "pos": "SF",
    "inj": "",
    "team": 3,
-   "owned": 51.4,
+   "owned": 50.7,
    "gp": 8,
    "seasonGp": 20,
    "min": 35.6,
@@ -8037,6 +7985,58 @@
     "TO": 0.6
    },
    "left": 1
+  },
+  {
+   "id": 4600663,
+   "name": "Zach Edey",
+   "pos": "C",
+   "inj": "",
+   "team": 0,
+   "owned": 40.1,
+   "gp": 6,
+   "seasonGp": 16,
+   "min": 18.2,
+   "src": "son 15 gün + sezon + projeksiyon",
+   "pro": 29,
+   "g": {
+    "0": 10.299,
+    "6": 7.178,
+    "3": 0.918,
+    "2": 0.566,
+    "1": 1.013,
+    "17": 0.061,
+    "11": 1.396,
+    "13": 4.311,
+    "14": 6.369,
+    "15": 1.617,
+    "16": 1.805
+   },
+   "fa": "WAIVERS",
+   "z": {
+    "PTS": -0.86,
+    "REB": 0.87,
+    "AST": -1.29,
+    "STL": -0.96,
+    "BLK": 0.93,
+    "3PM": -1.81,
+    "FG%": 1.79,
+    "FT%": 0.76,
+    "TO": 0.52
+   },
+   "val": -0.05,
+   "valNow": -0.78,
+   "valProj": 2.05,
+   "s": {
+    "PTS": 9.7,
+    "REB": 6.3,
+    "AST": 0.8,
+    "STL": 0.5,
+    "BLK": 0.8,
+    "3PM": 0.0,
+    "FG%": 0.699,
+    "FT%": 0.965,
+    "TO": 1.2
+   }
   },
   {
    "id": 4395702,
@@ -8096,7 +8096,7 @@
    "pos": "PG",
    "inj": "",
    "team": 4,
-   "owned": 88.5,
+   "owned": 88.7,
    "gp": 4,
    "seasonGp": 16,
    "min": 29.5,
@@ -8149,7 +8149,7 @@
    "pos": "SG",
    "inj": "",
    "team": 7,
-   "owned": 42.0,
+   "owned": 41.6,
    "gp": 8,
    "seasonGp": 18,
    "min": 32.0,
@@ -8252,9 +8252,9 @@
    "id": 4277919,
    "name": "Mo Bamba",
    "pos": "C",
-   "inj": "Sakat",
+   "inj": "Belirsiz",
    "team": 6,
-   "owned": 11.1,
+   "owned": 10.6,
    "gp": 7,
    "seasonGp": 15,
    "min": 26.0,
@@ -8307,7 +8307,7 @@
    "pos": "PG",
    "inj": "",
    "team": 12,
-   "owned": 34.2,
+   "owned": 34.1,
    "gp": 7,
    "seasonGp": 18,
    "min": 25.7,
@@ -8360,7 +8360,7 @@
    "pos": "C",
    "inj": "Sakat",
    "team": 4,
-   "owned": 54.9,
+   "owned": 54.8,
    "gp": 4,
    "seasonGp": 4,
    "min": 26.0,
@@ -8466,7 +8466,7 @@
    "pos": "PF",
    "inj": "",
    "team": 3,
-   "owned": 56.4,
+   "owned": 56.3,
    "gp": 7,
    "seasonGp": 18,
    "min": 24.6,
@@ -8519,7 +8519,7 @@
    "pos": "SG",
    "inj": "",
    "team": 2,
-   "owned": 92.1,
+   "owned": 92.0,
    "gp": 6,
    "seasonGp": 18,
    "min": 30.5,
@@ -8676,8 +8676,8 @@
    "name": "Kelly Oubre Jr.",
    "pos": "SF",
    "inj": "",
-   "team": 0,
-   "owned": 14.1,
+   "team": 6,
+   "owned": 14.4,
    "gp": 7,
    "seasonGp": 17,
    "min": 25.3,
@@ -8696,7 +8696,7 @@
     "15": 2.655,
     "16": 3.403
    },
-   "fa": "FREEAGENT",
+   "slot": "",
    "z": {
     "PTS": -0.22,
     "REB": -0.37,
@@ -8721,7 +8721,8 @@
     "FG%": 0.495,
     "FT%": 0.781,
     "TO": 1.0
-   }
+   },
+   "left": 1
   },
   {
    "id": 5142718,
@@ -8729,7 +8730,7 @@
    "pos": "SF",
    "inj": "",
    "team": 14,
-   "owned": 86.5,
+   "owned": 86.7,
    "gp": 6,
    "seasonGp": 15,
    "min": 35.2,
@@ -8782,7 +8783,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 42.9,
+   "owned": 42.7,
    "gp": 7,
    "seasonGp": 18,
    "min": 26.4,
@@ -8834,7 +8835,7 @@
    "pos": "PF",
    "inj": "",
    "team": 14,
-   "owned": 85.3,
+   "owned": 85.4,
    "gp": 7,
    "seasonGp": 19,
    "min": 28.9,
@@ -8887,7 +8888,7 @@
    "pos": "C",
    "inj": "",
    "team": 14,
-   "owned": 38.9,
+   "owned": 38.5,
    "gp": 7,
    "seasonGp": 19,
    "min": 23.9,
@@ -8940,7 +8941,7 @@
    "pos": "PG",
    "inj": "",
    "team": 5,
-   "owned": 39.4,
+   "owned": 38.8,
    "gp": 7,
    "seasonGp": 18,
    "min": 35.6,
@@ -9046,7 +9047,7 @@
    "pos": "SG",
    "inj": "",
    "team": 3,
-   "owned": 74.2,
+   "owned": 74.1,
    "gp": 8,
    "seasonGp": 20,
    "min": 33.4,
@@ -9094,12 +9095,65 @@
    "left": 1
   },
   {
+   "id": 2990984,
+   "name": "Buddy Hield",
+   "pos": "SG",
+   "inj": "",
+   "team": 1,
+   "owned": 7.7,
+   "gp": 8,
+   "seasonGp": 16,
+   "min": 25.0,
+   "src": "son 15 gün + sezon + projeksiyon",
+   "pro": 4,
+   "g": {
+    "0": 12.258,
+    "6": 3.362,
+    "3": 2.087,
+    "2": 0.886,
+    "1": 0.139,
+    "17": 2.858,
+    "11": 1.325,
+    "13": 4.551,
+    "14": 9.243,
+    "15": 0.297,
+    "16": 0.339
+   },
+   "slot": "",
+   "z": {
+    "PTS": -0.5,
+    "REB": -0.68,
+    "AST": -0.68,
+    "STL": -0.15,
+    "BLK": -0.89,
+    "3PM": 1.3,
+    "FG%": 0.18,
+    "FT%": 0.11,
+    "TO": 0.61
+   },
+   "val": -0.7,
+   "valNow": 0.03,
+   "valProj": -3.53,
+   "s": {
+    "PTS": 13.1,
+    "REB": 3.6,
+    "AST": 2.2,
+    "STL": 0.9,
+    "BLK": 0.1,
+    "3PM": 3.1,
+    "FG%": 0.504,
+    "FT%": 0.906,
+    "TO": 1.4
+   },
+   "left": 1
+  },
+  {
    "id": 4278078,
    "name": "P.J. Washington",
    "pos": "PF",
    "inj": "",
    "team": 5,
-   "owned": 30.9,
+   "owned": 30.5,
    "gp": 5,
    "seasonGp": 17,
    "min": 25.2,
@@ -9147,64 +9201,12 @@
    "left": 0
   },
   {
-   "id": 2990984,
-   "name": "Buddy Hield",
-   "pos": "SG",
-   "inj": "",
-   "team": 0,
-   "owned": 7.0,
-   "gp": 8,
-   "seasonGp": 16,
-   "min": 25.0,
-   "src": "son 15 gün + sezon + projeksiyon",
-   "pro": 4,
-   "g": {
-    "0": 12.258,
-    "6": 3.362,
-    "3": 2.087,
-    "2": 0.886,
-    "1": 0.139,
-    "17": 2.858,
-    "11": 1.325,
-    "13": 4.551,
-    "14": 9.243,
-    "15": 0.297,
-    "16": 0.339
-   },
-   "fa": "FREEAGENT",
-   "z": {
-    "PTS": -0.5,
-    "REB": -0.68,
-    "AST": -0.68,
-    "STL": -0.15,
-    "BLK": -0.89,
-    "3PM": 1.3,
-    "FG%": 0.18,
-    "FT%": 0.11,
-    "TO": 0.61
-   },
-   "val": -0.7,
-   "valNow": 0.03,
-   "valProj": -3.53,
-   "s": {
-    "PTS": 13.1,
-    "REB": 3.6,
-    "AST": 2.2,
-    "STL": 0.9,
-    "BLK": 0.1,
-    "3PM": 3.1,
-    "FG%": 0.504,
-    "FT%": 0.906,
-    "TO": 1.4
-   }
-  },
-  {
    "id": 4871145,
    "name": "Josh Giddey",
    "pos": "PG",
-   "inj": "",
+   "inj": "Belirsiz",
    "team": 7,
-   "owned": 94.2,
+   "owned": 94.3,
    "gp": 8,
    "seasonGp": 18,
    "min": 29.6,
@@ -9257,7 +9259,7 @@
    "pos": "PG",
    "inj": "",
    "team": 0,
-   "owned": 1.7,
+   "owned": 2.2,
    "gp": 5,
    "seasonGp": 16,
    "min": 21.2,
@@ -9361,7 +9363,7 @@
    "pos": "SF",
    "inj": "",
    "team": 13,
-   "owned": 41.9,
+   "owned": 41.6,
    "gp": 8,
    "seasonGp": 20,
    "min": 28.6,
@@ -9466,7 +9468,7 @@
    "pos": "PF",
    "inj": "",
    "team": 10,
-   "owned": 28.7,
+   "owned": 28.6,
    "gp": 8,
    "seasonGp": 19,
    "min": 32.2,
@@ -9519,7 +9521,7 @@
    "pos": "C",
    "inj": "",
    "team": 0,
-   "owned": 38.4,
+   "owned": 38.7,
    "gp": 6,
    "seasonGp": 8,
    "min": 23.7,
@@ -9571,7 +9573,7 @@
    "pos": "SF",
    "inj": "",
    "team": 9,
-   "owned": 65.2,
+   "owned": 64.8,
    "gp": 8,
    "seasonGp": 20,
    "min": 28.6,
@@ -9624,7 +9626,7 @@
    "pos": "SF",
    "inj": "",
    "team": 9,
-   "owned": 14.4,
+   "owned": 14.1,
    "gp": 7,
    "seasonGp": 14,
    "min": 30.1,
@@ -9729,7 +9731,7 @@
    "pos": "SF",
    "inj": "",
    "team": 10,
-   "owned": 74.4,
+   "owned": 74.3,
    "gp": 8,
    "seasonGp": 19,
    "min": 31.5,
@@ -9782,7 +9784,7 @@
    "pos": "PG",
    "inj": "",
    "team": 0,
-   "owned": 10.4,
+   "owned": 11.1,
    "gp": 8,
    "seasonGp": 18,
    "min": 20.2,
@@ -9886,7 +9888,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 4.2,
+   "owned": 4.1,
    "gp": 8,
    "seasonGp": 19,
    "min": 30.1,
@@ -9938,7 +9940,7 @@
    "pos": "SG",
    "inj": "",
    "team": 1,
-   "owned": 77.8,
+   "owned": 77.7,
    "gp": 8,
    "seasonGp": 20,
    "min": 29.8,
@@ -10096,7 +10098,7 @@
    "pos": "PG",
    "inj": "",
    "team": 13,
-   "owned": 67.5,
+   "owned": 67.9,
    "gp": 6,
    "seasonGp": 17,
    "min": 30.0,
@@ -10202,7 +10204,7 @@
    "pos": "PF",
    "inj": "",
    "team": 9,
-   "owned": 23.8,
+   "owned": 23.7,
    "gp": 8,
    "seasonGp": 16,
    "min": 30.8,
@@ -10307,7 +10309,7 @@
    "pos": "C",
    "inj": "",
    "team": 12,
-   "owned": 12.7,
+   "owned": 14.1,
    "gp": 1,
    "seasonGp": 1,
    "min": 18.0,
@@ -10360,7 +10362,7 @@
    "pos": "PG",
    "inj": "",
    "team": 5,
-   "owned": 23.0,
+   "owned": 22.8,
    "gp": 8,
    "seasonGp": 18,
    "min": 21.2,
@@ -10413,7 +10415,7 @@
    "pos": "SG",
    "inj": "",
    "team": 12,
-   "owned": 62.2,
+   "owned": 61.7,
    "gp": 7,
    "seasonGp": 18,
    "min": 27.7,
@@ -10466,7 +10468,7 @@
    "pos": "PF",
    "inj": "",
    "team": 1,
-   "owned": 10.8,
+   "owned": 10.7,
    "gp": 5,
    "seasonGp": 16,
    "min": 25.4,
@@ -10569,9 +10571,9 @@
    "id": 4684272,
    "name": "Ja'Kobe Walter",
    "pos": "SG",
-   "inj": "Sakat",
+   "inj": "Belirsiz",
    "team": 14,
-   "owned": 11.3,
+   "owned": 10.8,
    "gp": 6,
    "seasonGp": 18,
    "min": 33.3,
@@ -10616,7 +10618,7 @@
     "FT%": 0.799,
     "TO": 1.0
    },
-   "left": 0
+   "left": 1
   },
   {
    "id": 2596112,
@@ -10729,7 +10731,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 15.8,
+   "owned": 16.1,
    "gp": 7,
    "seasonGp": 19,
    "min": 25.0,
@@ -10781,7 +10783,7 @@
    "pos": "SF",
    "inj": "",
    "team": 9,
-   "owned": 37.8,
+   "owned": 37.7,
    "gp": 5,
    "seasonGp": 15,
    "min": 27.4,
@@ -10887,7 +10889,7 @@
    "pos": "PG",
    "inj": "",
    "team": 14,
-   "owned": 60.1,
+   "owned": 60.5,
    "gp": 5,
    "seasonGp": 10,
    "min": 25.0,
@@ -10940,7 +10942,7 @@
    "pos": "PG",
    "inj": "",
    "team": 1,
-   "owned": 68.5,
+   "owned": 68.2,
    "gp": 7,
    "seasonGp": 19,
    "min": 29.4,
@@ -10985,7 +10987,7 @@
     "FT%": 0.884,
     "TO": 1.2
    },
-   "left": 0
+   "left": 1
   },
   {
    "id": 4594327,
@@ -10993,7 +10995,7 @@
    "pos": "PF",
    "inj": "",
    "team": 0,
-   "owned": 33.4,
+   "owned": 33.3,
    "gp": 7,
    "seasonGp": 11,
    "min": 36.1,
@@ -11045,7 +11047,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 7.6,
+   "owned": 7.4,
    "gp": 7,
    "seasonGp": 16,
    "min": 23.0,
@@ -11097,7 +11099,7 @@
    "pos": "SG",
    "inj": "",
    "team": 2,
-   "owned": 22.4,
+   "owned": 22.9,
    "gp": 8,
    "seasonGp": 20,
    "min": 25.8,
@@ -11150,7 +11152,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 9.7,
+   "owned": 9.4,
    "gp": 7,
    "seasonGp": 16,
    "min": 24.6,
@@ -11202,7 +11204,7 @@
    "pos": "SF",
    "inj": "",
    "team": 2,
-   "owned": 11.1,
+   "owned": 12.0,
    "gp": 6,
    "seasonGp": 15,
    "min": 28.8,
@@ -11255,7 +11257,7 @@
    "pos": "SG",
    "inj": "",
    "team": 13,
-   "owned": 77.7,
+   "owned": 77.5,
    "gp": 7,
    "seasonGp": 17,
    "min": 31.1,
@@ -11308,7 +11310,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 1.1,
+   "owned": 1.2,
    "gp": 7,
    "seasonGp": 17,
    "min": 15.0,
@@ -11360,7 +11362,7 @@
    "pos": "PG",
    "inj": "",
    "team": 0,
-   "owned": 3.8,
+   "owned": 4.0,
    "gp": 7,
    "seasonGp": 19,
    "min": 21.4,
@@ -11410,7 +11412,7 @@
    "id": 4432810,
    "name": "Isaiah Stewart",
    "pos": "C",
-   "inj": "Sakat",
+   "inj": "Belirsiz",
    "team": 0,
    "owned": 3.2,
    "gp": 6,
@@ -11517,7 +11519,7 @@
    "pos": "PG",
    "inj": "",
    "team": 0,
-   "owned": 1.6,
+   "owned": 1.7,
    "gp": 7,
    "seasonGp": 19,
    "min": 20.9,
@@ -11569,7 +11571,7 @@
    "pos": "SF",
    "inj": "Sakat",
    "team": 3,
-   "owned": 75.8,
+   "owned": 75.7,
    "gp": 14,
    "seasonGp": 14,
    "min": 34.1,
@@ -11622,7 +11624,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 7.5,
+   "owned": 7.4,
    "gp": 9,
    "seasonGp": 20,
    "min": 25.1,
@@ -11674,7 +11676,7 @@
    "pos": "SG",
    "inj": "",
    "team": 5,
-   "owned": 29.8,
+   "owned": 29.5,
    "gp": 6,
    "seasonGp": 18,
    "min": 25.0,
@@ -11727,7 +11729,7 @@
    "pos": "C",
    "inj": "",
    "team": 3,
-   "owned": 70.7,
+   "owned": 70.9,
    "gp": 7,
    "seasonGp": 14,
    "min": 25.7,
@@ -11780,7 +11782,7 @@
    "pos": "SG",
    "inj": "",
    "team": 4,
-   "owned": 44.2,
+   "owned": 44.8,
    "gp": 6,
    "seasonGp": 18,
    "min": 24.8,
@@ -11833,7 +11835,7 @@
    "pos": "PG",
    "inj": "Belirsiz",
    "team": 9,
-   "owned": 67.0,
+   "owned": 66.8,
    "gp": 6,
    "seasonGp": 14,
    "min": 34.5,
@@ -11886,7 +11888,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 2.7,
+   "owned": 2.6,
    "gp": 7,
    "seasonGp": 19,
    "min": 21.9,
@@ -11936,7 +11938,7 @@
    "id": 3912848,
    "name": "Dean Wade",
    "pos": "PF",
-   "inj": "Sakat",
+   "inj": "Belirsiz",
    "team": 0,
    "owned": 1.1,
    "gp": 4,
@@ -11990,7 +11992,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 4.3,
+   "owned": 4.4,
    "gp": 6,
    "seasonGp": 18,
    "min": 22.3,
@@ -12042,7 +12044,7 @@
    "pos": "PG",
    "inj": "",
    "team": 0,
-   "owned": 1.2,
+   "owned": 1.1,
    "gp": 8,
    "seasonGp": 12,
    "min": 21.6,
@@ -12094,7 +12096,7 @@
    "pos": "PF",
    "inj": "",
    "team": 5,
-   "owned": 42.1,
+   "owned": 41.8,
    "gp": 7,
    "seasonGp": 17,
    "min": 29.1,
@@ -12199,7 +12201,7 @@
    "pos": "SF",
    "inj": "",
    "team": 9,
-   "owned": 7.9,
+   "owned": 7.7,
    "gp": 7,
    "seasonGp": 19,
    "min": 24.0,
@@ -12304,7 +12306,7 @@
    "pos": "C",
    "inj": "",
    "team": 10,
-   "owned": 16.0,
+   "owned": 15.7,
    "gp": 7,
    "seasonGp": 9,
    "min": 24.7,
@@ -12357,7 +12359,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 2.1,
+   "owned": 2.0,
    "gp": 8,
    "seasonGp": 12,
    "min": 25.0,
@@ -12409,7 +12411,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 1.9,
+   "owned": 2.0,
    "gp": 8,
    "seasonGp": 18,
    "min": 32.2,
@@ -12513,7 +12515,7 @@
    "pos": "PF",
    "inj": "",
    "team": 0,
-   "owned": 3.6,
+   "owned": 3.5,
    "gp": 8,
    "seasonGp": 17,
    "min": 12.4,
@@ -12565,7 +12567,7 @@
    "pos": "PG",
    "inj": "",
    "team": 6,
-   "owned": 91.7,
+   "owned": 91.6,
    "gp": 7,
    "seasonGp": 18,
    "min": 35.6,
@@ -12618,7 +12620,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 8.3,
+   "owned": 8.1,
    "gp": 4,
    "seasonGp": 15,
    "min": 25.8,
@@ -12670,7 +12672,7 @@
    "pos": "SG",
    "inj": "",
    "team": 7,
-   "owned": 33.9,
+   "owned": 34.1,
    "gp": 7,
    "seasonGp": 19,
    "min": 31.0,
@@ -12723,7 +12725,7 @@
    "pos": "C",
    "inj": "",
    "team": 12,
-   "owned": 64.7,
+   "owned": 64.5,
    "gp": 8,
    "seasonGp": 20,
    "min": 22.2,
@@ -12776,7 +12778,7 @@
    "pos": "SG",
    "inj": "",
    "team": 1,
-   "owned": 48.7,
+   "owned": 48.9,
    "gp": 7,
    "seasonGp": 16,
    "min": 19.3,
@@ -12829,7 +12831,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 2.6,
+   "owned": 2.5,
    "gp": 6,
    "seasonGp": 18,
    "min": 25.3,
@@ -12879,7 +12881,7 @@
    "id": 5214640,
    "name": "Kasparas Jakucionis",
    "pos": "PG",
-   "inj": "Sakat",
+   "inj": "Belirsiz",
    "team": 0,
    "owned": 1.9,
    "gp": 6,
@@ -12933,7 +12935,7 @@
    "pos": "C",
    "inj": "",
    "team": 10,
-   "owned": 8.9,
+   "owned": 8.7,
    "gp": 5,
    "seasonGp": 16,
    "min": 20.0,
@@ -12986,7 +12988,7 @@
    "pos": "SG",
    "inj": "",
    "team": 14,
-   "owned": 8.3,
+   "owned": 7.9,
    "gp": 7,
    "seasonGp": 18,
    "min": 33.1,
@@ -13039,7 +13041,7 @@
    "pos": "SG",
    "inj": "",
    "team": 2,
-   "owned": 13.1,
+   "owned": 13.7,
    "gp": 7,
    "seasonGp": 20,
    "min": 23.3,
@@ -13092,7 +13094,7 @@
    "pos": "PF",
    "inj": "",
    "team": 2,
-   "owned": 61.6,
+   "owned": 61.3,
    "gp": 7,
    "seasonGp": 19,
    "min": 33.4,
@@ -13145,7 +13147,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 3.5,
+   "owned": 3.4,
    "gp": 7,
    "seasonGp": 18,
    "min": 25.3,
@@ -13197,7 +13199,7 @@
    "pos": "PG",
    "inj": "",
    "team": 0,
-   "owned": 0.5,
+   "owned": 0.4,
    "gp": 6,
    "seasonGp": 6,
    "min": 11.0,
@@ -13249,7 +13251,7 @@
    "pos": "C",
    "inj": "",
    "team": 0,
-   "owned": 5.5,
+   "owned": 5.2,
    "gp": 7,
    "seasonGp": 17,
    "min": 22.0,
@@ -13301,7 +13303,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 3.0,
+   "owned": 3.1,
    "gp": 6,
    "seasonGp": 16,
    "min": 30.5,
@@ -13353,7 +13355,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 1.6,
+   "owned": 1.5,
    "gp": 7,
    "seasonGp": 19,
    "min": 18.3,
@@ -13405,7 +13407,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 3.9,
+   "owned": 3.8,
    "gp": 8,
    "seasonGp": 20,
    "min": 23.2,
@@ -13457,7 +13459,7 @@
    "pos": "SF",
    "inj": "",
    "team": 7,
-   "owned": 56.4,
+   "owned": 57.3,
    "gp": 8,
    "seasonGp": 20,
    "min": 27.9,
@@ -13510,7 +13512,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 1.3,
+   "owned": 1.2,
    "gp": 5,
    "seasonGp": 16,
    "min": 14.4,
@@ -13666,7 +13668,7 @@
    "pos": "SG",
    "inj": "",
    "team": 4,
-   "owned": 7.7,
+   "owned": 7.5,
    "gp": 8,
    "seasonGp": 17,
    "min": 25.2,
@@ -13719,7 +13721,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 7.7,
+   "owned": 7.5,
    "gp": 8,
    "seasonGp": 17,
    "min": 26.4,
@@ -13771,7 +13773,7 @@
    "pos": "PG",
    "inj": "",
    "team": 0,
-   "owned": 4.5,
+   "owned": 4.4,
    "gp": 8,
    "seasonGp": 20,
    "min": 17.9,
@@ -13823,7 +13825,7 @@
    "pos": "PG",
    "inj": "",
    "team": 14,
-   "owned": 70.3,
+   "owned": 70.6,
    "gp": 5,
    "seasonGp": 15,
    "min": 31.2,
@@ -13876,7 +13878,7 @@
    "pos": "PG",
    "inj": "",
    "team": 9,
-   "owned": 91.0,
+   "owned": 90.9,
    "gp": 5,
    "seasonGp": 17,
    "min": 27.8,
@@ -13929,7 +13931,7 @@
    "pos": "PF",
    "inj": "",
    "team": 0,
-   "owned": 0.9,
+   "owned": 1.0,
    "gp": 7,
    "seasonGp": 18,
    "min": 24.9,
@@ -13981,7 +13983,7 @@
    "pos": "PF",
    "inj": "",
    "team": 5,
-   "owned": 22.4,
+   "owned": 22.2,
    "gp": 6,
    "seasonGp": 16,
    "min": 24.0,
@@ -14138,7 +14140,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 1.9,
+   "owned": 2.0,
    "gp": 7,
    "seasonGp": 20,
    "min": 26.6,
@@ -14190,7 +14192,7 @@
    "pos": "PG",
    "inj": "",
    "team": 3,
-   "owned": 19.3,
+   "owned": 19.6,
    "gp": 6,
    "seasonGp": 9,
    "min": 27.0,
@@ -14347,7 +14349,7 @@
    "pos": "PG",
    "inj": "Sakat",
    "team": 0,
-   "owned": 3.8,
+   "owned": 3.7,
    "gp": 4,
    "seasonGp": 14,
    "min": 22.8,
@@ -14555,7 +14557,7 @@
    "pos": "SF",
    "inj": "",
    "team": 12,
-   "owned": 71.5,
+   "owned": 71.4,
    "gp": 3,
    "seasonGp": 3,
    "min": 28.3,
@@ -14710,7 +14712,7 @@
    "id": 4576060,
    "name": "Ryan Kalkbrenner",
    "pos": "C",
-   "inj": "Belirsiz",
+   "inj": "",
    "team": 0,
    "owned": 1.4,
    "gp": 4,
@@ -14920,7 +14922,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 9.6,
+   "owned": 9.4,
    "gp": 8,
    "seasonGp": 20,
    "min": 24.6,
@@ -14972,7 +14974,7 @@
    "pos": "PG",
    "inj": "",
    "team": 0,
-   "owned": 8.9,
+   "owned": 9.2,
    "gp": 7,
    "seasonGp": 14,
    "min": 23.7,
@@ -15076,7 +15078,7 @@
    "pos": "SF",
    "inj": "",
    "team": 7,
-   "owned": 30.9,
+   "owned": 30.6,
    "gp": 7,
    "seasonGp": 18,
    "min": 28.3,
@@ -15181,7 +15183,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 2.0,
+   "owned": 1.9,
    "gp": 7,
    "seasonGp": 18,
    "min": 20.1,
@@ -15441,7 +15443,7 @@
    "pos": "PF",
    "inj": "",
    "team": 0,
-   "owned": 11.3,
+   "owned": 11.2,
    "gp": 4,
    "seasonGp": 15,
    "min": 14.2,
@@ -15545,7 +15547,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 9.9,
+   "owned": 9.8,
    "gp": 7,
    "seasonGp": 17,
    "min": 16.9,
@@ -15595,9 +15597,9 @@
    "id": 4997536,
    "name": "Gui Santos",
    "pos": "SF",
-   "inj": "Sakat",
+   "inj": "Belirsiz",
    "team": 0,
-   "owned": 1.0,
+   "owned": 0.9,
    "gp": 7,
    "seasonGp": 16,
    "min": 19.3,
@@ -15649,7 +15651,7 @@
    "pos": "PF",
    "inj": "",
    "team": 0,
-   "owned": 0.9,
+   "owned": 0.8,
    "gp": 9,
    "seasonGp": 15,
    "min": 22.7,
@@ -15701,7 +15703,7 @@
    "pos": "C",
    "inj": "",
    "team": 7,
-   "owned": 71.4,
+   "owned": 71.2,
    "gp": 8,
    "seasonGp": 19,
    "min": 30.2,
@@ -16014,8 +16016,8 @@
    "name": "Oso Ighodaro",
    "pos": "PF",
    "inj": "",
-   "team": 6,
-   "owned": 13.2,
+   "team": 0,
+   "owned": 13.1,
    "gp": 7,
    "seasonGp": 16,
    "min": 25.9,
@@ -16034,7 +16036,7 @@
     "15": 1.081,
     "16": 2.604
    },
-   "slot": "Yedek",
+   "fa": "WAIVERS",
    "z": {
     "PTS": -1.48,
     "REB": 0.1,
@@ -16059,8 +16061,7 @@
     "FG%": 0.637,
     "FT%": 0.408,
     "TO": 1.5
-   },
-   "left": 1
+   }
   },
   {
    "id": 4702177,
@@ -16432,7 +16433,7 @@
    "pos": "C",
    "inj": "",
    "team": 0,
-   "owned": 0.3,
+   "owned": 0.4,
    "gp": 6,
    "seasonGp": 15,
    "min": 16.8,
@@ -16588,7 +16589,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 18.9,
+   "owned": 18.8,
    "gp": 6,
    "seasonGp": 18,
    "min": 20.8,
@@ -16692,7 +16693,7 @@
    "pos": "PG",
    "inj": "",
    "team": 0,
-   "owned": 8.5,
+   "owned": 8.3,
    "gp": 8,
    "seasonGp": 18,
    "min": 19.0,
@@ -16796,7 +16797,7 @@
    "pos": "PF",
    "inj": "",
    "team": 0,
-   "owned": 14.4,
+   "owned": 14.8,
    "gp": 7,
    "seasonGp": 19,
    "min": 29.9,
@@ -16848,7 +16849,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 0.8,
+   "owned": 0.7,
    "gp": 7,
    "seasonGp": 19,
    "min": 15.1,
@@ -16952,7 +16953,7 @@
    "pos": "PF",
    "inj": "",
    "team": 0,
-   "owned": 5.8,
+   "owned": 5.9,
    "gp": 7,
    "seasonGp": 16,
    "min": 19.1,
@@ -17160,7 +17161,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 50.5,
+   "owned": 50.3,
    "gp": 7,
    "seasonGp": 16,
    "min": 20.3,
@@ -17264,7 +17265,7 @@
    "pos": "PG",
    "inj": "",
    "team": 0,
-   "owned": 4.8,
+   "owned": 4.7,
    "gp": 6,
    "seasonGp": 18,
    "min": 21.5,
@@ -17368,7 +17369,7 @@
    "pos": "C",
    "inj": "",
    "team": 0,
-   "owned": 5.0,
+   "owned": 4.9,
    "gp": 6,
    "seasonGp": 19,
    "min": 18.5,
@@ -17628,7 +17629,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 1.1,
+   "owned": 1.2,
    "gp": 4,
    "seasonGp": 13,
    "min": 21.0,
@@ -17784,7 +17785,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 0.1,
+   "owned": 0.2,
    "gp": 4,
    "seasonGp": 10,
    "min": 14.2,
@@ -17984,58 +17985,6 @@
     "FG%": 0.423,
     "FT%": 0.862,
     "TO": 0.9
-   }
-  },
-  {
-   "id": 4595400,
-   "name": "Olivier-Maxence Prosper",
-   "pos": "PF",
-   "inj": "",
-   "team": 0,
-   "owned": 0.1,
-   "gp": 9,
-   "seasonGp": 14,
-   "min": 17.4,
-   "src": "son 15 gün + sezon + projeksiyon",
-   "pro": 29,
-   "g": {
-    "0": 7.96,
-    "6": 2.965,
-    "3": 0.553,
-    "2": 0.295,
-    "1": 0.118,
-    "17": 0.659,
-    "11": 0.72,
-    "13": 2.694,
-    "14": 5.383,
-    "15": 1.914,
-    "16": 2.402
-   },
-   "fa": "FREEAGENT",
-   "z": {
-    "PTS": -1.28,
-    "REB": -0.84,
-    "AST": -1.48,
-    "STL": -1.64,
-    "BLK": -0.93,
-    "3PM": -1.14,
-    "FG%": 0.18,
-    "FT%": 0.11,
-    "TO": 1.38
-   },
-   "val": -5.65,
-   "valNow": -6.1,
-   "valProj": -3.72,
-   "s": {
-    "PTS": 7.7,
-    "REB": 2.9,
-    "AST": 0.5,
-    "STL": 0.2,
-    "BLK": 0.1,
-    "3PM": 0.6,
-    "FG%": 0.491,
-    "FT%": 0.808,
-    "TO": 0.7
    }
   },
   {
@@ -18354,7 +18303,7 @@
    "id": 2991235,
    "name": "Steven Adams",
    "pos": "C",
-   "inj": "Belirsiz",
+   "inj": "Sakat",
    "team": 0,
    "owned": 0.3,
    "gp": 5,
@@ -18616,7 +18565,7 @@
    "pos": "SG",
    "inj": "",
    "team": 0,
-   "owned": 2.5,
+   "owned": 2.4,
    "gp": 12,
    "seasonGp": 12,
    "min": 14.7,
@@ -18720,7 +18669,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 0.4,
+   "owned": 0.5,
    "gp": 5,
    "seasonGp": 17,
    "min": 30.2,
@@ -18928,7 +18877,7 @@
    "pos": "PF",
    "inj": "",
    "team": 0,
-   "owned": 0.5,
+   "owned": 0.6,
    "gp": 6,
    "seasonGp": 18,
    "min": 12.0,
@@ -19443,6 +19392,58 @@
    }
   },
   {
+   "id": 4432107,
+   "name": "Marcus Sasser",
+   "pos": "PG",
+   "inj": "",
+   "team": 0,
+   "owned": 0.1,
+   "gp": 12,
+   "seasonGp": 12,
+   "min": 14.9,
+   "src": "sezon + projeksiyon",
+   "pro": 6,
+   "g": {
+    "0": 5.343,
+    "6": 1.14,
+    "3": 1.88,
+    "2": 0.29,
+    "1": 0.09,
+    "17": 0.953,
+    "11": 0.76,
+    "13": 1.97,
+    "14": 4.7,
+    "15": 0.45,
+    "16": 0.54
+   },
+   "fa": "FREEAGENT",
+   "z": {
+    "PTS": -1.75,
+    "REB": -1.58,
+    "AST": -0.79,
+    "STL": -1.65,
+    "BLK": -0.99,
+    "3PM": -0.82,
+    "FG%": -0.35,
+    "FT%": 0.09,
+    "TO": 1.33
+   },
+   "val": -6.51,
+   "valNow": -7.17,
+   "valProj": -5.54,
+   "s": {
+    "PTS": 5.1,
+    "REB": 1.2,
+    "AST": 1.7,
+    "STL": 0.1,
+    "BLK": 0.1,
+    "3PM": 0.8,
+    "FG%": 0.426,
+    "FT%": 0.833,
+    "TO": 0.7
+   }
+  },
+  {
    "id": 4845374,
    "name": "Bub Carrington",
    "pos": "PG",
@@ -19552,7 +19553,7 @@
    "pos": "SF",
    "inj": "",
    "team": 0,
-   "owned": 0.3,
+   "owned": 0.2,
    "gp": 7,
    "seasonGp": 10,
    "min": 18.1,
@@ -19604,7 +19605,7 @@
    "pos": "PF",
    "inj": "Belirsiz",
    "team": 0,
-   "owned": 0.1,
+   "owned": 0.2,
    "gp": 8,
    "seasonGp": 17,
    "min": 10.6,
@@ -19706,7 +19707,7 @@
    "id": 5108024,
    "name": "Yanic Konan Niederhauser",
    "pos": "C",
-   "inj": "Sakat",
+   "inj": "Belirsiz",
    "team": 0,
    "owned": 0.5,
    "gp": 5,
@@ -20952,6 +20953,58 @@
    }
   },
   {
+   "id": 5289900,
+   "name": "Mohamed Diawara",
+   "pos": "PF",
+   "inj": "",
+   "team": 0,
+   "owned": 0.1,
+   "gp": 3,
+   "seasonGp": 9,
+   "min": 5.0,
+   "src": "son 15 gün + sezon + projeksiyon",
+   "pro": 18,
+   "g": {
+    "0": 1.894,
+    "6": 1.514,
+    "3": 0.893,
+    "2": 0.041,
+    "1": 0.087,
+    "17": 0.403,
+    "11": 0.181,
+    "13": 0.672,
+    "14": 2.254,
+    "15": 0.146,
+    "16": 0.194
+   },
+   "fa": "FREEAGENT",
+   "z": {
+    "PTS": -2.38,
+    "REB": -1.43,
+    "AST": -1.3,
+    "STL": -2.28,
+    "BLK": -0.99,
+    "3PM": -1.43,
+    "FG%": -0.61,
+    "FT%": -0.23,
+    "TO": 2.06
+   },
+   "val": -8.59,
+   "valNow": -8.83,
+   "valProj": -7.22,
+   "s": {
+    "PTS": 1.5,
+    "REB": 1.5,
+    "AST": 0.9,
+    "STL": 0.0,
+    "BLK": 0.1,
+    "3PM": 0.3,
+    "FG%": 0.234,
+    "FT%": 0.281,
+    "TO": 0.1
+   }
+  },
+  {
    "id": 5258459,
    "name": "Ebuka Okorie",
    "pos": "SG",
@@ -21482,11 +21535,9 @@
    6442,
    5041935,
    6430,
-   4432166,
    4433621,
    4066336,
    4432158,
-   6606,
    4432573,
    3934719,
    4397140,
@@ -21502,7 +21553,6 @@
    2490149,
    4277919,
    4277961,
-   4684272,
    4683692,
    2991070,
    4395625,
@@ -21513,315 +21563,315 @@
  "sim": {
   "teams": {
    "1": {
-    "po": 0.6834,
-    "final": 0.1827,
-    "champ": 0.0955,
-    "seed1": 0.0261,
-    "seed": 5.49,
-    "w": 93.9,
-    "l": 94.1,
-    "rank": 6.86,
+    "po": 0.6579,
+    "final": 0.1557,
+    "champ": 0.0785,
+    "seed1": 0.0185,
+    "seed": 5.5,
+    "w": 93.4,
+    "l": 94.6,
+    "rank": 6.97,
     "seeds": [
-     0.0261,
-     0.0447,
-     0.058,
-     0.0827,
-     0.0994,
-     0.1097,
-     0.124,
-     0.1388
+     0.0185,
+     0.0454,
+     0.0646,
+     0.0787,
+     0.0929,
+     0.1032,
+     0.123,
+     0.1316
     ],
     "reach": [
-     0.6834,
-     0.3408,
-     0.1827,
-     0.0955
+     0.6579,
+     0.3106,
+     0.1557,
+     0.0785
     ]
    },
    "2": {
-    "po": 0.9347,
-    "final": 0.281,
-    "champ": 0.1394,
-    "seed1": 0.0984,
-    "seed": 4.08,
-    "w": 103.5,
-    "l": 85.5,
-    "rank": 4.43,
+    "po": 0.9173,
+    "final": 0.2546,
+    "champ": 0.1181,
+    "seed1": 0.0628,
+    "seed": 4.26,
+    "w": 102.5,
+    "l": 86.5,
+    "rank": 4.69,
     "seeds": [
-     0.0984,
-     0.1646,
-     0.1562,
-     0.1351,
-     0.1224,
-     0.1069,
-     0.0889,
-     0.0622
+     0.0628,
+     0.1627,
+     0.1554,
+     0.1379,
+     0.1272,
+     0.1092,
+     0.0901,
+     0.072
     ],
     "reach": [
-     0.9347,
-     0.5223,
-     0.281,
-     0.1394
+     0.9173,
+     0.4979,
+     0.2546,
+     0.1181
     ]
    },
    "3": {
-    "po": 0.5232,
-    "final": 0.0467,
-    "champ": 0.0178,
-    "seed1": 0.0079,
-    "seed": 6.06,
-    "w": 90.0,
-    "l": 98.0,
-    "rank": 7.87,
+    "po": 0.6902,
+    "final": 0.0863,
+    "champ": 0.0322,
+    "seed1": 0.0193,
+    "seed": 5.53,
+    "w": 94.2,
+    "l": 93.8,
+    "rank": 6.83,
     "seeds": [
-     0.0079,
-     0.0197,
-     0.0325,
-     0.0487,
-     0.0718,
-     0.0822,
-     0.1068,
-     0.1536
+     0.0193,
+     0.0449,
+     0.0602,
+     0.0886,
+     0.0997,
+     0.1084,
+     0.1275,
+     0.1416
     ],
     "reach": [
-     0.5232,
-     0.1544,
-     0.0467,
-     0.0178
+     0.6902,
+     0.2313,
+     0.0863,
+     0.0322
     ]
    },
    "4": {
-    "po": 0.0038,
-    "final": 0.0004,
+    "po": 0.0028,
+    "final": 0.0003,
     "champ": 0.0001,
     "seed1": 0.0,
-    "seed": 7.63,
-    "w": 62.8,
-    "l": 126.2,
-    "rank": 11.78,
+    "seed": 7.64,
+    "w": 62.0,
+    "l": 127.0,
+    "rank": 11.81,
     "seeds": [
      0.0,
      0.0,
      0.0,
      0.0,
      0.0001,
-     0.0001,
-     0.0009,
-     0.0027
+     0.0002,
+     0.0003,
+     0.0022
     ],
     "reach": [
-     0.0038,
-     0.0007,
-     0.0004,
+     0.0028,
+     0.0003,
+     0.0003,
      0.0001
     ]
    },
    "5": {
-    "po": 0.9023,
-    "final": 0.1759,
-    "champ": 0.0735,
-    "seed1": 0.0615,
-    "seed": 4.62,
-    "w": 101.0,
-    "l": 88.0,
-    "rank": 5.1,
+    "po": 0.8814,
+    "final": 0.1571,
+    "champ": 0.0611,
+    "seed1": 0.0432,
+    "seed": 4.76,
+    "w": 100.0,
+    "l": 89.0,
+    "rank": 5.33,
     "seeds": [
-     0.0615,
-     0.1065,
-     0.1233,
-     0.1437,
-     0.1408,
-     0.1266,
-     0.1146,
-     0.0853
+     0.0432,
+     0.1,
+     0.1265,
+     0.1343,
+     0.135,
+     0.1311,
+     0.115,
+     0.0963
     ],
     "reach": [
-     0.9023,
-     0.4088,
-     0.1759,
-     0.0735
+     0.8814,
+     0.381,
+     0.1571,
+     0.0611
     ]
    },
    "6": {
-    "po": 0.9857,
-    "final": 0.3656,
-    "champ": 0.1978,
-    "seed1": 0.3703,
-    "seed": 2.63,
-    "w": 110.8,
-    "l": 78.2,
-    "rank": 2.73,
+    "po": 0.9965,
+    "final": 0.4777,
+    "champ": 0.2974,
+    "seed1": 0.5594,
+    "seed": 1.98,
+    "w": 115.0,
+    "l": 74.0,
+    "rank": 2.01,
     "seeds": [
-     0.3703,
-     0.2115,
-     0.1403,
-     0.0972,
-     0.069,
-     0.0498,
-     0.0315,
-     0.0161
+     0.5594,
+     0.1919,
+     0.1034,
+     0.0584,
+     0.0409,
+     0.023,
+     0.0121,
+     0.0074
     ],
     "reach": [
-     0.9857,
-     0.6495,
-     0.3656,
-     0.1978
+     0.9965,
+     0.7385,
+     0.4777,
+     0.2974
     ]
    },
    "7": {
-    "po": 0.0974,
-    "final": 0.0065,
-    "champ": 0.0023,
+    "po": 0.0817,
+    "final": 0.0042,
+    "champ": 0.0014,
     "seed1": 0.0,
-    "seed": 7.18,
-    "w": 77.8,
-    "l": 111.2,
-    "rank": 10.38,
+    "seed": 7.17,
+    "w": 76.9,
+    "l": 112.1,
+    "rank": 10.49,
     "seeds": [
      0.0,
      0.0,
-     0.0003,
-     0.0017,
-     0.0055,
-     0.014,
-     0.0268,
-     0.0491
+     0.0006,
+     0.001,
+     0.0053,
+     0.0112,
+     0.0226,
+     0.041
     ],
     "reach": [
-     0.0974,
-     0.0191,
-     0.0065,
-     0.0023
+     0.0817,
+     0.0171,
+     0.0042,
+     0.0014
     ]
    },
    "9": {
-    "po": 0.8529,
-    "final": 0.1626,
-    "champ": 0.0738,
-    "seed1": 0.0489,
-    "seed": 4.8,
-    "w": 99.4,
-    "l": 89.6,
-    "rank": 5.52,
+    "po": 0.8245,
+    "final": 0.1445,
+    "champ": 0.0609,
+    "seed1": 0.0314,
+    "seed": 4.97,
+    "w": 98.2,
+    "l": 90.8,
+    "rank": 5.8,
     "seeds": [
-     0.0489,
-     0.0921,
-     0.1156,
-     0.1252,
-     0.1271,
+     0.0314,
+     0.0831,
+     0.1111,
+     0.1179,
      0.1262,
-     0.1191,
-     0.0987
+     0.1257,
+     0.1214,
+     0.1077
     ],
     "reach": [
-     0.8529,
-     0.375,
-     0.1626,
-     0.0738
+     0.8245,
+     0.3483,
+     0.1445,
+     0.0609
     ]
    },
    "10": {
-    "po": 0.8615,
-    "final": 0.2398,
-    "champ": 0.1274,
-    "seed1": 0.0635,
-    "seed": 4.65,
-    "w": 100.3,
-    "l": 88.7,
-    "rank": 5.33,
+    "po": 0.8298,
+    "final": 0.2151,
+    "champ": 0.1061,
+    "seed1": 0.0434,
+    "seed": 4.76,
+    "w": 99.4,
+    "l": 89.6,
+    "rank": 5.58,
     "seeds": [
-     0.0635,
-     0.0985,
-     0.122,
-     0.1259,
-     0.125,
-     0.124,
-     0.1102,
-     0.0924
+     0.0434,
+     0.0959,
+     0.1155,
+     0.1308,
+     0.1213,
+     0.1166,
+     0.1111,
+     0.0952
     ],
     "reach": [
-     0.8615,
-     0.4608,
-     0.2398,
-     0.1274
+     0.8298,
+     0.4399,
+     0.2151,
+     0.1061
     ]
    },
    "12": {
-    "po": 0.7304,
-    "final": 0.1122,
-    "champ": 0.0425,
-    "seed1": 0.0248,
-    "seed": 5.4,
-    "w": 95.7,
-    "l": 93.3,
-    "rank": 6.54,
+    "po": 0.6828,
+    "final": 0.0993,
+    "champ": 0.0391,
+    "seed1": 0.0151,
+    "seed": 5.46,
+    "w": 94.7,
+    "l": 94.3,
+    "rank": 6.8,
     "seeds": [
-     0.0248,
-     0.0531,
-     0.0755,
-     0.0893,
-     0.1035,
-     0.1159,
-     0.1309,
-     0.1374
+     0.0151,
+     0.0486,
+     0.0704,
+     0.0844,
+     0.1,
+     0.1119,
+     0.1213,
+     0.1311
     ],
     "reach": [
-     0.7304,
-     0.2781,
-     0.1122,
-     0.0425
+     0.6828,
+     0.2553,
+     0.0993,
+     0.0391
     ]
    },
    "13": {
-    "po": 0.974,
-    "final": 0.3531,
-    "champ": 0.1992,
-    "seed1": 0.2935,
-    "seed": 3.05,
-    "w": 108.9,
-    "l": 80.1,
-    "rank": 3.22,
+    "po": 0.9594,
+    "final": 0.3239,
+    "champ": 0.1719,
+    "seed1": 0.2021,
+    "seed": 3.38,
+    "w": 107.0,
+    "l": 82.0,
+    "rank": 3.63,
     "seeds": [
-     0.2935,
-     0.1932,
-     0.1473,
-     0.1109,
-     0.0822,
-     0.0638,
-     0.0487,
-     0.0344
+     0.2021,
+     0.2066,
+     0.1594,
+     0.1256,
+     0.092,
+     0.0712,
+     0.057,
+     0.0455
     ],
     "reach": [
-     0.974,
-     0.6192,
-     0.3531,
-     0.1992
+     0.9594,
+     0.59,
+     0.3239,
+     0.1719
     ]
    },
    "14": {
-    "po": 0.4507,
-    "final": 0.0735,
-    "champ": 0.0307,
-    "seed1": 0.0051,
-    "seed": 6.1,
-    "w": 88.9,
-    "l": 100.1,
-    "rank": 8.24,
+    "po": 0.4757,
+    "final": 0.0813,
+    "champ": 0.0332,
+    "seed1": 0.0048,
+    "seed": 6.01,
+    "w": 89.7,
+    "l": 99.3,
+    "rank": 8.07,
     "seeds": [
-     0.0051,
-     0.0161,
-     0.029,
-     0.0396,
-     0.0532,
-     0.0808,
-     0.0976,
-     0.1293
+     0.0048,
+     0.0209,
+     0.0329,
+     0.0424,
+     0.0594,
+     0.0883,
+     0.0986,
+     0.1284
     ],
     "reach": [
-     0.4507,
-     0.1713,
-     0.0735,
-     0.0307
+     0.4757,
+     0.1898,
+     0.0813,
+     0.0332
     ]
    }
   },
@@ -21842,160 +21892,160 @@
   "rounds": 3,
   "h2h": {
    "1": {
-    "2": 0.461,
-    "3": 0.743,
-    "4": 0.898,
-    "5": 0.604,
-    "6": 0.411,
-    "7": 0.844,
-    "9": 0.568,
-    "10": 0.491,
-    "12": 0.64,
-    "13": 0.405,
-    "14": 0.659
+    "2": 0.456,
+    "3": 0.656,
+    "4": 0.897,
+    "5": 0.603,
+    "6": 0.312,
+    "7": 0.84,
+    "9": 0.564,
+    "10": 0.485,
+    "12": 0.635,
+    "13": 0.408,
+    "14": 0.625
    },
    "2": {
-    "1": 0.539,
-    "3": 0.759,
-    "4": 0.892,
+    "1": 0.544,
+    "3": 0.687,
+    "4": 0.891,
     "5": 0.61,
-    "6": 0.45,
-    "7": 0.849,
+    "6": 0.358,
+    "7": 0.848,
     "9": 0.593,
-    "10": 0.536,
+    "10": 0.537,
     "12": 0.674,
-    "13": 0.438,
-    "14": 0.672
+    "13": 0.44,
+    "14": 0.641
    },
    "3": {
-    "1": 0.257,
-    "2": 0.241,
-    "4": 0.692,
-    "5": 0.335,
-    "6": 0.197,
-    "7": 0.617,
-    "9": 0.331,
-    "10": 0.243,
-    "12": 0.369,
-    "13": 0.184,
-    "14": 0.403
+    "1": 0.344,
+    "2": 0.313,
+    "4": 0.774,
+    "5": 0.424,
+    "6": 0.192,
+    "7": 0.697,
+    "9": 0.41,
+    "10": 0.319,
+    "12": 0.458,
+    "13": 0.253,
+    "14": 0.461
    },
    "4": {
-    "1": 0.102,
-    "2": 0.108,
-    "3": 0.308,
-    "5": 0.165,
-    "6": 0.074,
-    "7": 0.421,
-    "9": 0.147,
-    "10": 0.109,
-    "12": 0.195,
-    "13": 0.077,
-    "14": 0.222
+    "1": 0.103,
+    "2": 0.109,
+    "3": 0.226,
+    "5": 0.166,
+    "6": 0.047,
+    "7": 0.422,
+    "9": 0.149,
+    "10": 0.111,
+    "12": 0.197,
+    "13": 0.079,
+    "14": 0.198
    },
    "5": {
-    "1": 0.396,
+    "1": 0.397,
     "2": 0.39,
-    "3": 0.665,
-    "4": 0.835,
-    "6": 0.33,
-    "7": 0.803,
-    "9": 0.505,
-    "10": 0.411,
+    "3": 0.576,
+    "4": 0.834,
+    "6": 0.243,
+    "7": 0.802,
+    "9": 0.506,
+    "10": 0.412,
     "12": 0.558,
-    "13": 0.334,
-    "14": 0.58
+    "13": 0.337,
+    "14": 0.546
    },
    "6": {
-    "1": 0.589,
-    "2": 0.55,
-    "3": 0.803,
-    "4": 0.926,
-    "5": 0.67,
-    "7": 0.892,
-    "9": 0.654,
-    "10": 0.572,
-    "12": 0.715,
-    "13": 0.496,
-    "14": 0.731
+    "1": 0.688,
+    "2": 0.642,
+    "3": 0.808,
+    "4": 0.953,
+    "5": 0.757,
+    "7": 0.931,
+    "9": 0.746,
+    "10": 0.669,
+    "12": 0.793,
+    "13": 0.596,
+    "14": 0.784
    },
    "7": {
-    "1": 0.156,
-    "2": 0.151,
-    "3": 0.383,
-    "4": 0.579,
-    "5": 0.197,
-    "6": 0.108,
-    "9": 0.202,
-    "10": 0.152,
-    "12": 0.261,
-    "13": 0.111,
-    "14": 0.274
+    "1": 0.16,
+    "2": 0.152,
+    "3": 0.303,
+    "4": 0.578,
+    "5": 0.198,
+    "6": 0.069,
+    "9": 0.203,
+    "10": 0.154,
+    "12": 0.262,
+    "13": 0.113,
+    "14": 0.248
    },
    "9": {
-    "1": 0.432,
+    "1": 0.436,
     "2": 0.407,
-    "3": 0.669,
-    "4": 0.853,
-    "5": 0.495,
-    "6": 0.346,
-    "7": 0.798,
-    "10": 0.414,
+    "3": 0.59,
+    "4": 0.851,
+    "5": 0.494,
+    "6": 0.254,
+    "7": 0.797,
+    "10": 0.415,
     "12": 0.578,
-    "13": 0.349,
-    "14": 0.581
+    "13": 0.35,
+    "14": 0.551
    },
    "10": {
-    "1": 0.509,
-    "2": 0.464,
-    "3": 0.757,
-    "4": 0.891,
-    "5": 0.589,
-    "6": 0.428,
-    "7": 0.848,
-    "9": 0.586,
+    "1": 0.515,
+    "2": 0.463,
+    "3": 0.681,
+    "4": 0.889,
+    "5": 0.588,
+    "6": 0.331,
+    "7": 0.846,
+    "9": 0.585,
     "12": 0.64,
-    "13": 0.41,
-    "14": 0.67
+    "13": 0.411,
+    "14": 0.639
    },
    "12": {
-    "1": 0.36,
+    "1": 0.365,
     "2": 0.326,
-    "3": 0.631,
-    "4": 0.805,
+    "3": 0.542,
+    "4": 0.803,
     "5": 0.442,
-    "6": 0.285,
-    "7": 0.739,
+    "6": 0.207,
+    "7": 0.738,
     "9": 0.422,
     "10": 0.36,
-    "13": 0.277,
-    "14": 0.514
+    "13": 0.278,
+    "14": 0.48
    },
    "13": {
-    "1": 0.595,
-    "2": 0.562,
-    "3": 0.816,
-    "4": 0.923,
-    "5": 0.666,
-    "6": 0.504,
-    "7": 0.889,
-    "9": 0.651,
-    "10": 0.59,
-    "12": 0.723,
-    "14": 0.734
+    "1": 0.592,
+    "2": 0.56,
+    "3": 0.747,
+    "4": 0.921,
+    "5": 0.663,
+    "6": 0.404,
+    "7": 0.887,
+    "9": 0.65,
+    "10": 0.589,
+    "12": 0.722,
+    "14": 0.702
    },
    "14": {
-    "1": 0.341,
-    "2": 0.328,
-    "3": 0.597,
-    "4": 0.778,
-    "5": 0.42,
-    "6": 0.269,
-    "7": 0.726,
-    "9": 0.419,
-    "10": 0.33,
-    "12": 0.486,
-    "13": 0.266
+    "1": 0.375,
+    "2": 0.359,
+    "3": 0.539,
+    "4": 0.802,
+    "5": 0.454,
+    "6": 0.216,
+    "7": 0.752,
+    "9": 0.449,
+    "10": 0.361,
+    "12": 0.52,
+    "13": 0.298
    }
   }
  },
@@ -22007,8 +22057,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 30,
-   "owned": 1.7,
-   "chg": 0.77,
+   "owned": 2.2,
+   "chg": 1.3,
    "gp": {
     "l7": 2,
     "l15": 5,
@@ -22073,7 +22123,7 @@
     "16": 1.109
    },
    "val": -0.95,
-   "score": 9.26
+   "score": 9.53
   },
   {
    "id": 3195,
@@ -22082,8 +22132,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 2,
-   "owned": 0.5,
-   "chg": -0.07,
+   "owned": 0.4,
+   "chg": -0.08,
    "gp": {
     "l7": 2,
     "l15": 2,
@@ -22157,8 +22207,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 25,
-   "owned": 7.0,
-   "chg": 2.73,
+   "owned": 8.9,
+   "chg": 4.58,
    "gp": {
     "l7": 3,
     "l15": 7,
@@ -22223,82 +22273,7 @@
     "16": 0.786
    },
    "val": 0.03,
-   "score": 6.42
-  },
-  {
-   "id": 2990984,
-   "name": "Buddy Hield",
-   "pos": "SG",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 4,
-   "owned": 7.0,
-   "chg": 0.54,
-   "gp": {
-    "l7": 3,
-    "l15": 8,
-    "l30": 11,
-    "sea": 16
-   },
-   "v": {
-    "l7": 5.57,
-    "l15": 1.4,
-    "l30": -0.35,
-    "sea": -2.24
-   },
-   "min": {
-    "l7": 31.3,
-    "l15": 25.0,
-    "l30": 21.5,
-    "sea": 19.0
-   },
-   "trend": 7.81,
-   "z": {
-    "PTS": -0.03,
-    "REB": -0.42,
-    "AST": -0.54,
-    "STL": 0.14,
-    "BLK": -0.91,
-    "3PM": 2.15,
-    "FG%": 0.46,
-    "FT%": 0.16,
-    "TO": 0.39
-   },
-   "fit": [
-    {
-     "t": 4,
-     "m": 1.83,
-     "g": 5.58,
-     "drop": 4432847
-    },
-    {
-     "t": 2,
-     "m": 1.08,
-     "g": 4.87,
-     "drop": 4433247
-    },
-    {
-     "t": 13,
-     "m": 1.06,
-     "g": 4.04,
-     "drop": 4709138
-    }
-   ],
-   "g": {
-    "0": 12.258,
-    "6": 3.362,
-    "3": 2.087,
-    "2": 0.886,
-    "1": 0.139,
-    "17": 2.858,
-    "11": 1.325,
-    "13": 4.551,
-    "14": 9.243,
-    "15": 0.297,
-    "16": 0.339
-   },
-   "val": -0.7,
-   "score": 6.0
+   "score": 7.05
   },
   {
    "id": 4395702,
@@ -22308,7 +22283,7 @@
    "fa": "FREEAGENT",
    "pro": 8,
    "owned": 4.7,
-   "chg": 0.67,
+   "chg": 0.58,
    "gp": {
     "l7": 3,
     "l15": 5,
@@ -22373,7 +22348,7 @@
     "16": 2.25
    },
    "val": -0.08,
-   "score": 5.99
+   "score": 5.95
   },
   {
    "id": 3138160,
@@ -22382,8 +22357,8 @@
    "inj": "Belirsiz",
    "fa": "FREEAGENT",
    "pro": 6,
-   "owned": 5.0,
-   "chg": -0.39,
+   "owned": 4.5,
+   "chg": -1.31,
    "gp": {
     "l7": 4,
     "l15": 7,
@@ -22448,7 +22423,7 @@
     "16": 0.462
    },
    "val": 0.45,
-   "score": 4.1
+   "score": 3.64
   },
   {
    "id": 4398207,
@@ -22457,8 +22432,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 11,
-   "owned": 1.1,
-   "chg": 0.38,
+   "owned": 1.2,
+   "chg": 0.44,
    "gp": {
     "l7": 3,
     "l15": 7,
@@ -22493,8 +22468,8 @@
     {
      "t": 6,
      "m": 1.94,
-     "g": 4.04,
-     "drop": 4601023
+     "g": 5.81,
+     "drop": 5142620
     },
     {
      "t": 3,
@@ -22523,7 +22498,7 @@
     "16": 1.6
    },
    "val": -1.79,
-   "score": 3.2
+   "score": 3.23
   },
   {
    "id": 4065732,
@@ -22532,8 +22507,8 @@
    "inj": "",
    "fa": "WAIVERS",
    "pro": 23,
-   "owned": 20.3,
-   "chg": -0.79,
+   "owned": 20.2,
+   "chg": -0.57,
    "gp": {
     "l7": 3,
     "l15": 6,
@@ -22580,8 +22555,8 @@
     {
      "t": 6,
      "m": 0.53,
-     "g": 6.34,
-     "drop": 4601023
+     "g": 8.1,
+     "drop": 5142620
     }
    ],
    "g": {
@@ -22598,7 +22573,7 @@
     "16": 3.733
    },
    "val": 0.7,
-   "score": 2.73
+   "score": 2.84
   },
   {
    "id": 3914044,
@@ -22607,8 +22582,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 18,
-   "owned": 4.2,
-   "chg": -0.16,
+   "owned": 4.1,
+   "chg": -0.26,
    "gp": {
     "l7": 4,
     "l15": 8,
@@ -22673,82 +22648,82 @@
     "16": 1.321
    },
    "val": -1.3,
-   "score": 2.39
+   "score": 2.34
   },
   {
-   "id": 4870562,
-   "name": "Dominick Barlow",
-   "pos": "PF",
-   "inj": "",
+   "id": 4997536,
+   "name": "Gui Santos",
+   "pos": "SF",
+   "inj": "Belirsiz",
    "fa": "FREEAGENT",
-   "pro": 20,
-   "owned": 3.2,
-   "chg": 2.38,
+   "pro": 9,
+   "owned": 0.9,
+   "chg": -0.03,
    "gp": {
-    "l7": 4,
-    "l15": 4,
-    "l30": 4,
-    "sea": 4
+    "l7": 3,
+    "l15": 7,
+    "l30": 12,
+    "sea": 16
    },
    "v": {
-    "l7": 0.55,
-    "l15": 0.55,
-    "l30": 0.55,
-    "sea": 0.55
+    "l7": 2.24,
+    "l15": -3.68,
+    "l30": -5.85,
+    "sea": -5.25
    },
    "min": {
-    "l7": 15.2,
-    "l15": 15.2,
-    "l30": 15.2,
-    "sea": 15.2
+    "l7": 18.3,
+    "l15": 19.3,
+    "l30": 17.1,
+    "sea": 18.8
    },
-   "trend": 0.0,
+   "trend": 7.49,
    "z": {
-    "PTS": -0.96,
-    "REB": 0.19,
-    "AST": -1.51,
-    "STL": -0.49,
-    "BLK": 1.42,
-    "3PM": -1.6,
-    "FG%": 1.76,
-    "FT%": -0.25,
-    "TO": 1.97
+    "PTS": -0.83,
+    "REB": -0.3,
+    "AST": -0.8,
+    "STL": -0.58,
+    "BLK": -0.88,
+    "3PM": -0.61,
+    "FG%": 0.06,
+    "FT%": -0.58,
+    "TO": 0.84
    },
    "fit": [
     {
      "t": 6,
-     "m": 2.4,
-     "g": 5.85,
-     "drop": 4601023
+     "m": 0.98,
+     "g": 2.29,
+     "drop": 5142620
     },
     {
-     "t": 9,
-     "m": 2.35,
-     "g": 4.63,
-     "drop": 5211175
+     "t": 5,
+     "m": -0.11,
+     "g": 1.0,
+     "drop": 6589
     },
     {
-     "t": 3,
-     "m": 1.32,
-     "g": 5.14,
-     "drop": 4432165
+     "t": 7,
+     "m": -0.25,
+     "g": 2.21,
+     "drop": 3032976
     }
    ],
    "g": {
-    "0": 9.75,
-    "6": 5.5,
-    "3": 0.5,
-    "2": 0.75,
-    "1": 1.25,
-    "17": 0.25,
-    "11": 0.25,
-    "13": 4.5,
-    "14": 6.75,
-    "15": 0.5,
-    "16": 0.75
+    "0": 8.981,
+    "6": 4.44,
+    "3": 1.895,
+    "2": 0.686,
+    "1": 0.226,
+    "17": 1.012,
+    "11": 1.17,
+    "13": 3.085,
+    "14": 6.56,
+    "15": 1.799,
+    "16": 2.548
    },
-   "val": 0.55,
-   "score": 1.63
+   "val": -4.02,
+   "score": 2.33
   },
   {
    "id": 4066436,
@@ -22758,7 +22733,7 @@
    "fa": "FREEAGENT",
    "pro": 9,
    "owned": 7.5,
-   "chg": 0.43,
+   "chg": 0.28,
    "gp": {
     "l7": 3,
     "l15": 7,
@@ -22823,7 +22798,7 @@
     "16": 1.208
    },
    "val": -1.01,
-   "score": 1.62
+   "score": 1.55
   },
   {
    "id": 3133602,
@@ -22833,7 +22808,7 @@
    "fa": "FREEAGENT",
    "pro": 26,
    "owned": 1.0,
-   "chg": -0.07,
+   "chg": -0.08,
    "gp": {
     "l7": 3,
     "l15": 8,
@@ -22901,6 +22876,156 @@
    "score": 1.06
   },
   {
+   "id": 4278067,
+   "name": "Nic Claxton",
+   "pos": "C",
+   "inj": "",
+   "fa": "WAIVERS",
+   "pro": 4,
+   "owned": 38.7,
+   "chg": 0.65,
+   "gp": {
+    "l7": 2,
+    "l15": 6,
+    "l30": 8,
+    "sea": 8
+   },
+   "v": {
+    "l7": 0.99,
+    "l15": -1.56,
+    "l30": -1.2,
+    "sea": -1.2
+   },
+   "min": {
+    "l7": 26.0,
+    "l15": 23.7,
+    "l30": 22.0,
+    "sea": 22.0
+   },
+   "trend": 2.19,
+   "z": {
+    "PTS": -1.18,
+    "REB": -0.22,
+    "AST": -1.33,
+    "STL": -0.28,
+    "BLK": 1.25,
+    "3PM": -1.88,
+    "FG%": 0.9,
+    "FT%": 0.38,
+    "TO": 0.81
+   },
+   "fit": [
+    {
+     "t": 6,
+     "m": 1.69,
+     "g": 4.96,
+     "drop": 5142620
+    },
+    {
+     "t": 9,
+     "m": 1.66,
+     "g": 1.5,
+     "drop": 5211175
+    },
+    {
+     "t": 3,
+     "m": 1.08,
+     "g": 2.89,
+     "drop": 4432165
+    }
+   ],
+   "g": {
+    "0": 9.26,
+    "6": 5.058,
+    "3": 1.473,
+    "2": 0.743,
+    "1": 1.199,
+    "17": 0.012,
+    "11": 1.164,
+    "13": 3.883,
+    "14": 6.61,
+    "15": 1.482,
+    "16": 1.924
+   },
+   "val": -1.11,
+   "score": 0.99
+  },
+  {
+   "id": 5241364,
+   "name": "Bennett Stirtz",
+   "pos": "PG",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 25,
+   "owned": 1.7,
+   "chg": 0.21,
+   "gp": {
+    "l7": 3,
+    "l15": 7,
+    "l30": 14,
+    "sea": 19
+   },
+   "v": {
+    "l7": 0.47,
+    "l15": -1.41,
+    "l30": -0.74,
+    "sea": -2.76
+   },
+   "min": {
+    "l7": 25.0,
+    "l15": 20.9,
+    "l30": 21.6,
+    "sea": 19.4
+   },
+   "trend": 3.23,
+   "z": {
+    "PTS": -1.14,
+    "REB": -1.06,
+    "AST": -0.58,
+    "STL": -0.58,
+    "BLK": -0.58,
+    "3PM": 0.35,
+    "FG%": 0.12,
+    "FT%": -0.05,
+    "TO": 2.11
+   },
+   "fit": [
+    {
+     "t": 6,
+     "m": 1.53,
+     "g": 4.94,
+     "drop": 5142620
+    },
+    {
+     "t": 14,
+     "m": 1.25,
+     "g": 2.81,
+     "drop": 4395712
+    },
+    {
+     "t": 9,
+     "m": 1.13,
+     "g": 1.14,
+     "drop": 5211175
+    }
+   ],
+   "g": {
+    "0": 8.525,
+    "6": 2.13,
+    "3": 2.021,
+    "2": 0.723,
+    "1": 0.258,
+    "17": 1.921,
+    "11": 0.247,
+    "13": 3.03,
+    "14": 6.288,
+    "15": 0.544,
+    "16": 0.673
+   },
+   "val": -1.95,
+   "score": 0.95
+  },
+  {
    "id": 4594326,
    "name": "Kris Murray",
    "pos": "PF",
@@ -22949,8 +23074,8 @@
     {
      "t": 6,
      "m": 1.68,
-     "g": 1.58,
-     "drop": 4601023
+     "g": 3.34,
+     "drop": 5142620
     },
     {
      "t": 7,
@@ -22976,81 +23101,6 @@
    "score": 0.9
   },
   {
-   "id": 5241364,
-   "name": "Bennett Stirtz",
-   "pos": "PG",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 25,
-   "owned": 1.6,
-   "chg": 0.06,
-   "gp": {
-    "l7": 3,
-    "l15": 7,
-    "l30": 14,
-    "sea": 19
-   },
-   "v": {
-    "l7": 0.47,
-    "l15": -1.41,
-    "l30": -0.74,
-    "sea": -2.76
-   },
-   "min": {
-    "l7": 25.0,
-    "l15": 20.9,
-    "l30": 21.6,
-    "sea": 19.4
-   },
-   "trend": 3.23,
-   "z": {
-    "PTS": -1.14,
-    "REB": -1.06,
-    "AST": -0.58,
-    "STL": -0.58,
-    "BLK": -0.58,
-    "3PM": 0.35,
-    "FG%": 0.12,
-    "FT%": -0.05,
-    "TO": 2.11
-   },
-   "fit": [
-    {
-     "t": 6,
-     "m": 1.53,
-     "g": 3.18,
-     "drop": 4601023
-    },
-    {
-     "t": 14,
-     "m": 1.25,
-     "g": 2.81,
-     "drop": 4395712
-    },
-    {
-     "t": 9,
-     "m": 1.13,
-     "g": 1.14,
-     "drop": 5211175
-    }
-   ],
-   "g": {
-    "0": 8.525,
-    "6": 2.13,
-    "3": 2.021,
-    "2": 0.723,
-    "1": 0.258,
-    "17": 1.921,
-    "11": 0.247,
-    "13": 3.03,
-    "14": 6.288,
-    "15": 0.544,
-    "16": 0.673
-   },
-   "val": -1.95,
-   "score": 0.88
-  },
-  {
    "id": 5149115,
    "name": "Allen Graves",
    "pos": "SF",
@@ -23058,7 +23108,7 @@
    "fa": "FREEAGENT",
    "pro": 28,
    "owned": 1.0,
-   "chg": 0.14,
+   "chg": 0.1,
    "gp": {
     "l7": 2,
     "l15": 6,
@@ -23093,8 +23143,8 @@
     {
      "t": 6,
      "m": 1.46,
-     "g": 4.67,
-     "drop": 4601023
+     "g": 6.43,
+     "drop": 5142620
     },
     {
      "t": 9,
@@ -23123,82 +23173,7 @@
     "16": 1.25
    },
    "val": -1.25,
-   "score": 0.83
-  },
-  {
-   "id": 4278067,
-   "name": "Nic Claxton",
-   "pos": "C",
-   "inj": "",
-   "fa": "WAIVERS",
-   "pro": 4,
-   "owned": 38.4,
-   "chg": 0.24,
-   "gp": {
-    "l7": 2,
-    "l15": 6,
-    "l30": 8,
-    "sea": 8
-   },
-   "v": {
-    "l7": 0.99,
-    "l15": -1.56,
-    "l30": -1.2,
-    "sea": -1.2
-   },
-   "min": {
-    "l7": 26.0,
-    "l15": 23.7,
-    "l30": 22.0,
-    "sea": 22.0
-   },
-   "trend": 2.19,
-   "z": {
-    "PTS": -1.18,
-    "REB": -0.22,
-    "AST": -1.33,
-    "STL": -0.28,
-    "BLK": 1.25,
-    "3PM": -1.88,
-    "FG%": 0.9,
-    "FT%": 0.38,
-    "TO": 0.81
-   },
-   "fit": [
-    {
-     "t": 6,
-     "m": 1.69,
-     "g": 3.2,
-     "drop": 4601023
-    },
-    {
-     "t": 9,
-     "m": 1.66,
-     "g": 1.5,
-     "drop": 5211175
-    },
-    {
-     "t": 3,
-     "m": 1.08,
-     "g": 2.89,
-     "drop": 4432165
-    }
-   ],
-   "g": {
-    "0": 9.26,
-    "6": 5.058,
-    "3": 1.473,
-    "2": 0.743,
-    "1": 1.199,
-    "17": 0.012,
-    "11": 1.164,
-    "13": 3.883,
-    "14": 6.61,
-    "15": 1.482,
-    "16": 1.924
-   },
-   "val": -1.11,
-   "score": 0.79
+   "score": 0.81
   },
   {
    "id": 4277869,
@@ -23208,7 +23183,7 @@
    "fa": "FREEAGENT",
    "pro": 18,
    "owned": 1.0,
-   "chg": 0.03,
+   "chg": 0.01,
    "gp": {
     "l7": 4,
     "l15": 7,
@@ -23243,8 +23218,8 @@
     {
      "t": 6,
      "m": 1.61,
-     "g": 0.99,
-     "drop": 4601023
+     "g": 2.75,
+     "drop": 5142620
     },
     {
      "t": 3,
@@ -23273,7 +23248,7 @@
     "16": 0.643
    },
    "val": -4.23,
-   "score": 0.47
+   "score": 0.46
   },
   {
    "id": 4397020,
@@ -23282,8 +23257,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 1,
-   "owned": 2.6,
-   "chg": -0.01,
+   "owned": 2.5,
+   "chg": -0.03,
    "gp": {
     "l7": 2,
     "l15": 6,
@@ -23330,8 +23305,8 @@
     {
      "t": 6,
      "m": 0.44,
-     "g": 0.64,
-     "drop": 4601023
+     "g": 2.41,
+     "drop": 5142620
     }
    ],
    "g": {
@@ -23348,307 +23323,7 @@
     "16": 2.367
    },
    "val": -2.64,
-   "score": 0.32
-  },
-  {
-   "id": 5279133,
-   "name": "Joan Beringer",
-   "pos": "C",
-   "inj": "",
-   "fa": "WAIVERS",
-   "pro": 16,
-   "owned": 1.4,
-   "chg": -0.04,
-   "gp": {
-    "l7": 4,
-    "l15": 8,
-    "l30": 15,
-    "sea": 20
-   },
-   "v": {
-    "l7": 0.2,
-    "l15": -3.42,
-    "l30": -3.3,
-    "sea": -3.46
-   },
-   "min": {
-    "l7": 16.0,
-    "l15": 16.5,
-    "l30": 17.1,
-    "sea": 16.8
-   },
-   "trend": 3.66,
-   "z": {
-    "PTS": -2.36,
-    "REB": 0.09,
-    "AST": -1.7,
-    "STL": -0.18,
-    "BLK": 2.98,
-    "3PM": -1.88,
-    "FG%": 0.03,
-    "FT%": -2.22,
-    "TO": 1.81
-   },
-   "fit": [
-    {
-     "t": 6,
-     "m": 2.47,
-     "g": 2.27,
-     "drop": 4601023
-    },
-    {
-     "t": 3,
-     "m": 2.15,
-     "g": 2.18,
-     "drop": 4432165
-    },
-    {
-     "t": 10,
-     "m": 1.93,
-     "g": 3.1,
-     "drop": 5107173
-    }
-   ],
-   "g": {
-    "0": 2.956,
-    "6": 5.513,
-    "3": 0.228,
-    "2": 0.734,
-    "1": 1.775,
-    "17": 0.0,
-    "11": 0.441,
-    "13": 0.931,
-    "14": 1.675,
-    "15": 1.094,
-    "16": 2.194
-   },
-   "val": -3.47,
-   "score": 0.15
-  },
-  {
-   "id": 4712896,
-   "name": "Noah Clowney",
-   "pos": "PF",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 17,
-   "owned": 0.9,
-   "chg": 0.28,
-   "gp": {
-    "l7": 3,
-    "l15": 7,
-    "l30": 14,
-    "sea": 18
-   },
-   "v": {
-    "l7": -0.92,
-    "l15": -2.07,
-    "l30": -3.84,
-    "sea": -4.03
-   },
-   "min": {
-    "l7": 24.7,
-    "l15": 24.9,
-    "l30": 21.8,
-    "sea": 21.7
-   },
-   "trend": 3.11,
-   "z": {
-    "PTS": -0.99,
-    "REB": -0.59,
-    "AST": -0.73,
-    "STL": -1.3,
-    "BLK": 0.9,
-    "3PM": 0.03,
-    "FG%": -0.22,
-    "FT%": -0.19,
-    "TO": 1.02
-   },
-   "fit": [
-    {
-     "t": 3,
-     "m": 1.44,
-     "g": 2.76,
-     "drop": 4432165
-    },
-    {
-     "t": 6,
-     "m": 1.25,
-     "g": 2.29,
-     "drop": 4601023
-    },
-    {
-     "t": 9,
-     "m": 0.94,
-     "g": 0.19,
-     "drop": 5211175
-    }
-   ],
-   "g": {
-    "0": 8.762,
-    "6": 3.623,
-    "3": 1.57,
-    "2": 0.449,
-    "1": 0.801,
-    "17": 1.475,
-    "11": 0.987,
-    "13": 3.097,
-    "14": 7.058,
-    "15": 1.093,
-    "16": 1.464
-   },
-   "val": -3.17,
-   "score": 0.09
-  },
-  {
-   "id": 3133603,
-   "name": "Kelly Oubre Jr.",
-   "pos": "SF",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 11,
-   "owned": 14.1,
-   "chg": 0.14,
-   "gp": {
-    "l7": 3,
-    "l15": 7,
-    "l30": 12,
-    "sea": 17
-   },
-   "v": {
-    "l7": -1.24,
-    "l15": 0.85,
-    "l30": -0.56,
-    "sea": -1.78
-   },
-   "min": {
-    "l7": 24.0,
-    "l15": 25.3,
-    "l30": 24.3,
-    "sea": 24.3
-   },
-   "trend": 0.54,
-   "z": {
-    "PTS": 0.1,
-    "REB": -0.24,
-    "AST": -1.47,
-    "STL": -0.22,
-    "BLK": 1.2,
-    "3PM": 0.03,
-    "FG%": 0.46,
-    "FT%": 0.17,
-    "TO": 0.84
-   },
-   "fit": [
-    {
-     "t": 7,
-     "m": 1.02,
-     "g": 9.08,
-     "drop": 3032976
-    },
-    {
-     "t": 9,
-     "m": 0.98,
-     "g": 3.61,
-     "drop": 5211175
-    },
-    {
-     "t": 6,
-     "m": 0.96,
-     "g": 4.69,
-     "drop": 4601023
-    }
-   ],
-   "g": {
-    "0": 13.851,
-    "6": 4.118,
-    "3": 0.863,
-    "2": 0.861,
-    "1": 0.955,
-    "17": 1.449,
-    "11": 1.057,
-    "13": 4.874,
-    "14": 9.982,
-    "15": 2.655,
-    "16": 3.403
-   },
-   "val": -0.49,
-   "score": -0.0
-  },
-  {
-   "id": 2596112,
-   "name": "Javonte Green",
-   "pos": "SF",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 8,
-   "owned": 0.7,
-   "chg": -0.03,
-   "gp": {
-    "l7": 3,
-    "l15": 7,
-    "l30": 13,
-    "sea": 18
-   },
-   "v": {
-    "l7": -0.6,
-    "l15": -1.07,
-    "l30": -2.09,
-    "sea": -2.43
-   },
-   "min": {
-    "l7": 24.3,
-    "l15": 23.7,
-    "l30": 20.5,
-    "sea": 19.8
-   },
-   "trend": 1.83,
-   "z": {
-    "PTS": -1.09,
-    "REB": -0.24,
-    "AST": -1.62,
-    "STL": 0.86,
-    "BLK": -0.88,
-    "3PM": -0.13,
-    "FG%": 0.01,
-    "FT%": 0.46,
-    "TO": 1.57
-   },
-   "fit": [
-    {
-     "t": 6,
-     "m": 1.29,
-     "g": 3.25,
-     "drop": 4601023
-    },
-    {
-     "t": 9,
-     "m": 1.29,
-     "g": 1.7,
-     "drop": 5211175
-    },
-    {
-     "t": 7,
-     "m": 1.12,
-     "g": 6.81,
-     "drop": 3032976
-    }
-   ],
-   "g": {
-    "0": 8.333,
-    "6": 3.935,
-    "3": 0.345,
-    "2": 1.179,
-    "1": 0.193,
-    "17": 1.461,
-    "11": 0.44,
-    "13": 2.64,
-    "14": 5.729,
-    "15": 1.592,
-    "16": 1.833
-   },
-   "val": -1.58,
-   "score": -0.02
+   "score": 0.31
   },
   {
    "id": 4395626,
@@ -23657,8 +23332,8 @@
    "inj": "",
    "fa": "WAIVERS",
    "pro": 4,
-   "owned": 10.4,
-   "chg": 0.91,
+   "owned": 11.1,
+   "chg": 1.8,
    "gp": {
     "l7": 3,
     "l15": 8,
@@ -23723,7 +23398,232 @@
     "16": 3.233
    },
    "val": -1.24,
-   "score": -0.14
+   "score": 0.3
+  },
+  {
+   "id": 5279133,
+   "name": "Joan Beringer",
+   "pos": "C",
+   "inj": "",
+   "fa": "WAIVERS",
+   "pro": 16,
+   "owned": 1.4,
+   "chg": -0.09,
+   "gp": {
+    "l7": 4,
+    "l15": 8,
+    "l30": 15,
+    "sea": 20
+   },
+   "v": {
+    "l7": 0.2,
+    "l15": -3.42,
+    "l30": -3.3,
+    "sea": -3.46
+   },
+   "min": {
+    "l7": 16.0,
+    "l15": 16.5,
+    "l30": 17.1,
+    "sea": 16.8
+   },
+   "trend": 3.66,
+   "z": {
+    "PTS": -2.36,
+    "REB": 0.09,
+    "AST": -1.7,
+    "STL": -0.18,
+    "BLK": 2.98,
+    "3PM": -1.88,
+    "FG%": 0.03,
+    "FT%": -2.22,
+    "TO": 1.81
+   },
+   "fit": [
+    {
+     "t": 6,
+     "m": 2.47,
+     "g": 4.03,
+     "drop": 5142620
+    },
+    {
+     "t": 3,
+     "m": 2.15,
+     "g": 2.18,
+     "drop": 4432165
+    },
+    {
+     "t": 10,
+     "m": 1.93,
+     "g": 3.1,
+     "drop": 5107173
+    }
+   ],
+   "g": {
+    "0": 2.956,
+    "6": 5.513,
+    "3": 0.228,
+    "2": 0.734,
+    "1": 1.775,
+    "17": 0.0,
+    "11": 0.441,
+    "13": 0.931,
+    "14": 1.675,
+    "15": 1.094,
+    "16": 2.194
+   },
+   "val": -3.47,
+   "score": 0.13
+  },
+  {
+   "id": 4712896,
+   "name": "Noah Clowney",
+   "pos": "PF",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 17,
+   "owned": 1.0,
+   "chg": 0.37,
+   "gp": {
+    "l7": 3,
+    "l15": 7,
+    "l30": 14,
+    "sea": 18
+   },
+   "v": {
+    "l7": -0.92,
+    "l15": -2.07,
+    "l30": -3.84,
+    "sea": -4.03
+   },
+   "min": {
+    "l7": 24.7,
+    "l15": 24.9,
+    "l30": 21.8,
+    "sea": 21.7
+   },
+   "trend": 3.11,
+   "z": {
+    "PTS": -0.99,
+    "REB": -0.59,
+    "AST": -0.73,
+    "STL": -1.3,
+    "BLK": 0.9,
+    "3PM": 0.03,
+    "FG%": -0.22,
+    "FT%": -0.19,
+    "TO": 1.02
+   },
+   "fit": [
+    {
+     "t": 3,
+     "m": 1.44,
+     "g": 2.76,
+     "drop": 4432165
+    },
+    {
+     "t": 6,
+     "m": 1.25,
+     "g": 4.05,
+     "drop": 5142620
+    },
+    {
+     "t": 9,
+     "m": 0.94,
+     "g": 0.19,
+     "drop": 5211175
+    }
+   ],
+   "g": {
+    "0": 8.762,
+    "6": 3.623,
+    "3": 1.57,
+    "2": 0.449,
+    "1": 0.801,
+    "17": 1.475,
+    "11": 0.987,
+    "13": 3.097,
+    "14": 7.058,
+    "15": 1.093,
+    "16": 1.464
+   },
+   "val": -3.17,
+   "score": 0.13
+  },
+  {
+   "id": 2596112,
+   "name": "Javonte Green",
+   "pos": "SF",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 8,
+   "owned": 0.7,
+   "chg": -0.04,
+   "gp": {
+    "l7": 3,
+    "l15": 7,
+    "l30": 13,
+    "sea": 18
+   },
+   "v": {
+    "l7": -0.6,
+    "l15": -1.07,
+    "l30": -2.09,
+    "sea": -2.43
+   },
+   "min": {
+    "l7": 24.3,
+    "l15": 23.7,
+    "l30": 20.5,
+    "sea": 19.8
+   },
+   "trend": 1.83,
+   "z": {
+    "PTS": -1.09,
+    "REB": -0.24,
+    "AST": -1.62,
+    "STL": 0.86,
+    "BLK": -0.88,
+    "3PM": -0.13,
+    "FG%": 0.01,
+    "FT%": 0.46,
+    "TO": 1.57
+   },
+   "fit": [
+    {
+     "t": 6,
+     "m": 1.29,
+     "g": 5.02,
+     "drop": 5142620
+    },
+    {
+     "t": 9,
+     "m": 1.29,
+     "g": 1.7,
+     "drop": 5211175
+    },
+    {
+     "t": 7,
+     "m": 1.12,
+     "g": 6.81,
+     "drop": 3032976
+    }
+   ],
+   "g": {
+    "0": 8.333,
+    "6": 3.935,
+    "3": 0.345,
+    "2": 1.179,
+    "1": 0.193,
+    "17": 1.461,
+    "11": 0.44,
+    "13": 2.64,
+    "14": 5.729,
+    "15": 1.592,
+    "16": 1.833
+   },
+   "val": -1.58,
+   "score": -0.02
   },
   {
    "id": 4432582,
@@ -23732,7 +23632,7 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 6,
-   "owned": 1.3,
+   "owned": 1.2,
    "chg": -0.02,
    "gp": {
     "l7": 4,
@@ -23774,8 +23674,8 @@
     {
      "t": 6,
      "m": 1.45,
-     "g": 2.09,
-     "drop": 4601023
+     "g": 3.85,
+     "drop": 5142620
     },
     {
      "t": 4,
@@ -23801,14 +23701,89 @@
    "score": -0.27
   },
   {
+   "id": 5101761,
+   "name": "Mikel Brown Jr.",
+   "pos": "PG",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 17,
+   "owned": 9.2,
+   "chg": 0.66,
+   "gp": {
+    "l7": 3,
+    "l15": 7,
+    "l30": 11,
+    "sea": 14
+   },
+   "v": {
+    "l7": -1.14,
+    "l15": -3.73,
+    "l30": -4.22,
+    "sea": -4.21
+   },
+   "min": {
+    "l7": 25.7,
+    "l15": 23.7,
+    "l30": 23.7,
+    "sea": 23.5
+   },
+   "trend": 3.07,
+   "z": {
+    "PTS": -0.5,
+    "REB": -1.29,
+    "AST": -0.14,
+    "STL": -0.58,
+    "BLK": -1.17,
+    "3PM": 0.66,
+    "FG%": -0.74,
+    "FT%": 0.65,
+    "TO": -0.61
+   },
+   "fit": [
+    {
+     "t": 4,
+     "m": 2.05,
+     "g": 0.45,
+     "drop": 4432847
+    },
+    {
+     "t": 7,
+     "m": 0.58,
+     "g": 2.99,
+     "drop": 3032976
+    },
+    {
+     "t": 6,
+     "m": -0.43,
+     "g": 0.85,
+     "drop": 5142620
+    }
+   ],
+   "g": {
+    "0": 13.1,
+    "6": 2.03,
+    "3": 3.3,
+    "2": 0.831,
+    "1": 0.061,
+    "17": 1.927,
+    "11": 2.286,
+    "13": 4.338,
+    "14": 10.659,
+    "15": 2.498,
+    "16": 2.982
+   },
+   "val": -3.71,
+   "score": -0.41
+  },
+  {
    "id": 4278594,
    "name": "Naji Marshall",
    "pos": "SF",
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 6,
-   "owned": 9.7,
-   "chg": -0.44,
+   "owned": 9.4,
+   "chg": -0.65,
    "gp": {
     "l7": 4,
     "l15": 7,
@@ -23873,232 +23848,7 @@
     "16": 2.338
    },
    "val": -1.76,
-   "score": -0.54
-  },
-  {
-   "id": 4997536,
-   "name": "Gui Santos",
-   "pos": "SF",
-   "inj": "Sakat",
-   "fa": "FREEAGENT",
-   "pro": 9,
-   "owned": 1.0,
-   "chg": 0.09,
-   "gp": {
-    "l7": 3,
-    "l15": 7,
-    "l30": 12,
-    "sea": 16
-   },
-   "v": {
-    "l7": 2.24,
-    "l15": -3.68,
-    "l30": -5.85,
-    "sea": -5.25
-   },
-   "min": {
-    "l7": 18.3,
-    "l15": 19.3,
-    "l30": 17.1,
-    "sea": 18.8
-   },
-   "trend": 7.49,
-   "z": {
-    "PTS": -0.83,
-    "REB": -0.3,
-    "AST": -0.8,
-    "STL": -0.58,
-    "BLK": -0.88,
-    "3PM": -0.61,
-    "FG%": 0.06,
-    "FT%": -0.58,
-    "TO": 0.84
-   },
-   "fit": [
-    {
-     "t": 6,
-     "m": 0.98,
-     "g": 0.53,
-     "drop": 4601023
-    },
-    {
-     "t": 5,
-     "m": -0.11,
-     "g": 1.0,
-     "drop": 6589
-    },
-    {
-     "t": 7,
-     "m": -0.25,
-     "g": 2.21,
-     "drop": 3032976
-    }
-   ],
-   "g": {
-    "0": 8.981,
-    "6": 4.44,
-    "3": 1.895,
-    "2": 0.686,
-    "1": 0.226,
-    "17": 1.012,
-    "11": 1.17,
-    "13": 3.085,
-    "14": 6.56,
-    "15": 1.799,
-    "16": 2.548
-   },
-   "val": -4.02,
-   "score": -0.6099999999999999
-  },
-  {
-   "id": 5101761,
-   "name": "Mikel Brown Jr.",
-   "pos": "PG",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 17,
-   "owned": 8.9,
-   "chg": 0.25,
-   "gp": {
-    "l7": 3,
-    "l15": 7,
-    "l30": 11,
-    "sea": 14
-   },
-   "v": {
-    "l7": -1.14,
-    "l15": -3.73,
-    "l30": -4.22,
-    "sea": -4.21
-   },
-   "min": {
-    "l7": 25.7,
-    "l15": 23.7,
-    "l30": 23.7,
-    "sea": 23.5
-   },
-   "trend": 3.07,
-   "z": {
-    "PTS": -0.5,
-    "REB": -1.29,
-    "AST": -0.14,
-    "STL": -0.58,
-    "BLK": -1.17,
-    "3PM": 0.66,
-    "FG%": -0.74,
-    "FT%": 0.65,
-    "TO": -0.61
-   },
-   "fit": [
-    {
-     "t": 4,
-     "m": 2.05,
-     "g": 0.45,
-     "drop": 4432847
-    },
-    {
-     "t": 7,
-     "m": 0.58,
-     "g": 2.99,
-     "drop": 3032976
-    },
-    {
-     "t": 5,
-     "m": -0.67,
-     "g": 0.39,
-     "drop": 6589
-    }
-   ],
-   "g": {
-    "0": 13.1,
-    "6": 2.03,
-    "3": 3.3,
-    "2": 0.831,
-    "1": 0.061,
-    "17": 1.927,
-    "11": 2.286,
-    "13": 4.338,
-    "14": 10.659,
-    "15": 2.498,
-    "16": 2.982
-   },
-   "val": -3.71,
-   "score": -0.62
-  },
-  {
-   "id": 3059319,
-   "name": "Andrew Wiggins",
-   "pos": "SF",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 14,
-   "owned": 42.9,
-   "chg": -0.32,
-   "gp": {
-    "l7": 3,
-    "l15": 7,
-    "l30": 13,
-    "sea": 18
-   },
-   "v": {
-    "l7": -1.69,
-    "l15": -0.12,
-    "l30": -2.23,
-    "sea": -2.56
-   },
-   "min": {
-    "l7": 23.3,
-    "l15": 26.4,
-    "l30": 25.7,
-    "sea": 26.0
-   },
-   "trend": 0.87,
-   "z": {
-    "PTS": -1.01,
-    "REB": -0.88,
-    "AST": -0.8,
-    "STL": -0.22,
-    "BLK": 0.61,
-    "3PM": -0.76,
-    "FG%": -0.07,
-    "FT%": 0.92,
-    "TO": 2.11
-   },
-   "fit": [
-    {
-     "t": 6,
-     "m": 1.89,
-     "g": 4.72,
-     "drop": 4601023
-    },
-    {
-     "t": 9,
-     "m": 1.37,
-     "g": 2.87,
-     "drop": 5211175
-    },
-    {
-     "t": 7,
-     "m": 1.13,
-     "g": 7.99,
-     "drop": 3032976
-    }
-   ],
-   "g": {
-    "0": 10.546,
-    "6": 3.24,
-    "3": 1.952,
-    "2": 0.833,
-    "1": 0.862,
-    "17": 1.276,
-    "11": 0.59,
-    "13": 3.642,
-    "14": 7.924,
-    "15": 1.987,
-    "16": 2.31
-   },
-   "val": -0.52,
-   "score": -0.66
+   "score": -0.65
   },
   {
    "id": 4997528,
@@ -24108,7 +23858,7 @@
    "fa": "FREEAGENT",
    "pro": 14,
    "owned": 1.1,
-   "chg": -0.01,
+   "chg": 0.0,
    "gp": {
     "l7": 1,
     "l15": 3,
@@ -24149,8 +23899,8 @@
     {
      "t": 6,
      "m": 0.73,
-     "g": 1.49,
-     "drop": 4601023
+     "g": 3.26,
+     "drop": 5142620
     },
     {
      "t": 7,
@@ -24173,7 +23923,82 @@
     "16": 2.255
    },
    "val": -3.93,
-   "score": -0.67
+   "score": -0.66
+  },
+  {
+   "id": 3059319,
+   "name": "Andrew Wiggins",
+   "pos": "SF",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 14,
+   "owned": 42.7,
+   "chg": -0.36,
+   "gp": {
+    "l7": 3,
+    "l15": 7,
+    "l30": 13,
+    "sea": 18
+   },
+   "v": {
+    "l7": -1.69,
+    "l15": -0.12,
+    "l30": -2.23,
+    "sea": -2.56
+   },
+   "min": {
+    "l7": 23.3,
+    "l15": 26.4,
+    "l30": 25.7,
+    "sea": 26.0
+   },
+   "trend": 0.87,
+   "z": {
+    "PTS": -1.01,
+    "REB": -0.88,
+    "AST": -0.8,
+    "STL": -0.22,
+    "BLK": 0.61,
+    "3PM": -0.76,
+    "FG%": -0.07,
+    "FT%": 0.92,
+    "TO": 2.11
+   },
+   "fit": [
+    {
+     "t": 6,
+     "m": 1.89,
+     "g": 6.49,
+     "drop": 5142620
+    },
+    {
+     "t": 9,
+     "m": 1.37,
+     "g": 2.87,
+     "drop": 5211175
+    },
+    {
+     "t": 7,
+     "m": 1.13,
+     "g": 7.99,
+     "drop": 3032976
+    }
+   ],
+   "g": {
+    "0": 10.546,
+    "6": 3.24,
+    "3": 1.952,
+    "2": 0.833,
+    "1": 0.862,
+    "17": 1.276,
+    "11": 0.59,
+    "13": 3.642,
+    "14": 7.924,
+    "15": 1.987,
+    "16": 2.31
+   },
+   "val": -0.52,
+   "score": -0.68
   },
   {
    "id": 4397449,
@@ -24218,8 +24043,8 @@
     {
      "t": 6,
      "m": 1.53,
-     "g": 0.22,
-     "drop": 4601023
+     "g": 1.98,
+     "drop": 5142620
     },
     {
      "t": 7,
@@ -24245,79 +24070,79 @@
    "score": -0.75
   },
   {
-   "id": 4397886,
-   "name": "Charles Bassey",
+   "id": 6478,
+   "name": "Nikola Vucevic",
    "pos": "C",
    "inj": "",
    "fa": "FREEAGENT",
-   "pro": 9,
-   "owned": 5.5,
-   "chg": -0.95,
+   "pro": 19,
+   "owned": 31.4,
+   "chg": 0.04,
    "gp": {
-    "l7": 3,
-    "l15": 7,
-    "l30": 14,
-    "sea": 17
+    "l7": 1,
+    "l15": 3,
+    "l30": 10,
+    "sea": 14
    },
    "v": {
-    "l7": -0.56,
-    "l15": -2.28,
-    "l30": -1.69,
-    "sea": -2.56
+    "l7": -1.0,
+    "l15": -2.61,
+    "l30": -5.62,
+    "sea": -6.07
    },
    "min": {
-    "l7": 23.7,
-    "l15": 22.0,
-    "l30": 18.7,
-    "sea": 16.4
+    "l7": 17.0,
+    "l15": 17.0,
+    "l30": 12.0,
+    "sea": 11.4
    },
-   "trend": 2.0,
+   "trend": 3.46,
    "z": {
-    "PTS": -0.76,
-    "REB": 0.68,
-    "AST": -1.1,
-    "STL": -0.58,
-    "BLK": 0.61,
-    "3PM": -1.88,
-    "FG%": 1.89,
-    "FT%": -0.71,
-    "TO": -0.43
+    "PTS": -1.39,
+    "REB": -0.15,
+    "AST": -1.07,
+    "STL": -0.7,
+    "BLK": -1.17,
+    "3PM": -0.39,
+    "FG%": 0.4,
+    "FT%": 0.43,
+    "TO": 1.44
    },
    "fit": [
     {
-     "t": 1,
-     "m": 1.96,
-     "g": 3.47,
-     "drop": 4711272
-    },
-    {
      "t": 9,
-     "m": 1.57,
-     "g": 0.59,
+     "m": 2.0,
+     "g": 0.63,
      "drop": 5211175
     },
     {
-     "t": 10,
-     "m": 1.27,
-     "g": 3.7,
-     "drop": 5107173
+     "t": 6,
+     "m": 1.59,
+     "g": 3.89,
+     "drop": 5142620
+    },
+    {
+     "t": 14,
+     "m": 0.84,
+     "g": 1.02,
+     "drop": 4395712
     }
    ],
    "g": {
-    "0": 9.158,
-    "6": 6.051,
-    "3": 0.996,
-    "2": 0.522,
-    "1": 0.876,
-    "17": 0.0,
-    "11": 1.566,
-    "13": 3.904,
-    "14": 5.841,
-    "15": 1.35,
-    "16": 1.93
+    "0": 7.534,
+    "6": 4.837,
+    "3": 1.57,
+    "2": 0.496,
+    "1": 0.227,
+    "17": 1.08,
+    "11": 0.701,
+    "13": 2.904,
+    "14": 5.788,
+    "15": 0.647,
+    "16": 0.721
    },
-   "val": -2.83,
-   "score": -0.83
+   "val": -3.08,
+   "score": -0.86
   },
   {
    "id": 5105839,
@@ -24326,8 +24151,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 26,
-   "owned": 3.9,
-   "chg": -0.22,
+   "owned": 3.8,
+   "chg": -0.3,
    "gp": {
     "l7": 3,
     "l15": 8,
@@ -24392,82 +24217,157 @@
     "16": 0.949
    },
    "val": -2.95,
-   "score": -0.87
+   "score": -0.91
   },
   {
-   "id": 6478,
-   "name": "Nikola Vucevic",
+   "id": 4397886,
+   "name": "Charles Bassey",
    "pos": "C",
    "inj": "",
    "fa": "FREEAGENT",
-   "pro": 19,
-   "owned": 31.4,
-   "chg": -0.04,
+   "pro": 9,
+   "owned": 5.2,
+   "chg": -1.25,
    "gp": {
-    "l7": 1,
-    "l15": 3,
-    "l30": 10,
-    "sea": 14
+    "l7": 3,
+    "l15": 7,
+    "l30": 14,
+    "sea": 17
    },
    "v": {
-    "l7": -1.0,
-    "l15": -2.61,
-    "l30": -5.62,
-    "sea": -6.07
+    "l7": -0.56,
+    "l15": -2.28,
+    "l30": -1.69,
+    "sea": -2.56
    },
    "min": {
-    "l7": 17.0,
-    "l15": 17.0,
-    "l30": 12.0,
-    "sea": 11.4
+    "l7": 23.7,
+    "l15": 22.0,
+    "l30": 18.7,
+    "sea": 16.4
    },
-   "trend": 3.46,
+   "trend": 2.0,
    "z": {
-    "PTS": -1.39,
-    "REB": -0.15,
-    "AST": -1.07,
-    "STL": -0.7,
-    "BLK": -1.17,
-    "3PM": -0.39,
-    "FG%": 0.4,
-    "FT%": 0.43,
-    "TO": 1.44
+    "PTS": -0.76,
+    "REB": 0.68,
+    "AST": -1.1,
+    "STL": -0.58,
+    "BLK": 0.61,
+    "3PM": -1.88,
+    "FG%": 1.89,
+    "FT%": -0.71,
+    "TO": -0.43
    },
    "fit": [
     {
+     "t": 1,
+     "m": 1.96,
+     "g": 3.47,
+     "drop": 4711272
+    },
+    {
      "t": 9,
-     "m": 2.0,
-     "g": 0.63,
+     "m": 1.57,
+     "g": 0.59,
+     "drop": 5211175
+    },
+    {
+     "t": 10,
+     "m": 1.27,
+     "g": 3.7,
+     "drop": 5107173
+    }
+   ],
+   "g": {
+    "0": 9.158,
+    "6": 6.051,
+    "3": 0.996,
+    "2": 0.522,
+    "1": 0.876,
+    "17": 0.0,
+    "11": 1.566,
+    "13": 3.904,
+    "14": 5.841,
+    "15": 1.35,
+    "16": 1.93
+   },
+   "val": -2.83,
+   "score": -0.98
+  },
+  {
+   "id": 4432810,
+   "name": "Isaiah Stewart",
+   "pos": "C",
+   "inj": "Belirsiz",
+   "fa": "FREEAGENT",
+   "pro": 29,
+   "owned": 3.2,
+   "chg": -0.16,
+   "gp": {
+    "l7": 3,
+    "l15": 6,
+    "l30": 11,
+    "sea": 14
+   },
+   "v": {
+    "l7": -1.14,
+    "l15": -2.35,
+    "l30": -1.64,
+    "sea": -2.11
+   },
+   "min": {
+    "l7": 18.7,
+    "l15": 18.2,
+    "l30": 18.4,
+    "sea": 18.2
+   },
+   "trend": 0.97,
+   "z": {
+    "PTS": -0.85,
+    "REB": -0.62,
+    "AST": -1.25,
+    "STL": -1.96,
+    "BLK": 1.94,
+    "3PM": -1.32,
+    "FG%": 0.74,
+    "FT%": 0.16,
+    "TO": 0.81
+   },
+   "fit": [
+    {
+     "t": 3,
+     "m": 2.3,
+     "g": 3.35,
+     "drop": 4432165
+    },
+    {
+     "t": 9,
+     "m": 1.87,
+     "g": 0.8,
      "drop": 5211175
     },
     {
      "t": 6,
-     "m": 1.59,
-     "g": 2.13,
-     "drop": 4601023
-    },
-    {
-     "t": 14,
-     "m": 0.84,
-     "g": 1.02,
-     "drop": 4395712
+     "m": 1.84,
+     "g": 4.38,
+     "drop": 5142620
     }
    ],
    "g": {
-    "0": 7.534,
-    "6": 4.837,
-    "3": 1.57,
-    "2": 0.496,
-    "1": 0.227,
-    "17": 1.08,
-    "11": 0.701,
-    "13": 2.904,
-    "14": 5.788,
-    "15": 0.647,
-    "16": 0.721
+    "0": 10.405,
+    "6": 3.875,
+    "3": 1.038,
+    "2": 0.187,
+    "1": 1.389,
+    "17": 0.649,
+    "11": 1.124,
+    "13": 4.324,
+    "14": 7.772,
+    "15": 1.107,
+    "16": 1.325
    },
-   "val": -3.08,
-   "score": -0.9
+   "val": -1.87,
+   "score": -1.08
   },
   {
    "id": 4066211,
@@ -24477,7 +24377,7 @@
    "fa": "FREEAGENT",
    "pro": 22,
    "owned": 3.4,
-   "chg": -0.07,
+   "chg": -0.1,
    "gp": {
     "l7": 4,
     "l15": 7,
@@ -24518,8 +24418,8 @@
     {
      "t": 6,
      "m": 2.37,
-     "g": 3.64,
-     "drop": 4601023
+     "g": 5.4,
+     "drop": 5142620
     },
     {
      "t": 3,
@@ -24542,7 +24442,7 @@
     "16": 1.077
    },
    "val": -1.09,
-   "score": -1.15
+   "score": -1.16
   },
   {
    "id": 3134903,
@@ -24587,8 +24487,8 @@
     {
      "t": 6,
      "m": 1.65,
-     "g": 1.12,
-     "drop": 4601023
+     "g": 2.88,
+     "drop": 5142620
     },
     {
      "t": 14,
@@ -24627,7 +24527,7 @@
    "fa": "FREEAGENT",
    "pro": 6,
    "owned": 3.0,
-   "chg": -0.1,
+   "chg": -0.15,
    "gp": {
     "l7": 4,
     "l15": 7,
@@ -24660,6 +24560,12 @@
    },
    "fit": [
     {
+     "t": 6,
+     "m": 1.15,
+     "g": 1.28,
+     "drop": 5142620
+    },
+    {
      "t": 7,
      "m": 0.4,
      "g": 1.28,
@@ -24680,295 +24586,7 @@
     "16": 1.603
    },
    "val": -4.65,
-   "score": -1.26
-  },
-  {
-   "id": 4592492,
-   "name": "Bones Hyland",
-   "pos": "PG",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 16,
-   "owned": 4.5,
-   "chg": 0.23,
-   "gp": {
-    "l7": 4,
-    "l15": 8,
-    "l30": 15,
-    "sea": 20
-   },
-   "v": {
-    "l7": -1.33,
-    "l15": -3.31,
-    "l30": -1.44,
-    "sea": -2.36
-   },
-   "min": {
-    "l7": 19.2,
-    "l15": 17.9,
-    "l30": 16.9,
-    "sea": 15.1
-   },
-   "trend": 1.03,
-   "z": {
-    "PTS": -0.87,
-    "REB": -1.43,
-    "AST": -0.15,
-    "STL": -0.81,
-    "BLK": -0.66,
-    "3PM": 0.49,
-    "FG%": -0.4,
-    "FT%": 0.28,
-    "TO": 0.23
-   },
-   "fit": [
-    {
-     "t": 4,
-     "m": 1.56,
-     "g": 0.4,
-     "drop": 4432847
-    },
-    {
-     "t": 2,
-     "m": 0.5,
-     "g": 0.1,
-     "drop": 4433247
-    },
-    {
-     "t": 7,
-     "m": 0.39,
-     "g": 3.31,
-     "drop": 3032976
-    }
-   ],
-   "g": {
-    "0": 9.793,
-    "6": 1.524,
-    "3": 2.982,
-    "2": 0.657,
-    "1": 0.269,
-    "17": 1.958,
-    "11": 1.343,
-    "13": 3.431,
-    "14": 7.69,
-    "15": 0.972,
-    "16": 1.154
-   },
-   "val": -3.13,
-   "score": -1.28
-  },
-  {
-   "id": 4066262,
-   "name": "Malik Monk",
-   "pos": "SG",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 23,
-   "owned": 9.9,
-   "chg": -0.09,
-   "gp": {
-    "l7": 3,
-    "l15": 7,
-    "l30": 14,
-    "sea": 17
-   },
-   "v": {
-    "l7": -2.28,
-    "l15": -4.29,
-    "l30": -4.57,
-    "sea": -5.44
-   },
-   "min": {
-    "l7": 13.0,
-    "l15": 16.9,
-    "l30": 16.9,
-    "sea": 16.1
-   },
-   "trend": 3.16,
-   "z": {
-    "PTS": -1.32,
-    "REB": -1.52,
-    "AST": 0.23,
-    "STL": -0.58,
-    "BLK": -0.58,
-    "3PM": -0.76,
-    "FG%": -0.56,
-    "FT%": 0.69,
-    "TO": 0.11
-   },
-   "fit": [
-    {
-     "t": 7,
-     "m": 0.05,
-     "g": 1.76,
-     "drop": 3032976
-    }
-   ],
-   "g": {
-    "0": 9.157,
-    "6": 1.555,
-    "3": 3.905,
-    "2": 0.657,
-    "1": 0.296,
-    "17": 1.229,
-    "11": 1.751,
-    "13": 3.136,
-    "14": 7.631,
-    "15": 1.656,
-    "16": 1.848
-   },
-   "val": -4.01,
-   "score": -1.47
-  },
-  {
-   "id": 4683750,
-   "name": "Jordan Hawkins",
-   "pos": "SG",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 4,
-   "owned": 0.1,
-   "chg": 0.06,
-   "gp": {
-    "l7": 3,
-    "l15": 4,
-    "l30": 9,
-    "sea": 10
-   },
-   "v": {
-    "l7": -2.61,
-    "l15": -4.41,
-    "l30": -5.63,
-    "sea": -6.07
-   },
-   "min": {
-    "l7": 17.7,
-    "l15": 14.2,
-    "l30": 12.6,
-    "sea": 12.0
-   },
-   "trend": 3.46,
-   "z": {
-    "PTS": -1.14,
-    "REB": -1.53,
-    "AST": -0.99,
-    "STL": -2.38,
-    "BLK": -1.17,
-    "3PM": 0.62,
-    "FG%": -0.12,
-    "FT%": 0.33,
-    "TO": 1.97
-   },
-   "fit": [
-    {
-     "t": 6,
-     "m": 1.81,
-     "g": 0.69,
-     "drop": 4601023
-    },
-    {
-     "t": 3,
-     "m": 0.99,
-     "g": 0.07,
-     "drop": 4432165
-    },
-    {
-     "t": 7,
-     "m": 0.51,
-     "g": 2.08,
-     "drop": 3032976
-    }
-   ],
-   "g": {
-    "0": 7.382,
-    "6": 1.337,
-    "3": 1.202,
-    "2": 0.122,
-    "1": 0.1,
-    "17": 1.683,
-    "11": 0.327,
-    "13": 2.597,
-    "14": 5.962,
-    "15": 0.505,
-    "16": 0.56
-   },
-   "val": -5.32,
-   "score": -1.48
-  },
-  {
-   "id": 4280151,
-   "name": "Corey Kispert",
-   "pos": "SF",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 1,
-   "owned": 0.2,
-   "chg": -0.01,
-   "gp": {
-    "l7": 2,
-    "l15": 5,
-    "l30": 9,
-    "sea": 11
-   },
-   "v": {
-    "l7": -2.68,
-    "l15": -1.63,
-    "l30": -3.32,
-    "sea": -3.39
-   },
-   "min": {
-    "l7": 15.5,
-    "l15": 16.0,
-    "l30": 14.1,
-    "sea": 12.5
-   },
-   "trend": 0.71,
-   "z": {
-    "PTS": -0.87,
-    "REB": -1.15,
-    "AST": -1.04,
-    "STL": -1.37,
-    "BLK": -0.34,
-    "3PM": 0.35,
-    "FG%": 0.12,
-    "FT%": 0.65,
-    "TO": 2.04
-   },
-   "fit": [
-    {
-     "t": 9,
-     "m": 1.81,
-     "g": 1.57,
-     "drop": 5211175
-    },
-    {
-     "t": 6,
-     "m": 1.77,
-     "g": 3.22,
-     "drop": 4601023
-    },
-    {
-     "t": 7,
-     "m": 0.84,
-     "g": 5.84,
-     "drop": 3032976
-    }
-   ],
-   "g": {
-    "0": 9.718,
-    "6": 1.989,
-    "3": 1.32,
-    "2": 0.343,
-    "1": 0.295,
-    "17": 1.869,
-    "11": 0.369,
-    "13": 3.444,
-    "14": 6.925,
-    "15": 0.962,
-    "16": 1.032
-   },
-   "val": -2.54,
-   "score": -1.53
+   "score": -1.29
   },
   {
    "id": 4433192,
@@ -24977,8 +24595,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 10,
-   "owned": 15.8,
-   "chg": -0.19,
+   "owned": 16.1,
+   "chg": 0.34,
    "gp": {
     "l7": 2,
     "l15": 7,
@@ -25043,82 +24661,451 @@
     "16": 1.293
    },
    "val": -1.6,
-   "score": -1.58
+   "score": -1.32
   },
   {
-   "id": 4278402,
-   "name": "Jordan Goodwin",
+   "id": 4600663,
+   "name": "Zach Edey",
+   "pos": "C",
+   "inj": "",
+   "fa": "WAIVERS",
+   "pro": 29,
+   "owned": 40.1,
+   "chg": -0.96,
+   "gp": {
+    "l7": 4,
+    "l15": 6,
+    "l30": 13,
+    "sea": 16
+   },
+   "v": {
+    "l7": -1.66,
+    "l15": -0.3,
+    "l30": -1.88,
+    "sea": -1.63
+   },
+   "min": {
+    "l7": 16.8,
+    "l15": 18.2,
+    "l30": 19.5,
+    "sea": 19.8
+   },
+   "trend": -0.03,
+   "z": {
+    "PTS": -0.85,
+    "REB": 0.32,
+    "AST": -1.33,
+    "STL": -0.7,
+    "BLK": 0.21,
+    "3PM": -1.88,
+    "FG%": 2.25,
+    "FT%": 0.87,
+    "TO": 0.81
+   },
+   "fit": [
+    {
+     "t": 9,
+     "m": 2.78,
+     "g": 4.08,
+     "drop": 5211175
+    },
+    {
+     "t": 6,
+     "m": 1.81,
+     "g": 6.24,
+     "drop": 5142620
+    },
+    {
+     "t": 1,
+     "m": 1.16,
+     "g": 4.44,
+     "drop": 4711272
+    }
+   ],
+   "g": {
+    "0": 10.299,
+    "6": 7.178,
+    "3": 0.918,
+    "2": 0.566,
+    "1": 1.013,
+    "17": 0.061,
+    "11": 1.396,
+    "13": 4.311,
+    "14": 6.369,
+    "15": 1.617,
+    "16": 1.805
+   },
+   "val": -0.05,
+   "score": -1.33
+  },
+  {
+   "id": 4592492,
+   "name": "Bones Hyland",
    "pos": "PG",
    "inj": "",
    "fa": "FREEAGENT",
-   "pro": 21,
-   "owned": 2.5,
-   "chg": -0.2,
+   "pro": 16,
+   "owned": 4.4,
+   "chg": 0.08,
    "gp": {
-    "l7": 3,
-    "l15": 7,
-    "l30": 11,
-    "sea": 14
+    "l7": 4,
+    "l15": 8,
+    "l30": 15,
+    "sea": 20
    },
    "v": {
-    "l7": -2.02,
-    "l15": -1.76,
-    "l30": -0.69,
-    "sea": -0.69
+    "l7": -1.33,
+    "l15": -3.31,
+    "l30": -1.44,
+    "sea": -2.36
    },
    "min": {
-    "l7": 20.0,
-    "l15": 22.3,
-    "l30": 20.8,
-    "sea": 20.6
+    "l7": 19.2,
+    "l15": 17.9,
+    "l30": 16.9,
+    "sea": 15.1
    },
-   "trend": -1.33,
+   "trend": 1.03,
    "z": {
-    "PTS": -1.25,
-    "REB": 0.16,
-    "AST": -0.14,
-    "STL": -0.22,
-    "BLK": -0.88,
-    "3PM": -0.45,
-    "FG%": -0.83,
-    "FT%": 0.27,
-    "TO": 1.57
+    "PTS": -0.87,
+    "REB": -1.43,
+    "AST": -0.15,
+    "STL": -0.81,
+    "BLK": -0.66,
+    "3PM": 0.49,
+    "FG%": -0.4,
+    "FT%": 0.28,
+    "TO": 0.23
+   },
+   "fit": [
+    {
+     "t": 4,
+     "m": 1.56,
+     "g": 0.4,
+     "drop": 4432847
+    },
+    {
+     "t": 2,
+     "m": 0.5,
+     "g": 0.1,
+     "drop": 4433247
+    },
+    {
+     "t": 7,
+     "m": 0.39,
+     "g": 3.31,
+     "drop": 3032976
+    }
+   ],
+   "g": {
+    "0": 9.793,
+    "6": 1.524,
+    "3": 2.982,
+    "2": 0.657,
+    "1": 0.269,
+    "17": 1.958,
+    "11": 1.343,
+    "13": 3.431,
+    "14": 7.69,
+    "15": 0.972,
+    "16": 1.154
+   },
+   "val": -3.13,
+   "score": -1.36
+  },
+  {
+   "id": 4683750,
+   "name": "Jordan Hawkins",
+   "pos": "SG",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 4,
+   "owned": 0.2,
+   "chg": 0.1,
+   "gp": {
+    "l7": 3,
+    "l15": 4,
+    "l30": 9,
+    "sea": 10
+   },
+   "v": {
+    "l7": -2.61,
+    "l15": -4.41,
+    "l30": -5.63,
+    "sea": -6.07
+   },
+   "min": {
+    "l7": 17.7,
+    "l15": 14.2,
+    "l30": 12.6,
+    "sea": 12.0
+   },
+   "trend": 3.46,
+   "z": {
+    "PTS": -1.14,
+    "REB": -1.53,
+    "AST": -0.99,
+    "STL": -2.38,
+    "BLK": -1.17,
+    "3PM": 0.62,
+    "FG%": -0.12,
+    "FT%": 0.33,
+    "TO": 1.97
    },
    "fit": [
     {
      "t": 6,
-     "m": 1.26,
-     "g": 2.58,
-     "drop": 4601023
+     "m": 1.81,
+     "g": 2.45,
+     "drop": 5142620
     },
     {
-     "t": 9,
-     "m": 0.97,
-     "g": 0.57,
-     "drop": 5211175
+     "t": 3,
+     "m": 0.99,
+     "g": 0.07,
+     "drop": 4432165
     },
     {
-     "t": 14,
-     "m": 0.68,
-     "g": 1.84,
-     "drop": 4395712
+     "t": 7,
+     "m": 0.51,
+     "g": 2.08,
+     "drop": 3032976
     }
    ],
    "g": {
-    "0": 8.304,
-    "6": 5.08,
-    "3": 2.982,
-    "2": 0.991,
-    "1": 0.116,
-    "17": 1.5,
-    "11": 0.545,
-    "13": 2.821,
-    "14": 7.08,
-    "15": 1.161,
-    "16": 1.393
+    "0": 7.382,
+    "6": 1.337,
+    "3": 1.202,
+    "2": 0.122,
+    "1": 0.1,
+    "17": 1.683,
+    "11": 0.327,
+    "13": 2.597,
+    "14": 5.962,
+    "15": 0.505,
+    "16": 0.56
    },
-   "val": -1.36,
-   "score": -1.62
+   "val": -5.32,
+   "score": -1.46
+  },
+  {
+   "id": 4066262,
+   "name": "Malik Monk",
+   "pos": "SG",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 23,
+   "owned": 9.8,
+   "chg": -0.09,
+   "gp": {
+    "l7": 3,
+    "l15": 7,
+    "l30": 14,
+    "sea": 17
+   },
+   "v": {
+    "l7": -2.28,
+    "l15": -4.29,
+    "l30": -4.57,
+    "sea": -5.44
+   },
+   "min": {
+    "l7": 13.0,
+    "l15": 16.9,
+    "l30": 16.9,
+    "sea": 16.1
+   },
+   "trend": 3.16,
+   "z": {
+    "PTS": -1.32,
+    "REB": -1.52,
+    "AST": 0.23,
+    "STL": -0.58,
+    "BLK": -0.58,
+    "3PM": -0.76,
+    "FG%": -0.56,
+    "FT%": 0.69,
+    "TO": 0.11
+   },
+   "fit": [
+    {
+     "t": 6,
+     "m": 0.45,
+     "g": 1.21,
+     "drop": 5142620
+    },
+    {
+     "t": 7,
+     "m": 0.05,
+     "g": 1.76,
+     "drop": 3032976
+    }
+   ],
+   "g": {
+    "0": 9.157,
+    "6": 1.555,
+    "3": 3.905,
+    "2": 0.657,
+    "1": 0.296,
+    "17": 1.229,
+    "11": 1.751,
+    "13": 3.136,
+    "14": 7.631,
+    "15": 1.656,
+    "16": 1.848
+   },
+   "val": -4.01,
+   "score": -1.47
+  },
+  {
+   "id": 4280151,
+   "name": "Corey Kispert",
+   "pos": "SF",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 1,
+   "owned": 0.2,
+   "chg": -0.02,
+   "gp": {
+    "l7": 2,
+    "l15": 5,
+    "l30": 9,
+    "sea": 11
+   },
+   "v": {
+    "l7": -2.68,
+    "l15": -1.63,
+    "l30": -3.32,
+    "sea": -3.39
+   },
+   "min": {
+    "l7": 15.5,
+    "l15": 16.0,
+    "l30": 14.1,
+    "sea": 12.5
+   },
+   "trend": 0.71,
+   "z": {
+    "PTS": -0.87,
+    "REB": -1.15,
+    "AST": -1.04,
+    "STL": -1.37,
+    "BLK": -0.34,
+    "3PM": 0.35,
+    "FG%": 0.12,
+    "FT%": 0.65,
+    "TO": 2.04
+   },
+   "fit": [
+    {
+     "t": 9,
+     "m": 1.81,
+     "g": 1.57,
+     "drop": 5211175
+    },
+    {
+     "t": 6,
+     "m": 1.77,
+     "g": 4.98,
+     "drop": 5142620
+    },
+    {
+     "t": 7,
+     "m": 0.84,
+     "g": 5.84,
+     "drop": 3032976
+    }
+   ],
+   "g": {
+    "0": 9.718,
+    "6": 1.989,
+    "3": 1.32,
+    "2": 0.343,
+    "1": 0.295,
+    "17": 1.869,
+    "11": 0.369,
+    "13": 3.444,
+    "14": 6.925,
+    "15": 0.962,
+    "16": 1.032
+   },
+   "val": -2.54,
+   "score": -1.54
+  },
+  {
+   "id": 4601023,
+   "name": "Oso Ighodaro",
+   "pos": "PF",
+   "inj": "",
+   "fa": "WAIVERS",
+   "pro": 21,
+   "owned": 13.1,
+   "chg": -0.17,
+   "gp": {
+    "l7": 3,
+    "l15": 7,
+    "l30": 15,
+    "sea": 16
+   },
+   "v": {
+    "l7": -2.3,
+    "l15": -4.44,
+    "l30": -5.23,
+    "sea": -5.48
+   },
+   "min": {
+    "l7": 27.7,
+    "l15": 25.9,
+    "l30": 24.4,
+    "sea": 23.8
+   },
+   "trend": 3.18,
+   "z": {
+    "PTS": -1.5,
+    "REB": -0.01,
+    "AST": -0.21,
+    "STL": 0.5,
+    "BLK": 0.61,
+    "3PM": -1.88,
+    "FG%": 1.02,
+    "FT%": -3.44,
+    "TO": 0.48
+   },
+   "fit": [
+    {
+     "t": 1,
+     "m": 1.77,
+     "g": 1.36,
+     "drop": 4711272
+    },
+    {
+     "t": 10,
+     "m": 1.58,
+     "g": 1.63,
+     "drop": 5107173
+    },
+    {
+     "t": 6,
+     "m": 0.82,
+     "g": 1.43,
+     "drop": 5142620
+    }
+   ],
+   "g": {
+    "0": 6.836,
+    "6": 5.28,
+    "3": 3.033,
+    "2": 0.96,
+    "1": 0.852,
+    "17": 0.0,
+    "11": 1.503,
+    "13": 2.877,
+    "14": 4.504,
+    "15": 1.081,
+    "16": 2.604
+   },
+   "val": -4.2,
+   "score": -1.56
   },
   {
    "id": 4781746,
@@ -25127,7 +25114,7 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 29,
-   "owned": 1.2,
+   "owned": 1.1,
    "chg": -0.11,
    "gp": {
     "l7": 3,
@@ -25196,6 +25183,81 @@
    "score": -1.62
   },
   {
+   "id": 4278402,
+   "name": "Jordan Goodwin",
+   "pos": "PG",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 21,
+   "owned": 2.5,
+   "chg": -0.27,
+   "gp": {
+    "l7": 3,
+    "l15": 7,
+    "l30": 11,
+    "sea": 14
+   },
+   "v": {
+    "l7": -2.02,
+    "l15": -1.76,
+    "l30": -0.69,
+    "sea": -0.69
+   },
+   "min": {
+    "l7": 20.0,
+    "l15": 22.3,
+    "l30": 20.8,
+    "sea": 20.6
+   },
+   "trend": -1.33,
+   "z": {
+    "PTS": -1.25,
+    "REB": 0.16,
+    "AST": -0.14,
+    "STL": -0.22,
+    "BLK": -0.88,
+    "3PM": -0.45,
+    "FG%": -0.83,
+    "FT%": 0.27,
+    "TO": 1.57
+   },
+   "fit": [
+    {
+     "t": 6,
+     "m": 1.26,
+     "g": 4.35,
+     "drop": 5142620
+    },
+    {
+     "t": 9,
+     "m": 0.97,
+     "g": 0.57,
+     "drop": 5211175
+    },
+    {
+     "t": 14,
+     "m": 0.68,
+     "g": 1.84,
+     "drop": 4395712
+    }
+   ],
+   "g": {
+    "0": 8.304,
+    "6": 5.08,
+    "3": 2.982,
+    "2": 0.991,
+    "1": 0.116,
+    "17": 1.5,
+    "11": 0.545,
+    "13": 2.821,
+    "14": 7.08,
+    "15": 1.161,
+    "16": 1.393
+   },
+   "val": -1.36,
+   "score": -1.66
+  },
+  {
    "id": 5081727,
    "name": "Sidy Cissoko",
    "pos": "SG",
@@ -25203,7 +25265,7 @@
    "fa": "FREEAGENT",
    "pro": 22,
    "owned": 1.0,
-   "chg": 0.02,
+   "chg": -0.04,
    "gp": {
     "l7": 4,
     "l15": 8,
@@ -25244,8 +25306,8 @@
     {
      "t": 6,
      "m": 0.95,
-     "g": 1.57,
-     "drop": 4601023
+     "g": 3.33,
+     "drop": 5142620
     },
     {
      "t": 14,
@@ -25268,232 +25330,7 @@
     "16": 1.366
    },
    "val": -3.52,
-   "score": -1.75
-  },
-  {
-   "id": 5112087,
-   "name": "Jaylen Wells",
-   "pos": "SF",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 29,
-   "owned": 7.5,
-   "chg": -0.15,
-   "gp": {
-    "l7": 4,
-    "l15": 9,
-    "l30": 16,
-    "sea": 20
-   },
-   "v": {
-    "l7": -2.55,
-    "l15": -1.85,
-    "l30": -2.47,
-    "sea": -1.61
-   },
-   "min": {
-    "l7": 24.2,
-    "l15": 25.1,
-    "l30": 25.6,
-    "sea": 26.3
-   },
-   "trend": -0.94,
-   "z": {
-    "PTS": -0.79,
-    "REB": -0.64,
-    "AST": -1.13,
-    "STL": -0.7,
-    "BLK": -0.94,
-    "3PM": 0.1,
-    "FG%": 0.18,
-    "FT%": 0.5,
-    "TO": 1.59
-   },
-   "fit": [
-    {
-     "t": 9,
-     "m": 1.65,
-     "g": 1.16,
-     "drop": 5211175
-    },
-    {
-     "t": 6,
-     "m": 1.41,
-     "g": 2.65,
-     "drop": 4601023
-    },
-    {
-     "t": 14,
-     "m": 0.73,
-     "g": 1.79,
-     "drop": 4395712
-    }
-   ],
-   "g": {
-    "0": 11.069,
-    "6": 3.302,
-    "3": 1.288,
-    "2": 0.719,
-    "1": 0.105,
-    "17": 1.841,
-    "11": 0.673,
-    "13": 3.827,
-    "14": 7.971,
-    "15": 1.574,
-    "16": 1.868
-   },
-   "val": -2.0,
-   "score": -1.87
-  },
-  {
-   "id": 4601025,
-   "name": "Pelle Larsson",
-   "pos": "SG",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 14,
-   "owned": 8.3,
-   "chg": -0.81,
-   "gp": {
-    "l7": 3,
-    "l15": 4,
-    "l30": 10,
-    "sea": 15
-   },
-   "v": {
-    "l7": -1.05,
-    "l15": -3.0,
-    "l30": -2.06,
-    "sea": -1.2
-   },
-   "min": {
-    "l7": 29.3,
-    "l15": 25.8,
-    "l30": 27.4,
-    "sea": 28.5
-   },
-   "trend": 0.15,
-   "z": {
-    "PTS": -0.73,
-    "REB": -1.03,
-    "AST": -0.34,
-    "STL": 0.77,
-    "BLK": -1.17,
-    "3PM": -0.21,
-    "FG%": 0.78,
-    "FT%": -0.5,
-    "TO": -0.57
-   },
-   "fit": [
-    {
-     "t": 4,
-     "m": 2.31,
-     "g": 1.47,
-     "drop": 4432847
-    },
-    {
-     "t": 14,
-     "m": 1.45,
-     "g": 1.17,
-     "drop": 4395712
-    },
-    {
-     "t": 1,
-     "m": 0.83,
-     "g": 1.7,
-     "drop": 4711272
-    }
-   ],
-   "g": {
-    "0": 11.1,
-    "6": 2.762,
-    "3": 2.969,
-    "2": 1.256,
-    "1": 0.025,
-    "17": 1.462,
-    "11": 2.156,
-    "13": 3.981,
-    "14": 7.544,
-    "15": 1.675,
-    "16": 2.137
-   },
-   "val": -2.58,
-   "score": -1.88
-  },
-  {
-   "id": 3064560,
-   "name": "Luke Kornet",
-   "pos": "C",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 24,
-   "owned": 0.8,
-   "chg": -0.02,
-   "gp": {
-    "l7": 4,
-    "l15": 8,
-    "l30": 15,
-    "sea": 20
-   },
-   "v": {
-    "l7": -3.02,
-    "l15": -3.56,
-    "l30": -4.15,
-    "sea": -5.09
-   },
-   "min": {
-    "l7": 16.2,
-    "l15": 15.4,
-    "l30": 15.2,
-    "sea": 15.1
-   },
-   "trend": 2.07,
-   "z": {
-    "PTS": -1.81,
-    "REB": -0.47,
-    "AST": -0.92,
-    "STL": -2.07,
-    "BLK": -0.14,
-    "3PM": -1.88,
-    "FG%": 0.78,
-    "FT%": 0.81,
-    "TO": 2.13
-   },
-   "fit": [
-    {
-     "t": 9,
-     "m": 3.08,
-     "g": 0.6,
-     "drop": 5211175
-    },
-    {
-     "t": 6,
-     "m": 2.79,
-     "g": 2.45,
-     "drop": 4601023
-    },
-    {
-     "t": 3,
-     "m": 1.56,
-     "g": 1.45,
-     "drop": 4432165
-    }
-   ],
-   "g": {
-    "0": 4.712,
-    "6": 4.046,
-    "3": 1.447,
-    "2": 0.171,
-    "1": 0.576,
-    "17": 0.0,
-    "11": 0.212,
-    "13": 1.799,
-    "14": 2.805,
-    "15": 1.115,
-    "16": 1.22
-   },
-   "val": -3.96,
-   "score": -1.89
+   "score": -1.78
   },
   {
    "id": 4592829,
@@ -25502,8 +25339,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 11,
-   "owned": 3.8,
-   "chg": 0.32,
+   "owned": 4.0,
+   "chg": 0.56,
    "gp": {
     "l7": 3,
     "l15": 7,
@@ -25568,7 +25405,7 @@
     "16": 1.128
    },
    "val": -1.82,
-   "score": -1.92
+   "score": -1.8
   },
   {
    "id": 4432822,
@@ -25577,8 +25414,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 4,
-   "owned": 1.9,
-   "chg": 0.04,
+   "owned": 2.0,
+   "chg": 0.26,
    "gp": {
     "l7": 3,
     "l15": 8,
@@ -25619,8 +25456,8 @@
     {
      "t": 6,
      "m": 0.65,
-     "g": 2.66,
-     "drop": 4601023
+     "g": 4.42,
+     "drop": 5142620
     },
     {
      "t": 7,
@@ -25643,7 +25480,232 @@
     "16": 2.438
    },
    "val": -2.54,
-   "score": -2.01
+   "score": -1.9
+  },
+  {
+   "id": 3064560,
+   "name": "Luke Kornet",
+   "pos": "C",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 24,
+   "owned": 0.8,
+   "chg": -0.03,
+   "gp": {
+    "l7": 4,
+    "l15": 8,
+    "l30": 15,
+    "sea": 20
+   },
+   "v": {
+    "l7": -3.02,
+    "l15": -3.56,
+    "l30": -4.15,
+    "sea": -5.09
+   },
+   "min": {
+    "l7": 16.2,
+    "l15": 15.4,
+    "l30": 15.2,
+    "sea": 15.1
+   },
+   "trend": 2.07,
+   "z": {
+    "PTS": -1.81,
+    "REB": -0.47,
+    "AST": -0.92,
+    "STL": -2.07,
+    "BLK": -0.14,
+    "3PM": -1.88,
+    "FG%": 0.78,
+    "FT%": 0.81,
+    "TO": 2.13
+   },
+   "fit": [
+    {
+     "t": 9,
+     "m": 3.08,
+     "g": 0.6,
+     "drop": 5211175
+    },
+    {
+     "t": 6,
+     "m": 2.79,
+     "g": 4.22,
+     "drop": 5142620
+    },
+    {
+     "t": 3,
+     "m": 1.56,
+     "g": 1.45,
+     "drop": 4432165
+    }
+   ],
+   "g": {
+    "0": 4.712,
+    "6": 4.046,
+    "3": 1.447,
+    "2": 0.171,
+    "1": 0.576,
+    "17": 0.0,
+    "11": 0.212,
+    "13": 1.799,
+    "14": 2.805,
+    "15": 1.115,
+    "16": 1.22
+   },
+   "val": -3.96,
+   "score": -1.9
+  },
+  {
+   "id": 5112087,
+   "name": "Jaylen Wells",
+   "pos": "SF",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 29,
+   "owned": 7.4,
+   "chg": -0.3,
+   "gp": {
+    "l7": 4,
+    "l15": 9,
+    "l30": 16,
+    "sea": 20
+   },
+   "v": {
+    "l7": -2.55,
+    "l15": -1.85,
+    "l30": -2.47,
+    "sea": -1.61
+   },
+   "min": {
+    "l7": 24.2,
+    "l15": 25.1,
+    "l30": 25.6,
+    "sea": 26.3
+   },
+   "trend": -0.94,
+   "z": {
+    "PTS": -0.79,
+    "REB": -0.64,
+    "AST": -1.13,
+    "STL": -0.7,
+    "BLK": -0.94,
+    "3PM": 0.1,
+    "FG%": 0.18,
+    "FT%": 0.5,
+    "TO": 1.59
+   },
+   "fit": [
+    {
+     "t": 9,
+     "m": 1.65,
+     "g": 1.16,
+     "drop": 5211175
+    },
+    {
+     "t": 6,
+     "m": 1.41,
+     "g": 4.41,
+     "drop": 5142620
+    },
+    {
+     "t": 14,
+     "m": 0.73,
+     "g": 1.79,
+     "drop": 4395712
+    }
+   ],
+   "g": {
+    "0": 11.069,
+    "6": 3.302,
+    "3": 1.288,
+    "2": 0.719,
+    "1": 0.105,
+    "17": 1.841,
+    "11": 0.673,
+    "13": 3.827,
+    "14": 7.971,
+    "15": 1.574,
+    "16": 1.868
+   },
+   "val": -2.0,
+   "score": -1.94
+  },
+  {
+   "id": 4601025,
+   "name": "Pelle Larsson",
+   "pos": "SG",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 14,
+   "owned": 8.1,
+   "chg": -1.01,
+   "gp": {
+    "l7": 3,
+    "l15": 4,
+    "l30": 10,
+    "sea": 15
+   },
+   "v": {
+    "l7": -1.05,
+    "l15": -3.0,
+    "l30": -2.06,
+    "sea": -1.2
+   },
+   "min": {
+    "l7": 29.3,
+    "l15": 25.8,
+    "l30": 27.4,
+    "sea": 28.5
+   },
+   "trend": 0.15,
+   "z": {
+    "PTS": -0.73,
+    "REB": -1.03,
+    "AST": -0.34,
+    "STL": 0.77,
+    "BLK": -1.17,
+    "3PM": -0.21,
+    "FG%": 0.78,
+    "FT%": -0.5,
+    "TO": -0.57
+   },
+   "fit": [
+    {
+     "t": 4,
+     "m": 2.31,
+     "g": 1.47,
+     "drop": 4432847
+    },
+    {
+     "t": 14,
+     "m": 1.45,
+     "g": 1.17,
+     "drop": 4395712
+    },
+    {
+     "t": 1,
+     "m": 0.83,
+     "g": 1.7,
+     "drop": 4711272
+    }
+   ],
+   "g": {
+    "0": 11.1,
+    "6": 2.762,
+    "3": 2.969,
+    "2": 1.256,
+    "1": 0.025,
+    "17": 1.462,
+    "11": 2.156,
+    "13": 3.981,
+    "14": 7.544,
+    "15": 1.675,
+    "16": 2.137
+   },
+   "val": -2.58,
+   "score": -1.98
   },
   {
    "id": 4683678,
@@ -25653,7 +25715,7 @@
    "fa": "FREEAGENT",
    "pro": 22,
    "owned": 5.7,
-   "chg": 0.08,
+   "chg": 0.09,
    "gp": {
     "l7": 4,
     "l15": 8,
@@ -25692,16 +25754,16 @@
      "drop": 3032976
     },
     {
+     "t": 6,
+     "m": 0.7,
+     "g": 1.75,
+     "drop": 5142620
+    },
+    {
      "t": 10,
      "m": -0.38,
      "g": 0.18,
      "drop": 5107173
-    },
-    {
-     "t": 5,
-     "m": -0.52,
-     "g": 0.31,
-     "drop": 6589
     }
    ],
    "g": {
@@ -25727,8 +25789,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 27,
-   "owned": 4.3,
-   "chg": 0.02,
+   "owned": 4.4,
+   "chg": 0.19,
    "gp": {
     "l7": 2,
     "l15": 6,
@@ -25763,8 +25825,8 @@
     {
      "t": 6,
      "m": 1.58,
-     "g": 2.09,
-     "drop": 4601023
+     "g": 3.85,
+     "drop": 5142620
     },
     {
      "t": 9,
@@ -25793,7 +25855,7 @@
     "16": 1.741
    },
    "val": -2.3,
-   "score": -2.35
+   "score": -2.26
   },
   {
    "id": 3133635,
@@ -25803,7 +25865,7 @@
    "fa": "FREEAGENT",
    "pro": 19,
    "owned": 0.1,
-   "chg": 0.02,
+   "chg": 0.03,
    "gp": {
     "l7": 2,
     "l15": 6,
@@ -25838,8 +25900,8 @@
     {
      "t": 6,
      "m": 1.74,
-     "g": 0.66,
-     "drop": 4601023
+     "g": 2.42,
+     "drop": 5142620
     },
     {
      "t": 7,
@@ -25862,7 +25924,7 @@
     "16": 0.059
    },
    "val": -4.37,
-   "score": -2.39
+   "score": -2.38
   },
   {
    "id": 5105550,
@@ -25901,7 +25963,14 @@
     "FT%": -0.25,
     "TO": 0.91
    },
-   "fit": [],
+   "fit": [
+    {
+     "t": 6,
+     "m": 1.47,
+     "g": 0.45,
+     "drop": 5142620
+    }
+   ],
    "g": {
     "0": 9.287,
     "6": 3.603,
@@ -25926,7 +25995,7 @@
    "fa": "FREEAGENT",
    "pro": 16,
    "owned": 0.4,
-   "chg": 0.0,
+   "chg": -0.01,
    "gp": {
     "l7": 4,
     "l15": 8,
@@ -25961,8 +26030,8 @@
     {
      "t": 6,
      "m": 1.5,
-     "g": 0.66,
-     "drop": 4601023
+     "g": 2.42,
+     "drop": 5142620
     },
     {
      "t": 3,
@@ -25994,89 +26063,14 @@
    "score": -2.44
   },
   {
-   "id": 4431684,
-   "name": "Trayce Jackson-Davis",
-   "pos": "PF",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 28,
-   "owned": 0.2,
-   "chg": 0.0,
-   "gp": {
-    "l7": 1,
-    "l15": 3,
-    "l30": 8,
-    "sea": 12
-   },
-   "v": {
-    "l7": -6.34,
-    "l15": -3.49,
-    "l30": -4.12,
-    "sea": -4.47
-   },
-   "min": {
-    "l7": 5.0,
-    "l15": 12.7,
-    "l30": 8.5,
-    "sea": 8.8
-   },
-   "trend": 0.98,
-   "z": {
-    "PTS": -2.06,
-    "REB": -0.55,
-    "AST": -1.42,
-    "STL": 0.14,
-    "BLK": 0.21,
-    "3PM": -1.88,
-    "FG%": 0.33,
-    "FT%": -0.55,
-    "TO": 2.29
-   },
-   "fit": [
-    {
-     "t": 6,
-     "m": 2.44,
-     "g": 2.17,
-     "drop": 4601023
-    },
-    {
-     "t": 14,
-     "m": 1.31,
-     "g": 0.48,
-     "drop": 4395712
-    },
-    {
-     "t": 3,
-     "m": 0.49,
-     "g": 0.45,
-     "drop": 4432165
-    }
-   ],
-   "g": {
-    "0": 4.174,
-    "6": 3.69,
-    "3": 0.763,
-    "2": 0.83,
-    "1": 0.618,
-    "17": 0.0,
-    "11": 0.192,
-    "13": 1.837,
-    "14": 3.07,
-    "15": 0.501,
-    "16": 0.89
-   },
-   "val": -3.9,
-   "score": -2.45
-  },
-  {
    "id": 5041951,
    "name": "Meleek Thomas",
    "pos": "SG",
    "inj": "",
    "fa": "WAIVERS",
    "pro": 5,
-   "owned": 7.6,
-   "chg": -0.59,
+   "owned": 7.4,
+   "chg": -0.55,
    "gp": {
     "l7": 2,
     "l15": 7,
@@ -26141,7 +26135,7 @@
     "16": 0.657
    },
    "val": -1.73,
-   "score": -2.47
+   "score": -2.45
   },
   {
    "id": 4432446,
@@ -26151,7 +26145,7 @@
    "fa": "FREEAGENT",
    "pro": 20,
    "owned": 0.6,
-   "chg": 0.1,
+   "chg": 0.18,
    "gp": {
     "l7": 4,
     "l15": 7,
@@ -26186,8 +26180,8 @@
     {
      "t": 6,
      "m": 1.58,
-     "g": 1.59,
-     "drop": 4601023
+     "g": 3.36,
+     "drop": 5142620
     },
     {
      "t": 14,
@@ -26216,7 +26210,82 @@
     "16": 1.634
    },
    "val": -3.93,
-   "score": -2.49
+   "score": -2.45
+  },
+  {
+   "id": 4431684,
+   "name": "Trayce Jackson-Davis",
+   "pos": "PF",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 28,
+   "owned": 0.2,
+   "chg": 0.0,
+   "gp": {
+    "l7": 1,
+    "l15": 3,
+    "l30": 8,
+    "sea": 12
+   },
+   "v": {
+    "l7": -6.34,
+    "l15": -3.49,
+    "l30": -4.12,
+    "sea": -4.47
+   },
+   "min": {
+    "l7": 5.0,
+    "l15": 12.7,
+    "l30": 8.5,
+    "sea": 8.8
+   },
+   "trend": 0.98,
+   "z": {
+    "PTS": -2.06,
+    "REB": -0.55,
+    "AST": -1.42,
+    "STL": 0.14,
+    "BLK": 0.21,
+    "3PM": -1.88,
+    "FG%": 0.33,
+    "FT%": -0.55,
+    "TO": 2.29
+   },
+   "fit": [
+    {
+     "t": 6,
+     "m": 2.44,
+     "g": 3.93,
+     "drop": 5142620
+    },
+    {
+     "t": 14,
+     "m": 1.31,
+     "g": 0.48,
+     "drop": 4395712
+    },
+    {
+     "t": 3,
+     "m": 0.49,
+     "g": 0.45,
+     "drop": 4432165
+    }
+   ],
+   "g": {
+    "0": 4.174,
+    "6": 3.69,
+    "3": 0.763,
+    "2": 0.83,
+    "1": 0.618,
+    "17": 0.0,
+    "11": 0.192,
+    "13": 1.837,
+    "14": 3.07,
+    "15": 0.501,
+    "16": 0.89
+   },
+   "val": -3.9,
+   "score": -2.45
   },
   {
    "id": 5107157,
@@ -26226,7 +26295,7 @@
    "fa": "FREEAGENT",
    "pro": 14,
    "owned": 0.5,
-   "chg": -0.03,
+   "chg": -0.04,
    "gp": {
     "l7": 3,
     "l15": 7,
@@ -26291,7 +26360,7 @@
     "16": 2.17
    },
    "val": -3.06,
-   "score": -2.49
+   "score": -2.5
   },
   {
    "id": 4431893,
@@ -26336,8 +26405,8 @@
     {
      "t": 6,
      "m": 1.89,
-     "g": 0.8,
-     "drop": 4601023
+     "g": 2.56,
+     "drop": 5142620
     },
     {
      "t": 7,
@@ -26375,7 +26444,7 @@
    "inj": "Belirsiz",
    "fa": "FREEAGENT",
    "pro": 4,
-   "owned": 0.1,
+   "owned": 0.2,
    "chg": 0.0,
    "gp": {
     "l7": 3,
@@ -26407,7 +26476,14 @@
     "FT%": -0.58,
     "TO": 1.66
    },
-   "fit": [],
+   "fit": [
+    {
+     "t": 6,
+     "m": 1.89,
+     "g": 0.65,
+     "drop": 5142620
+    }
+   ],
    "g": {
     "0": 4.721,
     "6": 1.927,
@@ -26473,8 +26549,8 @@
     {
      "t": 6,
      "m": 1.23,
-     "g": 0.27,
-     "drop": 4601023
+     "g": 2.04,
+     "drop": 5142620
     }
    ],
    "g": {
@@ -26500,8 +26576,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 23,
-   "owned": 33.4,
-   "chg": -0.59,
+   "owned": 33.3,
+   "chg": -0.51,
    "gp": {
     "l7": 3,
     "l15": 7,
@@ -26542,8 +26618,8 @@
     {
      "t": 6,
      "m": 0.44,
-     "g": 1.39,
-     "drop": 4601023
+     "g": 3.15,
+     "drop": 5142620
     },
     {
      "t": 10,
@@ -26566,7 +26642,7 @@
     "16": 0.946
    },
    "val": -1.73,
-   "score": -2.72
+   "score": -2.68
   },
   {
    "id": 4396909,
@@ -26575,8 +26651,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 11,
-   "owned": 3.0,
-   "chg": 0.2,
+   "owned": 3.1,
+   "chg": 0.29,
    "gp": {
     "l7": 2,
     "l15": 6,
@@ -26611,8 +26687,8 @@
     {
      "t": 6,
      "m": 1.5,
-     "g": 1.62,
-     "drop": 4601023
+     "g": 3.38,
+     "drop": 5142620
     },
     {
      "t": 7,
@@ -26641,7 +26717,7 @@
     "16": 2.596
    },
    "val": -2.83,
-   "score": -2.75
+   "score": -2.7
   },
   {
    "id": 4683766,
@@ -26651,7 +26727,7 @@
    "fa": "FREEAGENT",
    "pro": 26,
    "owned": 2.1,
-   "chg": -0.02,
+   "chg": -0.03,
    "gp": {
     "l7": 2,
     "l15": 4,
@@ -26682,7 +26758,14 @@
     "FT%": -0.09,
     "TO": 0.7
    },
-   "fit": [],
+   "fit": [
+    {
+     "t": 6,
+     "m": 1.15,
+     "g": 0.36,
+     "drop": 5142620
+    }
+   ],
    "g": {
     "0": 6.026,
     "6": 2.274,
@@ -26697,145 +26780,7 @@
     "16": 1.923
    },
    "val": -5.94,
-   "score": -2.76
-  },
-  {
-   "id": 4896372,
-   "name": "Walter Clayton Jr.",
-   "pos": "SG",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 6,
-   "owned": 2.0,
-   "chg": -0.11,
-   "gp": {
-    "l7": 4,
-    "l15": 7,
-    "l30": 14,
-    "sea": 18
-   },
-   "v": {
-    "l7": -3.69,
-    "l15": -3.98,
-    "l30": -4.05,
-    "sea": -4.37
-   },
-   "min": {
-    "l7": 19.5,
-    "l15": 20.1,
-    "l30": 20.1,
-    "sea": 18.3
-   },
-   "trend": 0.68,
-   "z": {
-    "PTS": -1.12,
-    "REB": -1.17,
-    "AST": -0.21,
-    "STL": -0.58,
-    "BLK": -1.17,
-    "3PM": -0.13,
-    "FG%": -0.25,
-    "FT%": -0.01,
-    "TO": 0.66
-   },
-   "fit": [
-    {
-     "t": 7,
-     "m": -0.04,
-     "g": 2.06,
-     "drop": 3032976
-    }
-   ],
-   "g": {
-    "0": 8.849,
-    "6": 2.373,
-    "3": 3.483,
-    "2": 0.718,
-    "1": 0.092,
-    "17": 1.507,
-    "11": 1.513,
-    "13": 3.064,
-    "14": 6.956,
-    "15": 1.214,
-    "16": 1.499
-   },
-   "val": -3.79,
-   "score": -2.87
-  },
-  {
-   "id": 4065804,
-   "name": "Sam Hauser",
-   "pos": "SF",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 2,
-   "owned": 2.7,
-   "chg": -0.19,
-   "gp": {
-    "l7": 4,
-    "l15": 7,
-    "l30": 15,
-    "sea": 19
-   },
-   "v": {
-    "l7": -4.51,
-    "l15": -2.17,
-    "l30": -2.66,
-    "sea": -2.66
-   },
-   "min": {
-    "l7": 25.0,
-    "l15": 21.9,
-    "l30": 21.3,
-    "sea": 21.3
-   },
-   "trend": -1.85,
-   "z": {
-    "PTS": -1.22,
-    "REB": -1.11,
-    "AST": -1.1,
-    "STL": -0.58,
-    "BLK": -0.58,
-    "3PM": 0.82,
-    "FG%": -0.45,
-    "FT%": -0.24,
-    "TO": 2.29
-   },
-   "fit": [
-    {
-     "t": 6,
-     "m": 1.6,
-     "g": 2.55,
-     "drop": 4601023
-    },
-    {
-     "t": 7,
-     "m": 1.35,
-     "g": 5.69,
-     "drop": 3032976
-    },
-    {
-     "t": 9,
-     "m": 1.09,
-     "g": 0.22,
-     "drop": 5211175
-    }
-   ],
-   "g": {
-    "0": 8.512,
-    "6": 2.838,
-    "3": 1.271,
-    "2": 0.601,
-    "1": 0.25,
-    "17": 2.434,
-    "11": 0.112,
-    "13": 2.954,
-    "14": 6.847,
-    "15": 0.171,
-    "16": 0.266
-   },
-   "val": -2.23,
-   "score": -2.88
+   "score": -2.77
   },
   {
    "id": 3213,
@@ -26880,8 +26825,8 @@
     {
      "t": 6,
      "m": 2.2,
-     "g": 0.63,
-     "drop": 4601023
+     "g": 2.39,
+     "drop": 5142620
     },
     {
      "t": 3,
@@ -26913,14 +26858,158 @@
    "score": -2.88
   },
   {
+   "id": 4896372,
+   "name": "Walter Clayton Jr.",
+   "pos": "SG",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 6,
+   "owned": 1.9,
+   "chg": -0.15,
+   "gp": {
+    "l7": 4,
+    "l15": 7,
+    "l30": 14,
+    "sea": 18
+   },
+   "v": {
+    "l7": -3.69,
+    "l15": -3.98,
+    "l30": -4.05,
+    "sea": -4.37
+   },
+   "min": {
+    "l7": 19.5,
+    "l15": 20.1,
+    "l30": 20.1,
+    "sea": 18.3
+   },
+   "trend": 0.68,
+   "z": {
+    "PTS": -1.12,
+    "REB": -1.17,
+    "AST": -0.21,
+    "STL": -0.58,
+    "BLK": -1.17,
+    "3PM": -0.13,
+    "FG%": -0.25,
+    "FT%": -0.01,
+    "TO": 0.66
+   },
+   "fit": [
+    {
+     "t": 6,
+     "m": 0.63,
+     "g": 1.67,
+     "drop": 5142620
+    },
+    {
+     "t": 7,
+     "m": -0.04,
+     "g": 2.06,
+     "drop": 3032976
+    }
+   ],
+   "g": {
+    "0": 8.849,
+    "6": 2.373,
+    "3": 3.483,
+    "2": 0.718,
+    "1": 0.092,
+    "17": 1.507,
+    "11": 1.513,
+    "13": 3.064,
+    "14": 6.956,
+    "15": 1.214,
+    "16": 1.499
+   },
+   "val": -3.79,
+   "score": -2.89
+  },
+  {
+   "id": 4065804,
+   "name": "Sam Hauser",
+   "pos": "SF",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 2,
+   "owned": 2.6,
+   "chg": -0.25,
+   "gp": {
+    "l7": 4,
+    "l15": 7,
+    "l30": 15,
+    "sea": 19
+   },
+   "v": {
+    "l7": -4.51,
+    "l15": -2.17,
+    "l30": -2.66,
+    "sea": -2.66
+   },
+   "min": {
+    "l7": 25.0,
+    "l15": 21.9,
+    "l30": 21.3,
+    "sea": 21.3
+   },
+   "trend": -1.85,
+   "z": {
+    "PTS": -1.22,
+    "REB": -1.11,
+    "AST": -1.1,
+    "STL": -0.58,
+    "BLK": -0.58,
+    "3PM": 0.82,
+    "FG%": -0.45,
+    "FT%": -0.24,
+    "TO": 2.29
+   },
+   "fit": [
+    {
+     "t": 6,
+     "m": 1.6,
+     "g": 4.31,
+     "drop": 5142620
+    },
+    {
+     "t": 7,
+     "m": 1.35,
+     "g": 5.69,
+     "drop": 3032976
+    },
+    {
+     "t": 9,
+     "m": 1.09,
+     "g": 0.22,
+     "drop": 5211175
+    }
+   ],
+   "g": {
+    "0": 8.512,
+    "6": 2.838,
+    "3": 1.271,
+    "2": 0.601,
+    "1": 0.25,
+    "17": 2.434,
+    "11": 0.112,
+    "13": 2.954,
+    "14": 6.847,
+    "15": 0.171,
+    "16": 0.266
+   },
+   "val": -2.23,
+   "score": -2.91
+  },
+  {
    "id": 2581018,
    "name": "Kentavious Caldwell-Pope",
    "pos": "SG",
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 20,
-   "owned": 1.9,
-   "chg": 0.11,
+   "owned": 2.0,
+   "chg": 0.19,
    "gp": {
     "l7": 4,
     "l15": 7,
@@ -26955,8 +27044,8 @@
     {
      "t": 6,
      "m": 1.62,
-     "g": 1.23,
-     "drop": 4601023
+     "g": 2.99,
+     "drop": 5142620
     },
     {
      "t": 14,
@@ -26985,7 +27074,7 @@
     "16": 0.677
    },
    "val": -3.29,
-   "score": -3.06
+   "score": -3.02
   },
   {
    "id": 5175647,
@@ -27026,7 +27115,14 @@
     "FT%": -0.24,
     "TO": 1.02
    },
-   "fit": [],
+   "fit": [
+    {
+     "t": 6,
+     "m": 1.84,
+     "g": 1.02,
+     "drop": 5142620
+    }
+   ],
    "g": {
     "0": 4.616,
     "6": 3.731,
@@ -27051,7 +27147,7 @@
    "fa": "FREEAGENT",
    "pro": 25,
    "owned": 0.1,
-   "chg": 0.01,
+   "chg": 0.02,
    "gp": {
     "l7": 3,
     "l15": 5,
@@ -27083,6 +27179,12 @@
     "TO": 1.53
    },
    "fit": [
+    {
+     "t": 6,
+     "m": 1.89,
+     "g": 1.31,
+     "drop": 5142620
+    },
     {
      "t": 7,
      "m": 0.3,
@@ -27203,8 +27305,8 @@
     {
      "t": 6,
      "m": 1.66,
-     "g": 0.29,
-     "drop": 4601023
+     "g": 2.05,
+     "drop": 5142620
     },
     {
      "t": 7,
@@ -27237,7 +27339,7 @@
    "fa": "FREEAGENT",
    "pro": 24,
    "owned": 0.2,
-   "chg": -0.01,
+   "chg": 0.0,
    "gp": {
     "l7": 2,
     "l15": 3,
@@ -27268,7 +27370,14 @@
     "FT%": -1.22,
     "TO": 1.44
    },
-   "fit": [],
+   "fit": [
+    {
+     "t": 6,
+     "m": 2.13,
+     "g": 1.58,
+     "drop": 5142620
+    }
+   ],
    "g": {
     "0": 2.727,
     "6": 4.386,
@@ -27283,7 +27392,7 @@
     "16": 2.008
    },
    "val": -6.31,
-   "score": -3.53
+   "score": -3.52
   },
   {
    "id": 3934723,
@@ -27334,8 +27443,8 @@
     {
      "t": 6,
      "m": 2.12,
-     "g": 2.41,
-     "drop": 4601023
+     "g": 4.17,
+     "drop": 5142620
     },
     {
      "t": 3,
@@ -27361,6 +27470,62 @@
    "score": -3.54
   },
   {
+   "id": 4602025,
+   "name": "Sion James",
+   "pos": "SF",
+   "inj": "",
+   "fa": "FREEAGENT",
+   "pro": 30,
+   "owned": 0.5,
+   "chg": 0.12,
+   "gp": {
+    "l7": 2,
+    "l15": 5,
+    "l30": 12,
+    "sea": 17
+   },
+   "v": {
+    "l7": -4.18,
+    "l15": -6.36,
+    "l30": -4.75,
+    "sea": -5.5
+   },
+   "min": {
+    "l7": 27.0,
+    "l15": 30.2,
+    "l30": 28.0,
+    "sea": 27.4
+   },
+   "trend": 1.32,
+   "z": {
+    "PTS": -1.81,
+    "REB": -0.09,
+    "AST": -0.11,
+    "STL": -0.37,
+    "BLK": -1.17,
+    "3PM": -0.99,
+    "FG%": -1.03,
+    "FT%": -0.79,
+    "TO": 0.0
+   },
+   "fit": [],
+   "g": {
+    "0": 5.265,
+    "6": 4.456,
+    "3": 3.125,
+    "2": 0.809,
+    "1": 0.0,
+    "17": 0.897,
+    "11": 1.632,
+    "13": 2.022,
+    "14": 5.941,
+    "15": 0.324,
+    "16": 0.684
+   },
+   "val": -6.08,
+   "score": -3.59
+  },
+  {
    "id": 5203685,
    "name": "Khaman Maluach",
    "pos": "C",
@@ -27368,7 +27533,7 @@
    "fa": "FREEAGENT",
    "pro": 21,
    "owned": 2.7,
-   "chg": -0.03,
+   "chg": -0.07,
    "gp": {
     "l7": 3,
     "l15": 7,
@@ -27403,8 +27568,8 @@
     {
      "t": 6,
      "m": 1.91,
-     "g": 0.22,
-     "drop": 4601023
+     "g": 1.99,
+     "drop": 5142620
     },
     {
      "t": 3,
@@ -27433,7 +27598,7 @@
     "16": 2.068
    },
    "val": -3.77,
-   "score": -3.6
+   "score": -3.62
   },
   {
    "id": 4065778,
@@ -27442,8 +27607,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 12,
-   "owned": 2.1,
-   "chg": -0.24,
+   "owned": 2.0,
+   "chg": -0.27,
    "gp": {
     "l7": 4,
     "l15": 8,
@@ -27508,63 +27673,7 @@
     "16": 1.062
    },
    "val": -2.52,
-   "score": -3.61
-  },
-  {
-   "id": 4602025,
-   "name": "Sion James",
-   "pos": "SF",
-   "inj": "",
-   "fa": "FREEAGENT",
-   "pro": 30,
-   "owned": 0.4,
-   "chg": 0.07,
-   "gp": {
-    "l7": 2,
-    "l15": 5,
-    "l30": 12,
-    "sea": 17
-   },
-   "v": {
-    "l7": -4.18,
-    "l15": -6.36,
-    "l30": -4.75,
-    "sea": -5.5
-   },
-   "min": {
-    "l7": 27.0,
-    "l15": 30.2,
-    "l30": 28.0,
-    "sea": 27.4
-   },
-   "trend": 1.32,
-   "z": {
-    "PTS": -1.81,
-    "REB": -0.09,
-    "AST": -0.11,
-    "STL": -0.37,
-    "BLK": -1.17,
-    "3PM": -0.99,
-    "FG%": -1.03,
-    "FT%": -0.79,
-    "TO": 0.0
-   },
-   "fit": [],
-   "g": {
-    "0": 5.265,
-    "6": 4.456,
-    "3": 3.125,
-    "2": 0.809,
-    "1": 0.0,
-    "17": 0.897,
-    "11": 1.632,
-    "13": 2.022,
-    "14": 5.941,
-    "15": 0.324,
-    "16": 0.684
-   },
-   "val": -6.08,
-   "score": -3.61
+   "score": -3.63
   },
   {
    "id": 4277811,
@@ -27573,8 +27682,8 @@
    "inj": "",
    "fa": "FREEAGENT",
    "pro": 13,
-   "owned": 18.9,
-   "chg": -0.06,
+   "owned": 18.8,
+   "chg": -0.1,
    "gp": {
     "l7": 2,
     "l15": 6,
@@ -27607,6 +27716,12 @@
    },
    "fit": [
     {
+     "t": 6,
+     "m": 0.38,
+     "g": 0.1,
+     "drop": 5142620
+    },
+    {
      "t": 7,
      "m": 0.22,
      "g": 0.56,
@@ -27627,7 +27742,7 @@
     "16": 3.42
    },
    "val": -4.48,
-   "score": -3.63
+   "score": -3.65
   },
   {
    "id": 3913174,
@@ -27637,7 +27752,7 @@
    "fa": "FREEAGENT",
    "pro": 21,
    "owned": 0.9,
-   "chg": -0.02,
+   "chg": -0.01,
    "gp": {
     "l7": 3,
     "l15": 7,
@@ -27672,8 +27787,8 @@
     {
      "t": 6,
      "m": 1.73,
-     "g": 1.11,
-     "drop": 4601023
+     "g": 2.87,
+     "drop": 5142620
     },
     {
      "t": 7,
@@ -27702,11 +27817,11 @@
    "id": 4576060,
    "name": "Ryan Kalkbrenner",
    "pos": "C",
-   "inj": "Belirsiz",
+   "inj": "",
    "fa": "FREEAGENT",
    "pro": 30,
    "owned": 1.4,
-   "chg": 0.0,
+   "chg": 0.01,
    "gp": {
     "l7": 1,
     "l15": 4,
@@ -27741,8 +27856,8 @@
     {
      "t": 6,
      "m": 2.24,
-     "g": 0.86,
-     "drop": 4601023
+     "g": 2.62,
+     "drop": 5142620
     },
     {
      "t": 7,
@@ -27925,11 +28040,9 @@
    6442,
    5041935,
    6430,
-   4432166,
    4433621,
    4066336,
    4432158,
-   6606,
    4432573,
    3934719,
    4397140,
@@ -27945,7 +28058,6 @@
    2490149,
    4277919,
    4277961,
-   4684272,
    4683692,
    2991070,
    4395625,
@@ -27957,60 +28069,60 @@
     13,
     1,
     [
-     0.615,
-     0.428,
-     0.063,
-     0.677,
-     0.973,
-     0.705,
-     0.7,
-     0.299,
-     0.984
+     0.507,
+     0.44,
+     0.032,
+     0.61,
+     0.984,
+     0.456,
+     0.732,
+     0.3,
+     0.987
     ]
    ],
    [
     2,
     6,
     [
-     0.408,
-     1.0,
+     0.306,
+     0.999,
      0.003,
-     0.514,
-     0.732,
-     0.163,
-     0.84,
-     0.069,
-     0.536
+     0.474,
+     0.613,
+     0.124,
+     0.828,
+     0.062,
+     0.527
     ]
    ],
    [
     14,
     10,
     [
+     0.007,
+     0.006,
+     0.019,
+     0.512,
+     0.564,
      0.003,
-     0.003,
-     0.011,
-     0.432,
-     0.546,
-     0.001,
-     0.287,
+     0.28,
      0.336,
-     0.954
+     0.941
     ]
    ],
    [
     9,
     3,
     [
-     0.884,
-     0.965,
-     0.986,
-     0.727,
+     0.584,
+     0.902,
+     0.852,
+     0.601,
      1.0,
-     1.0,
-     0.582,
-     0.206,
-     0.134
+     0.993,
+     0.609,
+     0.203,
+     0.341
     ]
    ],
    [
@@ -28524,24 +28636,6 @@
     }
    },
    {
-    "id": 4870562,
-    "name": "Dominick Barlow",
-    "val": 0.55,
-    "g": {
-     "0": 9.75,
-     "6": 5.5,
-     "3": 0.5,
-     "2": 0.75,
-     "1": 1.25,
-     "17": 0.25,
-     "11": 0.25,
-     "13": 4.5,
-     "14": 6.75,
-     "15": 0.5,
-     "16": 0.75
-    }
-   },
-   {
     "id": 3138160,
     "name": "Caleb Martin",
     "val": 0.45,
@@ -28578,6 +28672,24 @@
     }
    },
    {
+    "id": 4600663,
+    "name": "Zach Edey",
+    "val": -0.05,
+    "g": {
+     "0": 10.299,
+     "6": 7.178,
+     "3": 0.918,
+     "2": 0.566,
+     "1": 1.013,
+     "17": 0.061,
+     "11": 1.396,
+     "13": 4.311,
+     "14": 6.369,
+     "15": 1.617,
+     "16": 1.805
+    }
+   },
+   {
     "id": 4395702,
     "name": "Isaiah Joe",
     "val": -0.08,
@@ -28593,24 +28705,6 @@
      "14": 10.207,
      "15": 1.967,
      "16": 2.25
-    }
-   },
-   {
-    "id": 3133603,
-    "name": "Kelly Oubre Jr.",
-    "val": -0.49,
-    "g": {
-     "0": 13.851,
-     "6": 4.118,
-     "3": 0.863,
-     "2": 0.861,
-     "1": 0.955,
-     "17": 1.449,
-     "11": 1.057,
-     "13": 4.874,
-     "14": 9.982,
-     "15": 2.655,
-     "16": 3.403
     }
    },
    {
@@ -28632,21 +28726,39 @@
     }
    },
    {
-    "id": 2990984,
-    "name": "Buddy Hield",
-    "val": -0.7,
+    "id": 5060701,
+    "name": "Christian Anderson",
+    "val": -0.95,
     "g": {
-     "0": 12.258,
-     "6": 3.362,
-     "3": 2.087,
-     "2": 0.886,
-     "1": 0.139,
-     "17": 2.858,
-     "11": 1.325,
-     "13": 4.551,
-     "14": 9.243,
-     "15": 0.297,
-     "16": 0.339
+     "0": 10.75,
+     "6": 1.562,
+     "3": 2.672,
+     "2": 0.812,
+     "1": 0.219,
+     "17": 2.266,
+     "11": 0.938,
+     "13": 3.688,
+     "14": 7.328,
+     "15": 1.109,
+     "16": 1.109
+    }
+   },
+   {
+    "id": 4066436,
+    "name": "De'Anthony Melton",
+    "val": -1.01,
+    "g": {
+     "0": 10.272,
+     "6": 3.451,
+     "3": 3.404,
+     "2": 1.532,
+     "1": 0.508,
+     "17": 2.295,
+     "11": 2.373,
+     "13": 3.458,
+     "14": 9.319,
+     "15": 1.062,
+     "16": 1.208
     }
    }
   ]
@@ -31455,7 +31567,7 @@
      "adds": 0
     }
    ],
-   "count": 150
+   "count": 153
   },
   "regrets": [
    {
@@ -32001,7 +32113,7 @@
        "BLK": 0.2,
        "3PM": 3.3
       },
-      "inj": "Sakat"
+      "inj": "Belirsiz"
      },
      "grade": "B-"
     },
@@ -32070,7 +32182,7 @@
        "BLK": 0.2,
        "3PM": 3.1
       },
-      "inj": "Sakat"
+      "inj": "Belirsiz"
      },
      "worst": {
       "pick": 56,
@@ -32170,7 +32282,7 @@
        "BLK": 0.6,
        "3PM": 1.1
       },
-      "inj": ""
+      "inj": "Belirsiz"
      },
      "grade": "F"
     }
@@ -32290,7 +32402,7 @@
       "BLK": 0.6,
       "3PM": 1.1
      },
-     "inj": ""
+     "inj": "Belirsiz"
     },
     {
      "pick": 46,
@@ -36291,7 +36403,7 @@
    "Haftanın oyuncusu Victor Wembanyama (BEGE): 3 maçta ortalama 35.7 sayı, 15.7 ribaund, 2 top çalma, 2.3 blok.",
    "Kerem’s Deluxe Team üst üste 5 maçtır kaybediyor.",
    "Zirvede 31 Chechkers var: kategori rekoru 28-16-1.",
-   "Bu haftanın maçı CHADELITES – Acibadem Elephants: model kazanma ihtimalini %42 – %58 görüyor."
+   "Bu haftanın maçı Doggy dogs – Children of Planet Earth: model kazanma ihtimalini %68 – %32 görüyor."
   ],
   "en": [
    "The statement win of week 5 belongs to Adana Heybeliler Tekstil: 8-1 over BATH CANARIES.",
@@ -36302,7 +36414,7 @@
    "Player of the week: Victor Wembanyama (BEGE), averaging 35.7 pts, 15.7 reb, 2 stl, 2.3 blk over 3 games.",
    "Kerem’s Deluxe Team has lost 5 straight.",
    "31 Chechkers sits on top with a 28-16-1 category record.",
-   "Game of the week: CHADELITES vs Acibadem Elephants, which the model has at 42% – 58%."
+   "Game of the week: Doggy dogs vs Children of Planet Earth, which the model has at 68% – 32%."
   ],
   "nOpp": 11,
   "points": false,
@@ -36356,9 +36468,9 @@
   "king": 6,
   "kingBeat": 11,
   "next": {
-   "a": 2,
-   "b": 6,
-   "p": 42
+   "a": 13,
+   "b": 1,
+   "p": 68
   },
   "title": {
    "tr": "5. hafta özeti",
