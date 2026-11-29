@@ -2,6 +2,7 @@
 
 PAIRS = [
     ('</svg>Eğlence</a>', '</svg>Fun</a>'),
+    ('</svg>Tahmin</a>', '</svg>Picks</a>'),
     ('</svg>Lig</a>', '</svg>League</a>'),
     ("{k:'lig',lab:'Lig',v:['siralama','agac','haftalar','takimlar'],n:['Sıralama','Playoff','Haftalar','Takımlar']}", "{k:'lig',lab:'League',v:['siralama','agac','haftalar','takimlar'],n:['Rankings','Playoffs','Weeks','Teams']}"),
     ("['Final','Yarı final','Çeyrek final','Son 16'][n]||`Son ${2**(n+1)}`", "['Final','Semifinal','Quarterfinal','Round of 16'][n]||`Round of ${2**(n+1)}`"),

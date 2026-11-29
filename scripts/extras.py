@@ -257,6 +257,13 @@ def main():
         import traceback
         traceback.print_exc()
         print("bildirim gönderilemedi:", e)
+    try:  # tahmin oyunu: ntfy kanalındaki yeni tahminler + puanlama (data/predictions.json)
+        import predict
+        predict.run(data, raw, season)
+    except Exception as e:  # tahmin oyunu hatası siteyi durdurmasın
+        import traceback
+        traceback.print_exc()
+        print("tahmin oyunu güncellenemedi:", e)
     site = ROOT / "site"
     site.mkdir(exist_ok=True)
     version = datetime.datetime.now(datetime.timezone.utc).strftime("%Y%m%d%H%M")
