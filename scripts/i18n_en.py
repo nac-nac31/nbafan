@@ -1,6 +1,12 @@
 """Türkçe şablon metinlerinin İngilizce karşılıkları. build.py en.html üretirken uzun olandan kısaya doğru uygular."""
 
 PAIRS = [
+    ("<h2>Hafta sonu tahmini sıralama</h2>", "<h2>Projected standings after this week</h2>"),
+    ("Bu haftanın maçları tahmin edilen skorlarla biterse ${CUR.week}. hafta sonunda lig sıralaması böyle olur. Sağdaki ok, bugünkü sıraya göre değişimi gösterir.", "If this week's matchups end with the projected scores, this is how the standings will look after week ${CUR.week}. The arrow shows the change from today's rank."),
+    ("<small>Bu hafta ${wk(r)} · şu an ${lRank(r.t)}.</small>", "<small>This week ${wk(r)} · now ${lRank(r.t)}.</small>"),
+    ("(r.x.o[0]?'G':r.x.o[1]?'M':'B')", "(r.x.o[0]?'W':r.x.o[1]?'L':'T')"),
+    ('title="Şu an ${was}."', 'title="Now ${was}."'),
+    ("Çizginin üstündeki ${NP} takım playoff hattında.", "The ${NP} teams above the line are in playoff position."),
     ('</svg>Eğlence</a>', '</svg>Fun</a>'),
     ('</svg>Tahmin</a>', '</svg>Picks</a>'),
     ('</svg>Lig</a>', '</svg>League</a>'),
