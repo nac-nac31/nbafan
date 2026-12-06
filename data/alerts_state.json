@@ -3,12 +3,12 @@
  "matchups": {
   "2-9": {
    "score": [
-    4,
     5,
+    4,
     0
    ],
-   "win": 0.375,
-   "fav": false
+   "win": 0.806,
+   "fav": true
   },
   "5-14": {
    "score": [
@@ -16,7 +16,7 @@
     3,
     0
    ],
-   "win": 0.086,
+   "win": 0.335,
    "fav": false
   },
   "4-10": {
@@ -34,7 +34,7 @@
     2,
     0
    ],
-   "win": 0.996,
+   "win": 0.999,
    "fav": true
   },
   "1-12": {
@@ -43,7 +43,7 @@
     2,
     0
    ],
-   "win": 0.998,
+   "win": 1.0,
    "fav": true
   },
   "3-13": {
@@ -62,25 +62,30 @@
    "",
    "Victor Wembanyama"
   ],
-  "3112335": [
-   9,
+  "3936299": [
+   3,
    "",
-   "Nikola Jokic"
+   "Jamal Murray"
   ],
   "3945274": [
    14,
    "",
    "Luka Doncic"
   ],
+  "3112335": [
+   9,
+   "",
+   "Nikola Jokic"
+  ],
   "4433134": [
    13,
    "",
    "Scottie Barnes"
   ],
-  "3936299": [
-   3,
+  "6583": [
+   6,
    "",
-   "Jamal Murray"
+   "Anthony Davis"
   ],
   "5041939": [
    4,
@@ -102,11 +107,6 @@
    "",
    "Shai Gilgeous-Alexander"
   ],
-  "6583": [
-   6,
-   "",
-   "Anthony Davis"
-  ],
   "4594268": [
    12,
    "Sakat",
@@ -126,6 +126,11 @@
    9,
    "",
    "LeBron James"
+  ],
+  "3908809": [
+   7,
+   "",
+   "Donovan Mitchell"
   ],
   "3934719": [
    14,
@@ -157,25 +162,20 @@
    "",
    "Trey Murphy III"
   ],
-  "3908809": [
-   7,
+  "5105623": [
+   13,
    "",
-   "Donovan Mitchell"
-  ],
-  "4869342": [
-   2,
-   "",
-   "Dyson Daniels"
+   "Kel'el Ware"
   ],
   "4431671": [
    2,
    "",
    "Jaden McDaniels"
   ],
-  "5105623": [
-   13,
+  "4395702": [
+   2,
    "",
-   "Kel'el Ware"
+   "Isaiah Joe"
   ],
   "5105565": [
    10,
@@ -187,90 +187,70 @@
    "Sakat",
    "Jimmy Butler III"
   ],
-  "4065648": [
-   1,
+  "4869342": [
+   2,
    "",
-   "Jayson Tatum"
+   "Dyson Daniels"
   ],
   "4431678": [
    10,
    "",
    "Tyrese Maxey"
   ],
-  "4277905": [
-   9,
-   "",
-   "Trae Young"
-  ],
-  "4432194": [
+  "4065648": [
    1,
    "",
-   "Day'Ron Sharpe"
-  ],
-  "3032977": [
-   2,
-   "",
-   "Giannis Antetokounmpo"
+   "Jayson Tatum"
   ],
   "4684742": [
    1,
    "",
    "Ausar Thompson"
   ],
-  "4701230": [
-   4,
+  "3032977": [
+   2,
    "",
-   "Jalen Johnson"
+   "Giannis Antetokounmpo"
+  ],
+  "3202": [
+   5,
+   "",
+   "Kevin Durant"
+  ],
+  "4277905": [
+   9,
+   "",
+   "Trae Young"
   ],
   "4066261": [
    9,
    "",
    "Bam Adebayo"
   ],
-  "3992": [
-   10,
+  "4432194": [
+   1,
    "",
-   "James Harden"
-  ],
-  "4845367": [
-   7,
-   "",
-   "Stephon Castle"
-  ],
-  "4871144": [
-   2,
-   "",
-   "Alperen Sengun"
+   "Day'Ron Sharpe"
   ],
   "4433621": [
    5,
    "Sakat",
    "Jalen Duren"
   ],
-  "4431767": [
-   2,
+  "4845367": [
+   7,
    "",
-   "Christian Braun"
-  ],
-  "4395702": [
-   2,
-   "",
-   "Isaiah Joe"
-  ],
-  "4066320": [
-   6,
-   "",
-   "Desmond Bane"
+   "Stephon Castle"
   ],
   "5124612": [
    6,
    "",
    "VJ Edgecombe"
   ],
-  "3202": [
-   5,
+  "4395651": [
+   14,
    "",
-   "Kevin Durant"
+   "Coby White"
   ],
   "6606": [
    3,
@@ -292,25 +272,50 @@
    "",
    "Alex Caruso"
   ],
+  "4871144": [
+   2,
+   "",
+   "Alperen Sengun"
+  ],
+  "4433249": [
+   13,
+   "",
+   "Moussa Diabate"
+  ],
   "4433136": [
    13,
    "",
    "Walker Kessler"
-  ],
-  "4566434": [
-   12,
-   "",
-   "Franz Wagner"
   ],
   "4395628": [
    5,
    "",
    "Zion Williamson"
   ],
-  "4433249": [
-   13,
+  "3136193": [
+   1,
    "",
-   "Moussa Diabate"
+   "Devin Booker"
+  ],
+  "4701230": [
+   4,
+   "",
+   "Jalen Johnson"
+  ],
+  "4566434": [
+   12,
+   "",
+   "Franz Wagner"
+  ],
+  "4395724": [
+   10,
+   "",
+   "Immanuel Quickley"
+  ],
+  "5174563": [
+   12,
+   "",
+   "Kyshawn George"
   ],
   "4397189": [
    10,
@@ -322,20 +327,20 @@
    "",
    "Ayo Dosunmu"
   ],
-  "4395724": [
-   10,
-   "",
-   "Immanuel Quickley"
-  ],
-  "4395651": [
-   14,
-   "",
-   "Coby White"
+  "4066328": [
+   12,
+   "Belirsiz",
+   "Jarrett Allen"
   ],
   "4395630": [
    7,
    "",
    "Devin Vassell"
+  ],
+  "4431767": [
+   2,
+   "",
+   "Christian Braun"
   ],
   "6442": [
    5,
@@ -347,55 +352,70 @@
    "",
    "Jabari Smith Jr."
   ],
-  "5174563": [
-   12,
-   "",
-   "Kyshawn George"
-  ],
   "3133628": [
    9,
    "Sakat",
    "Myles Turner"
   ],
-  "4066328": [
-   12,
-   "Belirsiz",
-   "Jarrett Allen"
+  "4066320": [
+   6,
+   "",
+   "Desmond Bane"
   ],
   "4432816": [
    10,
    "Sakat",
    "LaMelo Ball"
   ],
-  "3136193": [
-   1,
+  "4711294": [
+   10,
    "",
-   "Devin Booker"
+   "Matas Buzelis"
   ],
-  "4251": [
+  "3149673": [
    13,
    "",
-   "Paul George"
-  ],
-  "3078576": [
-   2,
-   "",
-   "Derrick White"
-  ],
-  "4432573": [
-   7,
-   "Sakat",
-   "Paolo Banchero"
+   "Pascal Siakam"
   ],
   "4278104": [
    2,
    "",
    "Michael Porter Jr."
   ],
+  "3078576": [
+   2,
+   "",
+   "Derrick White"
+  ],
+  "4251": [
+   13,
+   "",
+   "Paul George"
+  ],
+  "4432573": [
+   7,
+   "Sakat",
+   "Paolo Banchero"
+  ],
+  "4433627": [
+   10,
+   "",
+   "Keyonte George"
+  ],
   "5041935": [
    6,
    "Sakat",
    "Cameron Boozer"
+  ],
+  "4873138": [
+   9,
+   "",
+   "Ace Bailey"
+  ],
+  "4702382": [
+   2,
+   "",
+   "Tristan da Silva"
   ],
   "5095151": [
    1,
@@ -407,65 +427,60 @@
    "",
    "Ty Jerome"
   ],
-  "3133603": [
-   6,
-   "",
-   "Kelly Oubre Jr."
-  ],
   "4683021": [
    7,
    "",
    "Deni Avdija"
-  ],
-  "3907497": [
-   12,
-   "Sakat",
-   "Dejounte Murray"
-  ],
-  "4433083": [
-   12,
-   "",
-   "Cam Spencer"
-  ],
-  "6440": [
-   5,
-   "Sakat",
-   "Tobias Harris"
-  ],
-  "3917376": [
-   9,
-   "Sakat",
-   "Jaylen Brown"
   ],
   "2991230": [
    4,
    "",
    "Fred VanVleet"
   ],
-  "4903027": [
-   13,
+  "4433083": [
+   12,
    "",
-   "Cedric Coward"
-  ],
-  "4711294": [
-   10,
-   "",
-   "Matas Buzelis"
+   "Cam Spencer"
   ],
   "4278039": [
    4,
    "",
    "Nickeil Alexander-Walker"
   ],
-  "3149673": [
+  "3133603": [
+   6,
+   "",
+   "Kelly Oubre Jr."
+  ],
+  "6440": [
+   5,
+   "Sakat",
+   "Tobias Harris"
+  ],
+  "3907497": [
+   12,
+   "Sakat",
+   "Dejounte Murray"
+  ],
+  "3064440": [
+   4,
+   "Sakat",
+   "Zach LaVine"
+  ],
+  "3917376": [
+   9,
+   "Sakat",
+   "Jaylen Brown"
+  ],
+  "5279133": [
+   2,
+   "",
+   "Joan Beringer"
+  ],
+  "4903027": [
    13,
    "",
-   "Pascal Siakam"
-  ],
-  "4278049": [
-   14,
-   "",
-   "Daniel Gafford"
+   "Cedric Coward"
   ],
   "3155942": [
    3,
@@ -477,75 +492,50 @@
    "",
    "Austin Reaves"
   ],
-  "3064514": [
-   3,
+  "4278049": [
+   14,
    "",
-   "Julius Randle"
+   "Daniel Gafford"
   ],
   "5037871": [
    4,
    "",
    "Dylan Harper"
   ],
-  "3134908": [
+  "4684740": [
    12,
    "",
-   "Jakob Poeltl"
+   "Amen Thompson"
+  ],
+  "3992": [
+   10,
+   "",
+   "James Harden"
   ],
   "2595516": [
    2,
    "Sakat",
    "Norman Powell"
   ],
-  "4278562": [
-   6,
-   "Belirsiz",
-   "Paul Reed"
-  ],
-  "4066383": [
-   6,
+  "3064514": [
+   3,
    "",
-   "Miles Bridges"
+   "Julius Randle"
   ],
-  "3064440": [
-   4,
-   "Sakat",
-   "Zach LaVine"
-  ],
-  "4433627": [
-   10,
+  "3134908": [
+   12,
    "",
-   "Keyonte George"
-  ],
-  "4702382": [
-   2,
-   "",
-   "Tristan da Silva"
-  ],
-  "4431680": [
-   1,
-   "",
-   "Onyeka Okongwu"
+   "Jakob Poeltl"
   ],
   "4592479": [
    13,
    "",
    "Julian Champagnie"
   ],
-  "4873138": [
-   9,
-   "",
-   "Ace Bailey"
-  ],
   "4278053": [
    13,
    "",
    "Davion Mitchell"
-  ],
-  "4684740": [
-   12,
-   "",
-   "Amen Thompson"
   ],
   "5093267": [
    1,
@@ -557,10 +547,15 @@
    "",
    "Jalen Brunson"
   ],
-  "4277847": [
-   14,
+  "4278562": [
+   6,
+   "Belirsiz",
+   "Paul Reed"
+  ],
+  "4431680": [
+   1,
    "",
-   "Wendell Carter Jr."
+   "Onyeka Okongwu"
   ],
   "4709138": [
    13,
@@ -577,85 +572,105 @@
    "Sakat",
    "CJ McCollum"
   ],
-  "4576087": [
+  "4433192": [
    9,
-   "",
-   "Peyton Watson"
+   "Belirsiz",
+   "Tari Eason"
   ],
-  "3995": [
+  "4277847": [
+   14,
+   "",
+   "Wendell Carter Jr."
+  ],
+  "4066383": [
    6,
-   "Sakat",
-   "Jrue Holiday"
+   "",
+   "Miles Bridges"
   ],
   "3448": [
    6,
    "",
    "Brook Lopez"
   ],
-  "3138196": [
-   9,
-   "",
-   "Cameron Johnson"
-  ],
-  "4433192": [
-   9,
-   "Belirsiz",
-   "Tari Eason"
+  "3995": [
+   6,
+   "Sakat",
+   "Jrue Holiday"
   ],
   "4277961": [
    4,
    "Sakat",
    "Jaren Jackson Jr."
   ],
-  "5142718": [
-   14,
+  "4576087": [
+   9,
    "",
-   "AJ Dybantsa"
-  ],
-  "3062679": [
-   7,
-   "",
-   "Josh Hart"
-  ],
-  "5041955": [
-   1,
-   "",
-   "Darryn Peterson"
-  ],
-  "5175737": [
-   7,
-   "",
-   "Yaxel Lendeborg"
+   "Peyton Watson"
   ],
   "5160992": [
    14,
    "",
    "Alex Sarr"
   ],
-  "4278078": [
-   5,
+  "4871145": [
+   7,
    "",
-   "P.J. Washington"
+   "Josh Giddey"
   ],
-  "3147657": [
-   10,
+  "3062679": [
+   7,
    "",
-   "Mikal Bridges"
+   "Josh Hart"
+  ],
+  "5175737": [
+   7,
+   "",
+   "Yaxel Lendeborg"
   ],
   "5142620": [
    6,
    "",
    "Darius Acuff Jr."
   ],
+  "3138196": [
+   9,
+   "",
+   "Cameron Johnson"
+  ],
   "5144091": [
    3,
    "",
    "Jeremiah Fears"
   ],
+  "4278078": [
+   5,
+   "",
+   "P.J. Washington"
+  ],
+  "5041955": [
+   1,
+   "",
+   "Darryn Peterson"
+  ],
+  "4900671": [
+   13,
+   "",
+   "Ajay Mitchell"
+  ],
+  "3147657": [
+   10,
+   "",
+   "Mikal Bridges"
+  ],
   "6475": [
    5,
    "",
    "Klay Thompson"
+  ],
+  "5142718": [
+   14,
+   "",
+   "AJ Dybantsa"
   ],
   "4591725": [
    4,
@@ -667,45 +682,30 @@
    "",
    "Brandon Ingram"
   ],
-  "4433287": [
-   14,
+  "4396971": [
+   4,
    "",
-   "Brandon Miller"
-  ],
-  "4871145": [
-   7,
-   "",
-   "Josh Giddey"
-  ],
-  "5107199": [
-   5,
-   "",
-   "Daniss Jenkins"
-  ],
-  "4222252": [
-   14,
-   "",
-   "Isaiah Hartenstein"
-  ],
-  "4431736": [
-   10,
-   "",
-   "Toumani Camara"
+   "Naz Reid"
   ],
   "4278585": [
    12,
    "",
    "Collin Gillespie"
   ],
+  "4431736": [
+   10,
+   "",
+   "Toumani Camara"
+  ],
+  "3908845": [
+   3,
+   "",
+   "John Collins"
+  ],
   "4279888": [
    4,
    "",
    "Ja Morant"
-  ],
-  "2991139": [
-   5,
-   "",
-   "Kris Dunn"
   ],
   "4869780": [
    12,
@@ -717,70 +717,70 @@
    "",
    "Zach Edey"
   ],
-  "4900671": [
-   13,
+  "5107199": [
+   5,
    "",
-   "Ajay Mitchell"
+   "Daniss Jenkins"
+  ],
+  "4222252": [
+   14,
+   "",
+   "Isaiah Hartenstein"
   ],
   "3135045": [
    2,
    "",
    "Grayson Allen"
   ],
+  "2991139": [
+   5,
+   "",
+   "Kris Dunn"
+  ],
   "3936099": [
    1,
    "",
    "Derrick Jones Jr."
+  ],
+  "4433287": [
+   14,
+   "",
+   "Brandon Miller"
+  ],
+  "4711272": [
+   1,
+   "",
+   "Reed Sheppard"
   ],
   "5105839": [
    1,
    "",
    "Brice Sensabaugh"
   ],
-  "3908845": [
-   3,
+  "4066354": [
+   1,
    "",
-   "John Collins"
+   "Payton Pritchard"
   ],
   "4683692": [
    9,
    "Sakat",
    "Cason Wallace"
   ],
-  "4397183": [
-   5,
-   "",
-   "Aaron Wiggins"
-  ],
-  "4066354": [
-   1,
-   "",
-   "Payton Pritchard"
-  ],
   "3157465": [
    3,
    "",
    "Duncan Robinson"
   ],
-  "5112087": [
+  "4997526": [
    6,
    "",
-   "Jaylen Wells"
+   "Ousmane Dieng"
   ],
   "5174983": [
    13,
    "",
    "Aday Mara"
-  ],
-  "3064290": [
-   5,
-   "",
-   "Aaron Gordon"
-  ],
-  "4396971": [
-   4,
-   "",
-   "Naz Reid"
   ],
   "4395625": [
    3,
@@ -792,25 +792,20 @@
    "",
    "Jusuf Nurkic"
   ],
-  "4711272": [
-   1,
-   "",
-   "Reed Sheppard"
-  ],
   "2991070": [
    4,
    "Sakat",
    "Jerami Grant"
   ],
-  "4017837": [
-   3,
+  "4397183": [
+   5,
    "",
-   "Ivica Zubac"
+   "Aaron Wiggins"
   ],
-  "4397136": [
-   3,
+  "4592691": [
+   4,
    "",
-   "Saddiq Bey"
+   "Jake LaRavia"
   ],
   "4066259": [
    9,
@@ -822,45 +817,55 @@
    "",
    "Dillon Brooks"
   ],
+  "3064290": [
+   5,
+   "",
+   "Aaron Gordon"
+  ],
   "4433247": [
    2,
    "",
    "Jonathan Kuminga"
-  ],
-  "4592691": [
-   4,
-   "",
-   "Jake LaRavia"
   ],
   "4397077": [
    10,
    "",
    "Jaxson Hayes"
   ],
-  "4397424": [
-   2,
+  "5203685": [
+   6,
    "",
-   "Neemias Queta"
+   "Khaman Maluach"
+  ],
+  "4397136": [
+   3,
+   "",
+   "Saddiq Bey"
   ],
   "3032976": [
    7,
    "",
    "Rudy Gobert"
   ],
+  "4017837": [
+   3,
+   "",
+   "Ivica Zubac"
+  ],
   "4278594": [
    9,
    "",
    "Naji Marshall"
   ],
-  "4395712": [
-   14,
-   "",
-   "Andrew Nembhard"
-  ],
   "4683678": [
    6,
    "",
    "Scoot Henderson"
+  ],
+  "4395712": [
+   14,
+   "",
+   "Andrew Nembhard"
   ],
   "4397014": [
    3,
@@ -872,10 +877,10 @@
    "",
    "Mikel Brown Jr."
   ],
-  "4683778": [
-   7,
+  "4432165": [
+   3,
    "",
-   "Jared McCain"
+   "Jalen Suggs"
   ],
   "4432848": [
    7,
@@ -887,25 +892,25 @@
    "",
    "Terrence Shannon Jr."
   ],
-  "4432165": [
-   3,
-   "",
-   "Jalen Suggs"
-  ],
   "6589": [
    5,
    "",
    "Draymond Green"
   ],
-  "4437244": [
-   12,
-   "Belirsiz",
-   "Jalen Green"
+  "4683778": [
+   7,
+   "",
+   "Jared McCain"
   ],
   "5081727": [
    14,
    "",
    "Sidy Cissoko"
+  ],
+  "4437244": [
+   12,
+   "Belirsiz",
+   "Jalen Green"
   ],
   "4712849": [
    9,
@@ -916,11 +921,6 @@
    10,
    "",
    "Yves Missi"
-  ],
-  "4351852": [
-   6,
-   "",
-   "Mitchell Robinson"
   ],
   "5061575": [
    3,
