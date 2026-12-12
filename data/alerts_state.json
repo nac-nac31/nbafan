@@ -16,7 +16,7 @@
     3,
     0
    ],
-   "win": 0.754,
+   "win": 0.641,
    "fav": true
   },
   "4-5": {
@@ -34,7 +34,7 @@
     7,
     0
    ],
-   "win": 0.011,
+   "win": 0.012,
    "fav": false
   },
   "12-3": {
@@ -52,7 +52,7 @@
     8,
     1
    ],
-   "win": 0.142,
+   "win": 0.133,
    "fav": false
   }
  },
@@ -122,15 +122,15 @@
    "Belirsiz",
    "OG Anunoby"
   ],
-  "4396993": [
-   13,
-   "",
-   "Tyrese Haliburton"
-  ],
   "4397688": [
    10,
    "",
    "Trey Murphy III"
+  ],
+  "4396993": [
+   13,
+   "",
+   "Tyrese Haliburton"
   ],
   "4395628": [
    5,
@@ -252,11 +252,6 @@
    "",
    "Franz Wagner"
   ],
-  "4433627": [
-   10,
-   "",
-   "Keyonte George"
-  ],
   "4278049": [
    14,
    "",
@@ -266,6 +261,11 @@
    3,
    "IR",
    "Lauri Markkanen"
+  ],
+  "4433627": [
+   10,
+   "",
+   "Keyonte George"
   ],
   "4066457": [
    6,
@@ -332,15 +332,15 @@
    "",
    "Ace Bailey"
   ],
-  "3136193": [
-   1,
-   "",
-   "Devin Booker"
-  ],
   "4701230": [
    4,
    "",
    "Jalen Johnson"
+  ],
+  "3136193": [
+   1,
+   "",
+   "Devin Booker"
   ],
   "3934672": [
    9,
@@ -577,20 +577,15 @@
    "",
    "Julian Champagnie"
   ],
-  "4277847": [
-   14,
+  "5175737": [
+   7,
    "",
-   "Wendell Carter Jr."
+   "Yaxel Lendeborg"
   ],
   "2490149": [
    5,
    "Sakat",
    "CJ McCollum"
-  ],
-  "5175737": [
-   7,
-   "",
-   "Yaxel Lendeborg"
   ],
   "3448": [
    6,
@@ -606,6 +601,11 @@
    7,
    "",
    "Josh Hart"
+  ],
+  "4277847": [
+   14,
+   "",
+   "Wendell Carter Jr."
   ],
   "4278078": [
    5,
@@ -702,6 +702,11 @@
    "",
    "Payton Pritchard"
   ],
+  "3102530": [
+   12,
+   "Belirsiz",
+   "Jusuf Nurkic"
+  ],
   "4397077": [
    10,
    "",
@@ -716,11 +721,6 @@
    10,
    "",
    "Jalen Smith"
-  ],
-  "3102530": [
-   12,
-   "Belirsiz",
-   "Jusuf Nurkic"
   ],
   "4278585": [
    12,
