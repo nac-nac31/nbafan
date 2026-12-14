@@ -52,7 +52,7 @@
     0,
     9
    ],
-   "win": 0.273,
+   "win": 0.286,
    "fav": false
   }
  },
@@ -207,15 +207,15 @@
    "",
    "Daniel Gafford"
   ],
-  "4066457": [
-   6,
-   "",
-   "Austin Reaves"
-  ],
   "4566434": [
    12,
    "Sakat",
    "Franz Wagner"
+  ],
+  "4066457": [
+   6,
+   "",
+   "Austin Reaves"
   ],
   "4433621": [
    5,
@@ -277,30 +277,30 @@
    "",
    "Donovan Clingan"
   ],
-  "3078576": [
-   2,
-   "",
-   "Derrick White"
-  ],
   "4845367": [
    7,
    "",
    "Stephon Castle"
-  ],
-  "4395702": [
-   2,
-   "",
-   "Isaiah Joe"
   ],
   "4066261": [
    9,
    "",
    "Bam Adebayo"
   ],
+  "3078576": [
+   2,
+   "",
+   "Derrick White"
+  ],
   "4432816": [
    10,
    "Sakat",
    "LaMelo Ball"
+  ],
+  "4395702": [
+   2,
+   "",
+   "Isaiah Joe"
   ],
   "4433627": [
    10,
@@ -369,7 +369,7 @@
   ],
   "6442": [
    5,
-   "Belirsiz",
+   "Sakat",
    "Kyrie Irving"
   ],
   "5175737": [
@@ -382,15 +382,15 @@
    "",
    "Brandon Ingram"
   ],
-  "4433083": [
-   12,
-   "",
-   "Cam Spencer"
-  ],
   "4066328": [
    12,
    "",
    "Jarrett Allen"
+  ],
+  "4433083": [
+   12,
+   "",
+   "Cam Spencer"
   ],
   "5041935": [
    6,
@@ -437,15 +437,15 @@
    "",
    "Jakob Poeltl"
   ],
-  "5037871": [
-   4,
-   "Belirsiz",
-   "Dylan Harper"
-  ],
   "3064440": [
    4,
    "",
    "Zach LaVine"
+  ],
+  "5037871": [
+   4,
+   "Belirsiz",
+   "Dylan Harper"
   ],
   "4711294": [
    10,
@@ -472,15 +472,15 @@
    "",
    "Tyler Herro"
   ],
-  "3907497": [
-   12,
-   "IR",
-   "Dejounte Murray"
-  ],
   "4869780": [
    12,
    "",
    "Derik Queen"
+  ],
+  "3907497": [
+   12,
+   "IR",
+   "Dejounte Murray"
   ],
   "4397002": [
    1,
@@ -497,11 +497,6 @@
    "",
    "Devin Booker"
   ],
-  "4683778": [
-   7,
-   "",
-   "Jared McCain"
-  ],
   "3936099": [
    1,
    "",
@@ -511,6 +506,11 @@
    5,
    "",
    "P.J. Washington"
+  ],
+  "4683778": [
+   7,
+   "",
+   "Jared McCain"
   ],
   "3934672": [
    9,
@@ -524,13 +524,8 @@
   ],
   "5093267": [
    1,
-   "Belirsiz",
+   "Sakat",
    "Collin Murray-Boyles"
-  ],
-  "4592492": [
-   14,
-   "",
-   "Bones Hyland"
   ],
   "4431671": [
    2,
@@ -542,15 +537,20 @@
    "Sakat",
    "Myles Turner"
   ],
-  "4278562": [
-   6,
-   "Sakat",
-   "Paul Reed"
+  "4592492": [
+   14,
+   "",
+   "Bones Hyland"
   ],
   "4683021": [
    7,
    "",
    "Deni Avdija"
+  ],
+  "4278562": [
+   6,
+   "Sakat",
+   "Paul Reed"
   ],
   "2595516": [
    2,
@@ -592,15 +592,15 @@
    "",
    "John Collins"
   ],
-  "2490149": [
-   5,
-   "Sakat",
-   "CJ McCollum"
-  ],
   "4017837": [
    3,
    "",
    "Ivica Zubac"
+  ],
+  "2490149": [
+   5,
+   "Sakat",
+   "CJ McCollum"
   ],
   "4701230": [
    4,
@@ -617,15 +617,15 @@
    "",
    "Davion Mitchell"
   ],
-  "5105839": [
-   1,
-   "",
-   "Brice Sensabaugh"
-  ],
   "4277961": [
    4,
    "Sakat",
    "Jaren Jackson Jr."
+  ],
+  "5105839": [
+   1,
+   "",
+   "Brice Sensabaugh"
   ],
   "3062679": [
    7,
@@ -697,6 +697,11 @@
    "",
    "Jalen Smith"
   ],
+  "5142718": [
+   14,
+   "",
+   "AJ Dybantsa"
+  ],
   "5144091": [
    3,
    "",
@@ -706,11 +711,6 @@
    9,
    "",
    "Tari Eason"
-  ],
-  "5142718": [
-   14,
-   "",
-   "AJ Dybantsa"
   ],
   "4396971": [
    4,
@@ -732,11 +732,6 @@
    "",
    "Jaxson Hayes"
   ],
-  "3995": [
-   6,
-   "Sakat",
-   "Jrue Holiday"
-  ],
   "4066259": [
    9,
    "Sakat",
@@ -746,6 +741,11 @@
    2,
    "",
    "Jonathan Kuminga"
+  ],
+  "3995": [
+   6,
+   "Sakat",
+   "Jrue Holiday"
   ],
   "4592479": [
    13,
@@ -812,25 +812,25 @@
    "",
    "Domantas Sabonis"
   ],
-  "4279888": [
-   4,
-   "",
-   "Ja Morant"
-  ],
   "4432848": [
    7,
    "Sakat",
    "Jaime Jaquez Jr."
   ],
-  "4397183": [
-   5,
+  "4279888": [
+   4,
    "",
-   "Aaron Wiggins"
+   "Ja Morant"
   ],
   "4395625": [
    3,
    "Sakat",
    "RJ Barrett"
+  ],
+  "4397183": [
+   5,
+   "",
+   "Aaron Wiggins"
   ],
   "4576087": [
    9,
@@ -902,15 +902,15 @@
    "",
    "Robert Williams III"
   ],
-  "2991139": [
-   5,
-   "",
-   "Kris Dunn"
-  ],
   "3064290": [
    5,
    "",
    "Aaron Gordon"
+  ],
+  "2991139": [
+   5,
+   "",
+   "Kris Dunn"
   ],
   "6589": [
    5,
