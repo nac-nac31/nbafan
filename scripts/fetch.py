@@ -175,3 +175,9 @@ def fetch_history(league):
 
 if __name__ == "__main__":
     main()
+    if not os.environ.get("ESPN_LEAGUE_ID"):  # diğer ligler ana ligin çektiği dosyayı kullanır
+        try:
+            import jerseys
+            jerseys.fetch()
+        except Exception as e:
+            print("forma numaraları alınamadı:", e)

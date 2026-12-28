@@ -66,7 +66,7 @@ function playerRows(){const q=PF.q.trim().toLocaleLowerCase('tr');
   const key=p=>PF.sort==='val'?(PF.mode==='valProj'?(p.valProj??-99):p[PF.mode]):p.z[PF.sort];
   L.sort((a,b)=>key(b)-key(a));
   const all=[...P].sort((a,b)=>b.val-a.val);const rk=new Map(all.map((p,i)=>[p.id,i+1]));
-  const zc=v=>{const a=Math.min(1,Math.abs(v)/2.5);return v>=0?mix(a*6,6,'accent'):mix(a*6,6,'cool')};
+  const zc=v=>{const a=Math.min(1,Math.abs(v)/2.5);return v>=0?mix(a*6,6,'good'):mix(a*6,6,'cool')};
   return L.slice(0,120).map(p=>{const t=p.team?byId[p.team]:null;const v=PF.mode==='valProj'?p.valProj:p[PF.mode];
     return `<tr><td class="pnm"><div class="pnw"><span class="prk">${rk.get(p.id)}</span><div><b>${esc(p.name)}</b>${p.inj?` <span class="pill down">${p.inj}</span>`:''}${p.valProj!=null&&p.valProj-p.valNow>=4.5?' <span class="pill up">Toparlanma</span>':''}<small>${p.pos} · ${p.min} dk · ${t?esc(t.abbrev||t.name):'<span class="pos">Serbest</span>'}</small></div></div></td>
      <td class="c val ${v>=0?'pos':'neg'}">${v==null?'–':zfmt(v)}</td>${DATA.cats.map(c=>`<td class="c" style="${zc(p.z[c])};${Math.abs(p.z[c])>=1.8?'color:#fff;':''}" title="${c}: ${fmt(c,p.s[c])} / maç">${zfmt(p.z[c])}</td>`).join('')}</tr>`}).join('')||`<tr><td colspan="11" class="hint" style="padding:14px">Bu filtreyle oyuncu yok.</td></tr>`}
@@ -188,36 +188,24 @@ V['bu-hafta']=()=>{
     ["En yakın maç",byId[closest.home],`${nm(closest.home)} ${sc(closest)} ${nm(closest.away)}`],
     ["Ezici üstünlük",byId[leaderOf(blow)||blow.home],`${nm(blow.home)} ${sc(blow)} ${nm(blow.away)}`],
     ["Zor hafta",low,`Şu an sadece ${CUR.live[low.id]}/${NO} rakibi yenebiliyor`]];
-  const game=m=>{const h=byId[m.home],a=byId[m.away],[w,l]=m.score;
-    const flips=m.cats.filter(k=>k.close).map(k=>k.c);
-    return `<details class="game"><summary>
-     ${sb(m)}
-     <div class="strip" aria-label="Kategori durumu">${m.cats.map(k=>`<span class="${k.r}${k.close?' cl':''}" title="${k.c}: ${fmt(k.c,k.h)} – ${fmt(k.c,k.a)}">${k.c}</span>`).join('')}</div>
-     ${winbar(m)}
-     <div class="gmeta"><span>${flips.length?`Kıl payı: ${flips.join(', ')}`:'Kıl payı kategori yok'}</span><span class="more">Detay</span></div>
-    </summary>
-    <table class="cats-t"><thead><tr><td>Şu an</td><td class="mid">${m.proj?'Tahmini son · ihtimal':''}</td><td>Şu an</td></tr></thead><tbody>${m.cats.map(k=>{const q=m.proj&&m.proj.pc[k.c];return `<tr><td class="${k.r==='H'?'win':'lose'}">${fmt(k.c,k.h)}</td><td class="mid"><b>${k.c}</b>${m.proj?`<br><span class="pj">${fmt(k.c,m.proj.mu[0][k.c])} – ${fmt(k.c,m.proj.mu[1][k.c])}</span><br><span class="pj">%${Math.round(q*100)} – %${Math.round((1-q)*100)}</span>`:(k.close?' <span class="cl">● yakın</span>':'')}</td><td class="${k.r==='A'?'win':'lose'}">${fmt(k.c,k.a)}</td></tr>`}).join('')}</tbody></table>
-    </details>`};
-  const myId=getMy()??memMy, myM=myId!=null?ms.find(x=>x.home===myId||x.away===myId):null, rest=ms.filter(x=>x!==myM);
-  return `<div class="hero"><span class="live">${CUR.week}. hafta · devam ediyor</span><h2>Bu hafta</h2>
-   <p class="hint">Skorlar ${esc(DATA.updated)} itibarıyla. Şerit kategorilerin şu anki durumunu, altındaki çubuk haftanın sonu için kazanma ihtimalini gösterir. Tahmin, oyuncuların bu hafta kalan NBA maçlarına ve ortalamalarına dayanır.</p></div>
-  <div class="cols"><div class="col-main">${myM?`<section class="sec"><h2>Senin maçın</h2><div class="panel">${game(myM)}</div></section>`:''}
-  <section class="sec"><div class="sec-h"><h2>${myM?'Diğer maçlar':'Maçlar'}</h2></div>
-   <div class="panel">${rest.map(game).join('')}</div></section>${projStand()}</div><div class="col-side">
-  <section class="sec"><h2>Öne çıkanlar</h2><div class="panel heads">${heads.map(([l,t,s])=>`<a class="head" href="${link(t)}">${logo(t,36)}<div><div class="lab">${l}</div><div class="t">${esc(t.name)}</div><div class="s">${s}</div></div></a>`).join('')}</div></section>
+  // hafta yeni başladıysa (hiç istatistik yok) anlık karşılaştırmalar anlamsız
+  const started=ms.some(m=>m.cats.some(k=>k.h||k.a)), wk=weekTop(started);
+  if(wk.pick)return wk.html;
+  return `${wk.html}<div class="w-in"><div class="cols"><div class="col-main">${projStand()}</div><div class="col-side">
+  ${started?`<section class="sec"><h2>Öne çıkanlar</h2><div class="panel heads">${heads.map(([l,t,s])=>`<a class="head" href="${link(t)}">${logo(t,36)}<div><div class="lab">${l}</div><div class="t">${esc(t.name)}</div><div class="s">${s}</div></div></a>`).join('')}</div></section>`:''}
   <div class="two">
-   <section class="sec"><h2>Haftanın all-play'i</h2><p class="hint">Bu haftaki kategorilerle kaç rakip yeniliyor.</p>
-    <ol class="panel mini">${lr.map((t,i)=>`<li><a href="${link(t)}"><span class="n">${i+1}</span>${logo(t,32)}<span class="nm">${esc(t.name)}</span><span class="v">${CUR.live[t.id]}/${NO}</span></a></li>`).join('')}</ol></section>
+   ${started?`<section class="sec"><h2>Haftanın all-play'i</h2><p class="hint">Bu haftaki kategorilerle kaç rakip yeniliyor.</p>
+    <ol class="panel mini">${lr.map((t,i)=>`<li><a href="${link(t)}"><span class="n">${i+1}</span>${logo(t,32)}<span class="nm">${esc(t.name)}</span><span class="v">${CUR.live[t.id]}/${NO}</span></a></li>`).join('')}</ol></section>`:''}
    <section class="sec"><h2>Sezon özeti</h2><p class="hint">Güç sıralamasının ilk beşi. Tamamı Sıralama sekmesinde.</p>
     <ol class="panel mini">${power.slice(0,5).map((t,i)=>`<li><a href="${link(t)}"><span class="n">${i+1}</span>${logo(t,32)}<span class="nm">${esc(t.name)}</span><span class="v">${rec(t.mrec)}</span></a></li>`).join('')}</ol>
     <a class="back" href="#siralama" style="color:var(--accent)">Tüm sıralama ›</a></section>
-  </div></div></div>`};
+  </div></div></div></div>`};
 V.siralama=()=>{
   return `<section class="sec"><div class="sec-h"><h2>Güç sıralaması</h2></div>
   <p class="hint">%60 sezon boyu all-play gücü, %40 son iki haftanın formu. Sağdaki ok, takımın gerçek lig sırasına göre farkını gösterir.</p>
   <ol class="panel rank-list">${power.map((t,i)=>`<li><a class="trow" href="${link(t)}"><span class="n">${i+1}</span>${logo(t,40)}
    <div style="min-width:0"><div class="nm">${esc(t.name)}${tags(t)}</div><div class="sub"><span>${rec(t.mrec)}</span><span>${t.cat.join('-')}</span><span>AP %${pct(t.apPct)}</span></div></div>
-   <div class="side">${movePill(t)}<span class="pbar"><i style="width:${(t.power/top.power*100).toFixed(0)}%"></i></span></div></a></li>`).join('')}</ol></section>
+   <div class="side">${movePill(t)}<span class="pbar"><i style="width:${(t.power/power[0].power*100).toFixed(0)}%"></i></span></div></a></li>`).join('')}</ol></section>
   ${V.playoff()}
   <section class="sec"><h2>Ödüller</h2><div class="awards">${awards()}</div></section>${V.sans()}`};
 const SIM=DATA.sim||null;
@@ -229,7 +217,7 @@ V.playoff=()=>{if(!SIM)return '';const S=SIM.teams;
   <p class="hint">Sezonun kalanı ve playofflar ${SIM.sims.toLocaleString('tr-TR')} kez simüle edildi. İlk ${SIM.playoffTeams} takım playoffa kalır, sıralama ${MOST||PTSL?'maç':'kategori'} galibiyetlerine göre yapılır, ${SIM.playoffTeams===8?'eşleşmeler 1-8, 4-5, 2-7, 3-6 ve ':''}her tur bir hafta. Takım gücü sezon boyu haftalık kategori ortalamaları ile şu anki kadronun projeksiyonunun karışımı. İsmin altında tahmini sezon sonu kategori skoru ve ortalama playoff sırası var.</p>
   <div class="panel odds"><div class="orow oh"><span></span><span>Takım</span><span>Playoff</span><span>Final</span><span>Şamp.</span></div>
   ${rows.map(t=>{const r=S[t.id];return `<a class="orow" href="${link(t)}">${logo(t,28)}<div style="min-width:0"><div class="nm">${esc(t.name)}</div><div class="sub">${Math.round(r.w)}-${Math.round(r.l)}${r.seed?` · sıra ${r.seed.toFixed(1)}`:''}</div></div>
-   <span class="ov" style="${heat(r.po,'accent')}">%${op(r.po)}</span><span class="ov" style="${heat(r.final,'accent')}">%${op(r.final)}</span><span class="ov b" style="${heat(r.champ,'accent')}">%${op(r.champ)}</span></a>`}).join('')}</div>
+   <span class="ov" style="${heat(r.po,'good')}">%${op(r.po)}</span><span class="ov" style="${heat(r.final,'good')}">%${op(r.final)}</span><span class="ov b" style="${heat(r.champ,'good')}">%${op(r.champ)}</span></a>`}).join('')}</div>
   ${SIM.bracket?'<a class="back" href="#agac" style="color:var(--accent)">Beklenen playoff ağacı ›</a>':''}</section>`};
 
 const RN=n=>['Final','Yarı final','Çeyrek final','Son 16'][n]||`Son ${2**(n+1)}`;
@@ -256,9 +244,9 @@ V.agac=()=>{if(!SIM||!SIM.bracket)return `<section class="sec"><h2>Playoff ağac
   cols.push(`<div class="bc bcw"><h3 class="bh">Şampiyon</h3><div class="bms"><div class="bm win">${ch?`<a class="bt${ch.id===my?' me':''}" href="${link(ch)}"><span class="bs">${sIdx[ch.id]}</span>${logo(ch,28)}<span class="nm">${esc(ch.name)}</span><span class="bp">%${op(S[ch.id].champ)}</span></a>`:''}</div></div></div>`);
   const hd=['Playoff',...Array.from({length:NR},(_, k)=>k===NR-1?'Şamp.':RN(NR-2-k).replace('Çeyrek final','Çeyrek').replace('Yarı final','Yarı'))];
   const seedT=`<div class="panel scroll"><table class="seedt"><thead><tr><th>Takım</th>${Array.from({length:NP},(_,i)=>`<th>${i+1}.</th>`).join('')}<th>Dışarıda</th></tr></thead><tbody>
-   ${ord.map(t=>{const r=S[t.id];return `<tr${t.id===my?' class="me"':''}><td class="tn"><a href="${link(t)}">${esc(t.name)}</a></td>${r.seeds.map(x=>`<td class="c" style="${heat(x,'accent')}">${x>=.005?Math.round(x*100):''}</td>`).join('')}<td class="c" style="${heat(1-r.po,'cool')}">${1-r.po>=.005?Math.round((1-r.po)*100):''}</td></tr>`}).join('')}</tbody></table></div>`;
+   ${ord.map(t=>{const r=S[t.id];return `<tr${t.id===my?' class="me"':''}><td class="tn"><a href="${link(t)}">${esc(t.name)}</a></td>${r.seeds.map(x=>`<td class="c" style="${heat(x,'good')}">${x>=.005?Math.round(x*100):''}</td>`).join('')}<td class="c" style="${heat(1-r.po,'cool')}">${1-r.po>=.005?Math.round((1-r.po)*100):''}</td></tr>`}).join('')}</tbody></table></div>`;
   const roundT=`<div class="panel scroll"><table class="seedt"><thead><tr><th>Takım</th>${hd.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>
-   ${[...ord].sort((a,b)=>S[b.id].champ-S[a.id].champ||S[b.id].po-S[a.id].po).map(t=>`<tr${t.id===my?' class="me"':''}><td class="tn"><a href="${link(t)}">${esc(t.name)}</a></td>${S[t.id].reach.map(x=>`<td class="c" style="${heat(x,'accent')}">%${op(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+   ${[...ord].sort((a,b)=>S[b.id].champ-S[a.id].champ||S[b.id].po-S[a.id].po).map(t=>`<tr${t.id===my?' class="me"':''}><td class="tn"><a href="${link(t)}">${esc(t.name)}</a></td>${S[t.id].reach.map(x=>`<td class="c" style="${heat(x,'good')}">%${op(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   return `<section class="sec"><div class="sec-h"><h2>Beklenen playoff ağacı</h2></div>
   <p class="hint">Sezonun kalanı ve playofflar ${SIM.sims.toLocaleString('tr-TR')} kez simüle edildi. Sıralar simülasyonlardaki ortalama sezon sonu sırasına göre; her turda o kolda bu tura en sık çıkan takım gösteriliyor. Takımın yanındaki yüzde, bugünden bakınca o turu geçme ihtimali. Çubuk ve alttaki satır, iki takım o eşleşmede karşılaşırsa tek haftalık maçı kazanma ihtimali.</p>
   <div class="bk" style="--nr:${NR+1}">${cols.join('')}</div></section>
@@ -293,7 +281,7 @@ V.haftalar=()=>{
   <p class="hint">"x/${NO} yenerdi": takımın o haftaki kategorileriyle ${NO} rakibin kaçını yeneceği.</p></section>
   <section class="sec"><h2>Haftalık all-play</h2><p class="hint">Her hafta yenilecek rakip sayısı. Çerçeveli hücre gerçek maçın kaybedildiği hafta.</p>
   <div class="panel scroll"><table><thead><tr><th>Takım</th>${W.map(w=>`<th>H${w}</th>`).join('')}<th>Top.</th></tr></thead><tbody>
-  ${hw.map(t=>`<tr><td class="tn">${esc(t.name)}</td>${t.games.map(g=>`<td class="c" style="${mix(g.beat,NO,'accent')};${g.beat>NO*.55?'color:#fff;':''}${g.res==='M'?'box-shadow:inset 0 0 0 2px var(--ink)':''}" title="${esc(g.opp)} ${g.score}">${g.beat}</td>`).join('')}<td class="c">${t.weekly.reduce((a,b)=>a+b,0)}</td></tr>`).join('')}
+  ${hw.map(t=>`<tr><td class="tn">${esc(t.name)}</td>${t.games.map(g=>`<td class="c" style="${mix(g.beat,NO,'good')};${g.beat>NO*.55?'color:#fff;':''}${g.res==='M'?'box-shadow:inset 0 0 0 2px var(--ink)':''}" title="${esc(g.opp)} ${g.score}">${g.beat}</td>`).join('')}<td class="c">${t.weekly.reduce((a,b)=>a+b,0)}</td></tr>`).join('')}
   </tbody></table></div></section>`};
 
 function allTime(){if(!H.owners.length)return '';
@@ -307,7 +295,7 @@ V.takimlar=()=>{const hw=[...T].sort((a,b)=>pRank(a)-pRank(b));
   ${allTime()}
 ${PTSL?'':`  <section class="sec"><h2>Kategori profili</h2><p class="hint">Her kategoride lig sırası (1 en iyi; TO'da en az olan 1). Turuncu güçlü, mavi zayıf. Punt edilen kategoriler buradan görünür.</p>
   <div class="panel scroll"><table><thead><tr><th>Takım</th>${DATA.cats.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>
-  ${hw.map(t=>`<tr><td class="tn">${esc(t.name)}</td>${DATA.cats.map(c=>{const r=t.rank[c],q=R12(r);return `<td class="c" style="${q<=6?mix(7-q,6,'accent'):mix(q-6,6,'cool')};${(q<=2||q>=11)?'color:#fff;font-weight:600':''}">${r}</td>`}).join('')}</tr>`).join('')}
+  ${hw.map(t=>`<tr><td class="tn">${esc(t.name)}</td>${DATA.cats.map(c=>{const r=t.rank[c],q=R12(r);return `<td class="c" style="${q<=6?mix(7-q,6,'good'):mix(q-6,6,'cool')};${(q<=2||q>=11)?'color:#fff;font-weight:600':''}">${r}</td>`}).join('')}</tr>`).join('')}
   </tbody></table></div></section>`}`};
 
 function radar(t){const C=DATA.cats,n=C.length,cx=170,cy=150,R=105;
@@ -348,6 +336,7 @@ ${PTSL?'':`  <section class="sec"><h2>Kategori profili</h2>
   </div>`}
 
 /*__FUN__*/
+/*__WEEK__*/
 /*__MARKET__*/
 /*__PREDICT__*/
 const app=document.getElementById('app');
@@ -378,6 +367,7 @@ function render(){const h=(location.hash||'#bu-hafta').slice(1);
     pq.oninput=()=>{PF.q=pq.value;document.getElementById('ptb').innerHTML=playerRows()}}
   app.querySelectorAll('[data-pick]').forEach(b=>b.onclick=()=>{memMy=+b.dataset.pick;setMy(memMy);render();window.scrollTo(0,0)});
   app.querySelectorAll('[data-unpick]').forEach(b=>b.onclick=()=>{memMy=null;setMy(null);render()});
+  if(typeof weekBind==='function')weekBind(v);
   if(typeof marketBind==='function')marketBind(h);
   if(typeof predictBind==='function')predictBind(h);
 }
