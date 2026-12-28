@@ -86,9 +86,9 @@ def is_close(c, x, y):
     return abs(x - y) <= max(2, 0.05 * max(x, y))
 
 
-def current_week(M, L, names):
-    """Devam eden haftanın maçları: kategori kategori anlık durum."""
-    week = L["status"].get("currentMatchupPeriod")
+def current_week(M, L, names, week=None):
+    """Devam eden (ya da verilen) haftanın maçları: kategori kategori durum."""
+    week = week or L["status"].get("currentMatchupPeriod")
     rows, vals = [], {}
     for m in M["schedule"]:
         if m.get("matchupPeriodId") != week or "home" not in m or "away" not in m:
@@ -190,6 +190,7 @@ def compute(raw):
     now = datetime.datetime.now(ZoneInfo("Europe/Istanbul"))
     return {
         "current": current,
+        "lastWeek": current_week(M, L, names, done[-1]) if done and done[-1] != current["week"] else None,
         "league": L["settings"]["name"], "updated": f"{now.day} {AYLAR[now.month - 1]} {now.year}, {now:%H:%M}",
         "weeks": done, "currentWeek": L["status"].get("currentMatchupPeriod"), "cats": list(CN.values()),
         "scoring": SCORING, "lower": sorted(LOWER_N), "nOpp": n_opp, "source": L.get("source", "espn"),
@@ -666,6 +667,7 @@ def render_page(data, lang):
                 p["slot"] = SLOT.get(p["slot"], p["slot"])
         body = body.replace('href="en.html" hreflang="en"', 'href="./" hreflang="tr"').replace('location.hash">EN<', 'location.hash">TR<')
     body = body.replace("/*__FUN__*/", (tpl / "fun.js").read_text())
+    body = body.replace("/*__WEEK__*/", (tpl / "week.js").read_text())
     body = body.replace("/*__MARKET__*/", (tpl / "market.js").read_text())
     body = body.replace("/*__PREDICT__*/", (tpl / "predict.js").read_text())
     payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
@@ -698,6 +700,11 @@ def main():
     data["players"] = build_players(raw, season)
     project_week(raw, data)
     simulate_season(raw, data)
+    try:
+        import jerseys
+        jerseys.apply(data)
+    except Exception as e:
+        print("forma numaraları eklenemedi:", e)
     try:  # takas analizcisi + waiver radarı
         import market
         market.build_market(raw, data, season, ZREF, CATS, CN, LOWER_IS_BETTER, player_row)

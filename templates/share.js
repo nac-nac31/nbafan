@@ -48,7 +48,7 @@ V.takimim=()=>{const h=baseMy();const my=getMy()??memMy;if(my==null||!NT)return 
 let deferred=null;
 const CAP=window.Capacitor&&window.Capacitor.isNativePlatform&&window.Capacitor.isNativePlatform()?window.Capacitor:null;
 const standalone=()=>CAP||matchMedia('(display-mode: standalone)').matches||navigator.standalone;
-if(CAP){document.documentElement.classList.add('native');const SB=CAP.Plugins.StatusBar;try{SB&&SB.setBackgroundColor({color:'#122A1E'})}catch(e){}}
+if(CAP){document.documentElement.classList.add('native');const SB=CAP.Plugins.StatusBar;try{SB&&SB.setBackgroundColor({color:'#000000'})}catch(e){}}
 // uygulama içinde: görseli önbelleğe yazıp telefonun paylaşım ekranını aç (WhatsApp, Instagram…)
 async function nativeShare(blob,name,title){const b64=await new Promise(r=>{const f=new FileReader();f.onload=()=>r(String(f.result).split(',')[1]);f.readAsDataURL(blob)});
   const fs=CAP.Plugins.Filesystem,sh=CAP.Plugins.Share;const w=await fs.writeFile({path:name,data:b64,directory:'CACHE'});

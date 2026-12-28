@@ -192,7 +192,7 @@ def write_pwa(site, data, version):
     for lang, start, fn in (("tr", "./", "manifest.webmanifest"), ("en", "./en.html", "manifest-en.webmanifest")):
         man = {"name": f"{name} · {'Lig Raporu' if lang == 'tr' else 'League Report'}", "short_name": name[:12],
                "lang": lang, "start_url": start, "scope": "./", "display": "standalone",
-               "background_color": "#0A130E", "theme_color": "#122A1E",
+               "background_color": "#000000", "theme_color": "#000000",
                "description": "ESPN 9-cat H2H lig istatistikleri" if lang == "tr" else "ESPN 9-cat H2H league stats",
                "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
                          {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
@@ -202,7 +202,7 @@ def write_pwa(site, data, version):
     (site / "sw.js").write_text(sw)
 
 
-HEAD_EXTRA = """<link rel="manifest" href="__MAN__"><meta name="theme-color" content="#122A1E">
+HEAD_EXTRA = """<link rel="manifest" href="__MAN__"><meta name="theme-color" content="#000000">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="__SHORT__">
